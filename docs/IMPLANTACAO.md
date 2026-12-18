@@ -2,6 +2,8 @@
 
 Coordenação de Estudos Assistenciais Regionalizados (SES/SUBR-SIR-DARPS-CEAR).
 Hospedagem: GitHub (código), Supabase (banco PostgreSQL e login) e Vercel (site).
+
+Situação em 18/12/2026: banco carregado, cadastro aberto desligado, Site URL definida e site publicado em https://painel-pri.vercel.app. Falta cadastrar os usuários.
 Todas as contas devem ser do setor, não pessoais.
 
 ## 1. GitHub (código)
@@ -18,7 +20,10 @@ Todas as contas devem ser do setor, não pessoais.
    1. `supabase/migrations/0001_estrutura.sql`
    2. `supabase/migrations/0002_seguranca_e_fluxo.sql`
    3. `supabase/migrations/0003_funcoes_cear.sql`
-   4. `supabase/carga_inicial.sql` (dados de 2025 e 2026)
+   4. `supabase/migrations/0004_permissoes.sql` (acessos da API; projetos novos do Supabase não liberam tabelas automaticamente)
+   5. `supabase/carga_inicial.sql` (dados de 2025 e 2026)
+
+   Alternativa para colar no SQL Editor: os arquivos de `supabase/para_colar/`, na ordem de 1 a 5, e depois `0004_permissoes.sql`.
 4. Em **Authentication → Sign In / Providers**:
    - desligar **Allow new users to sign up** (não há cadastro aberto);
    - manter **Email** ligado (login por link enviado ao e-mail).
@@ -40,7 +45,7 @@ Todas as contas devem ser do setor, não pessoais.
 ## 3. Vercel (site)
 
 1. Criar a conta do setor e importar o repositório do GitHub.
-2. **Root Directory**: `web`. **Build Command**: `npm run build`. **Output Directory**: `dist`.
+2. **Root Directory**: `web`. O arquivo `web/vercel.json` define a compilação (Vite, pasta `dist`).
 3. **Environment Variables**:
    - `VITE_SUPABASE_URL` = URL do projeto Supabase
    - `VITE_SUPABASE_CHAVE_PUBLICAVEL` = chave publicável
