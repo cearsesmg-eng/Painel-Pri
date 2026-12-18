@@ -1,0 +1,8512 @@
+{
+ "fonte": {
+  "regionalizacao": "Planilha-de-Regionalizacao_Versao-2026 (4).xlsx",
+  "prioridades": "21-11-Prioridades-Sanitarias-do-PRI-atualizado-01_02_2024-15c (1).xlsx",
+  "nota_rodape": "Fonte: População CENSO/IBGE 2025; Ajuste do Plano Diretor de Regionalização - 2025",
+  "extraido_em": "2026-12-17"
+ },
+ "macros": [
+  {
+   "codigo": 3103,
+   "nome_planilha": "CENTRO",
+   "nome": "Centro",
+   "n_municipios": 100,
+   "n_microrregioes": 10,
+   "populacao_ibge_2025": 6676462,
+   "urs": [
+    "Belo Horizonte",
+    "Itabira",
+    "Sete Lagoas"
+   ],
+   "prioridade_sanitaria_oficial": "Implantação do Saúde em Rede como um instrumento de trabalho com definição do profissional responsável na condução, monitoramento, avaliação, discussão e qualificação dos processos de trabalho na APS de forma continua, com enfoque no cuidado das pessoas com condições crônicas – hipertensão e diabetes (eixo renocardiovascular)."
+  },
+  {
+   "codigo": 3102,
+   "nome_planilha": "CENTRO SUL",
+   "nome": "Centro Sul",
+   "n_municipios": 51,
+   "n_microrregioes": 4,
+   "populacao_ibge_2025": 798154,
+   "urs": [
+    "Barbacena",
+    "São João Del Rei"
+   ],
+   "prioridade_sanitaria_oficial": "Ampliar e garantir o acesso ao diagnóstico para neoplasia na macrorregião Centro Sul."
+  },
+  {
+   "codigo": 3115,
+   "nome_planilha": "EXTREMO SUL",
+   "nome": "Extremo Sul",
+   "n_municipios": 53,
+   "n_microrregioes": 3,
+   "populacao_ibge_2025": 1058913,
+   "urs": [
+    "Pouso Alegre"
+   ],
+   "prioridade_sanitaria_oficial": "Estruturar e organizar a rede de atenção à saúde, na linha de cuidado de hipertensão e diabetes, com organização da regulação do acesso e garantia de financiamento tripartite como diretrizes básicas."
+  },
+  {
+   "codigo": 3104,
+   "nome_planilha": "JEQUITINHONHA",
+   "nome": "Jequitinhonha",
+   "n_municipios": 32,
+   "n_microrregioes": 4,
+   "populacao_ibge_2025": 397855,
+   "urs": [
+    "Diamantina"
+   ],
+   "prioridade_sanitaria_oficial": "Reorganizar e ampliar os serviços da Rede Cardiovascular na Macrorregião de Saúde do Jequitinhonha no Estado de Minas Gerais."
+  },
+  {
+   "codigo": 3106,
+   "nome_planilha": "LESTE",
+   "nome": "Leste",
+   "n_municipios": 50,
+   "n_microrregioes": 4,
+   "populacao_ibge_2025": 655232,
+   "urs": [
+    "Governador Valadares"
+   ],
+   "prioridade_sanitaria_oficial": "Reduzir a mortalidade materno infantil, através de uma reorganização de toda a Rede materno Infantil (APS, média, alta complexidade e vigilância em saúde)."
+  },
+  {
+   "codigo": 3110,
+   "nome_planilha": "LESTE DO SUL",
+   "nome": "Leste do Sul",
+   "n_municipios": 53,
+   "n_microrregioes": 3,
+   "populacao_ibge_2025": 712783,
+   "urs": [
+    "Manhuaçu",
+    "Ponte Nova"
+   ],
+   "prioridade_sanitaria_oficial": "Estruturar e qualificar a Rede de Atenção à Saúde (RAS) Materno Infantil com ênfase na Atenção Primária à Saúde (APS)."
+  },
+  {
+   "codigo": 3111,
+   "nome_planilha": "NORDESTE",
+   "nome": "Nordeste",
+   "n_municipios": 57,
+   "n_microrregioes": 8,
+   "populacao_ibge_2025": 789435,
+   "urs": [
+    "Pedra Azul",
+    "Teófilo Otoni"
+   ],
+   "prioridade_sanitaria_oficial": "Fomentar e organizar a rede de Neurologia para atenção ao Acidente Vascular Encefálico (AVE) na macrorregião Nordeste, Estado de Minas Gerais."
+  },
+  {
+   "codigo": 3109,
+   "nome_planilha": "NOROESTE",
+   "nome": "Noroeste",
+   "n_municipios": 33,
+   "n_microrregioes": 4,
+   "populacao_ibge_2025": 745825,
+   "urs": [
+    "Patos de Minas",
+    "Unaí"
+   ],
+   "prioridade_sanitaria_oficial": "Implantar e estruturar a rede de atenção à saúde (Linha de cuidado da Traumatoortopedia)"
+  },
+  {
+   "codigo": 3108,
+   "nome_planilha": "NORTE",
+   "nome": "Norte",
+   "n_municipios": 86,
+   "n_microrregioes": 12,
+   "populacao_ibge_2025": 1666506,
+   "urs": [
+    "Januária",
+    "Montes Claros",
+    "Pirapora"
+   ],
+   "prioridade_sanitaria_oficial": "Estruturar a linha do cuidado às doenças cardiovasculares na Macro Norte."
+  },
+  {
+   "codigo": 3105,
+   "nome_planilha": "OESTE",
+   "nome": "Oeste",
+   "n_municipios": 54,
+   "n_microrregioes": 8,
+   "populacao_ibge_2025": 1354687,
+   "urs": [
+    "Divinópolis"
+   ],
+   "prioridade_sanitaria_oficial": "Estruturar e qualificar a Rede Assistencial ao Pré-Natal, Parto e Puerpério (tanto alto risco quanto risco habitual) na Macrorregião Oeste."
+  },
+  {
+   "codigo": 3107,
+   "nome_planilha": "SUDESTE",
+   "nome": "Sudeste",
+   "n_municipios": 94,
+   "n_microrregioes": 9,
+   "populacao_ibge_2025": 1654826,
+   "urs": [
+    "Juiz de Fora",
+    "Leopoldina",
+    "Manhuaçu",
+    "Ubá"
+   ],
+   "prioridade_sanitaria_oficial": "Estruturar e qualificar a Rede Assistencial às doenças crônicas com ênfase na cardiovascular."
+  },
+  {
+   "codigo": 3116,
+   "nome_planilha": "SUDOESTE",
+   "nome": "Sudoeste",
+   "n_municipios": 51,
+   "n_microrregioes": 6,
+   "populacao_ibge_2025": 921179,
+   "urs": [
+    "Alfenas",
+    "Passos"
+   ],
+   "prioridade_sanitaria_oficial": "Estruturar e organizar a rede de atenção à saúde, na linha de cuidado de hipertensão e diabetes, com organização da regulação do acesso e garantia de financiamento tripartite como diretrizes básicas."
+  },
+  {
+   "codigo": 3101,
+   "nome_planilha": "SUL",
+   "nome": "Sul",
+   "n_municipios": 50,
+   "n_microrregioes": 5,
+   "populacao_ibge_2025": 924936,
+   "urs": [
+    "Varginha"
+   ],
+   "prioridade_sanitaria_oficial": "Estruturar e organizar a rede de atenção à saúde, na linha de cuidado de hipertensão e diabetes, com organização da regulação do acesso e garantia de financiamento tripartite como diretrizes básicas."
+  },
+  {
+   "codigo": 3113,
+   "nome_planilha": "TRIÂNGULO DO NORTE",
+   "nome": "Triângulo do Norte",
+   "n_municipios": 27,
+   "n_microrregioes": 3,
+   "populacao_ibge_2025": 1391271,
+   "urs": [
+    "Ituiutaba",
+    "Uberlândia"
+   ],
+   "prioridade_sanitaria_oficial": "Reorganizar a oferta/acesso dos serviços de oncologia de alta complexidade com vistas a diminuir o tempo da primeira consulta/tratamento, capacitar os profissionais da rede com os fluxos e protocolos, monitorar/acompanhar os encaminhamentos."
+  },
+  {
+   "codigo": 3112,
+   "nome_planilha": "TRIÂNGULO DO SUL",
+   "nome": "Triângulo do Sul",
+   "n_municipios": 27,
+   "n_microrregioes": 3,
+   "populacao_ibge_2025": 827413,
+   "urs": [
+    "Uberaba"
+   ],
+   "prioridade_sanitaria_oficial": "Reorganizar os fluxos da rede de oncologia buscando alternativas para fortalecer a contratualização em oncologia."
+  },
+  {
+   "codigo": 3114,
+   "nome_planilha": "VALE DO AÇO",
+   "nome": "Vale do Aço",
+   "n_municipios": 35,
+   "n_microrregioes": 3,
+   "populacao_ibge_2025": 817964,
+   "urs": [
+    "Coronel Fabriciano"
+   ],
+   "prioridade_sanitaria_oficial": "Estruturar a Rede Psicossocial (serviços ambulatoriais e hospitalares) para atendimento da atual demanda. Financiamento e capacitação para os serviços existentes."
+  }
+ ],
+ "micros": [
+  {
+   "codigo": 31001,
+   "nome": "ALFENAS/MACHADO",
+   "codigo_macro": 3116
+  },
+  {
+   "codigo": 31002,
+   "nome": "GUAXUPÉ",
+   "codigo_macro": 3116
+  },
+  {
+   "codigo": 31003,
+   "nome": "ITAJUBÁ",
+   "codigo_macro": 3115
+  },
+  {
+   "codigo": 31004,
+   "nome": "LAVRAS",
+   "codigo_macro": 3101
+  },
+  {
+   "codigo": 31006,
+   "nome": "POÇOS DE CALDAS",
+   "codigo_macro": 3115
+  },
+  {
+   "codigo": 31007,
+   "nome": "POUSO ALEGRE/SANTA RITA DO SAPUCAÍ",
+   "codigo_macro": 3115
+  },
+  {
+   "codigo": 31008,
+   "nome": "SÃO LOURENÇO",
+   "codigo_macro": 3101
+  },
+  {
+   "codigo": 31009,
+   "nome": "SÃO SEBASTIÃO DO PARAÍSO",
+   "codigo_macro": 3116
+  },
+  {
+   "codigo": 31010,
+   "nome": "TRÊS CORAÇÕES",
+   "codigo_macro": 3101
+  },
+  {
+   "codigo": 31011,
+   "nome": "TRÊS PONTAS",
+   "codigo_macro": 3101
+  },
+  {
+   "codigo": 31012,
+   "nome": "VARGINHA",
+   "codigo_macro": 3101
+  },
+  {
+   "codigo": 31013,
+   "nome": "BARBACENA",
+   "codigo_macro": 3102
+  },
+  {
+   "codigo": 31015,
+   "nome": "SÃO JOÃO DEL REI",
+   "codigo_macro": 3102
+  },
+  {
+   "codigo": 31016,
+   "nome": "BELO HORIZONTE/NOVA LIMA/SANTA LUZIA",
+   "codigo_macro": 3103
+  },
+  {
+   "codigo": 31017,
+   "nome": "BETIM",
+   "codigo_macro": 3103
+  },
+  {
+   "codigo": 31018,
+   "nome": "CONTAGEM",
+   "codigo_macro": 3103
+  },
+  {
+   "codigo": 31019,
+   "nome": "CURVELO",
+   "codigo_macro": 3103
+  },
+  {
+   "codigo": 31020,
+   "nome": "GUANHÃES",
+   "codigo_macro": 3103
+  },
+  {
+   "codigo": 31021,
+   "nome": "ITABIRA",
+   "codigo_macro": 3103
+  },
+  {
+   "codigo": 31022,
+   "nome": "OURO PRETO",
+   "codigo_macro": 3103
+  },
+  {
+   "codigo": 31023,
+   "nome": "JOÃO MONLEVADE",
+   "codigo_macro": 3103
+  },
+  {
+   "codigo": 31024,
+   "nome": "SETE LAGOAS",
+   "codigo_macro": 3103
+  },
+  {
+   "codigo": 31025,
+   "nome": "VESPASIANO/LAGOA SANTA",
+   "codigo_macro": 3103
+  },
+  {
+   "codigo": 31026,
+   "nome": "DIAMANTINA/ITAMARANDIBA",
+   "codigo_macro": 3104
+  },
+  {
+   "codigo": 31027,
+   "nome": "TURMALINA/MINAS NOVAS/CAPELINHA",
+   "codigo_macro": 3104
+  },
+  {
+   "codigo": 31028,
+   "nome": "BOM DESPACHO",
+   "codigo_macro": 3105
+  },
+  {
+   "codigo": 31030,
+   "nome": "FORMIGA",
+   "codigo_macro": 3105
+  },
+  {
+   "codigo": 31031,
+   "nome": "ITAÚNA",
+   "codigo_macro": 3105
+  },
+  {
+   "codigo": 31032,
+   "nome": "PARÁ DE MINAS/NOVA SERRANA",
+   "codigo_macro": 3105
+  },
+  {
+   "codigo": 31034,
+   "nome": "CARATINGA",
+   "codigo_macro": 3114
+  },
+  {
+   "codigo": 31035,
+   "nome": "CORONEL FABRICIANO/TIMÓTEO",
+   "codigo_macro": 3114
+  },
+  {
+   "codigo": 31036,
+   "nome": "GOVERNADOR VALADARES",
+   "codigo_macro": 3106
+  },
+  {
+   "codigo": 31037,
+   "nome": "IPATINGA",
+   "codigo_macro": 3114
+  },
+  {
+   "codigo": 31038,
+   "nome": "MANTENA/ITABIRINHA",
+   "codigo_macro": 3106
+  },
+  {
+   "codigo": 31040,
+   "nome": "RESPLENDOR",
+   "codigo_macro": 3106
+  },
+  {
+   "codigo": 31041,
+   "nome": "ALÉM PARAÍBA",
+   "codigo_macro": 3107
+  },
+  {
+   "codigo": 31042,
+   "nome": "CARANGOLA",
+   "codigo_macro": 3107
+  },
+  {
+   "codigo": 31044,
+   "nome": "LEOPOLDINA/CATAGUASES",
+   "codigo_macro": 3107
+  },
+  {
+   "codigo": 31045,
+   "nome": "MURIAÉ",
+   "codigo_macro": 3107
+  },
+  {
+   "codigo": 31046,
+   "nome": "SANTOS DUMONT",
+   "codigo_macro": 3107
+  },
+  {
+   "codigo": 31047,
+   "nome": "SÃO JOÃO NEPOMUCENO",
+   "codigo_macro": 3107
+  },
+  {
+   "codigo": 31048,
+   "nome": "UBÁ",
+   "codigo_macro": 3107
+  },
+  {
+   "codigo": 31050,
+   "nome": "CORAÇÃO DE JESUS",
+   "codigo_macro": 3108
+  },
+  {
+   "codigo": 31051,
+   "nome": "FRANCISCO SÁ",
+   "codigo_macro": 3108
+  },
+  {
+   "codigo": 31052,
+   "nome": "JANAÚBA/MONTE AZUL",
+   "codigo_macro": 3108
+  },
+  {
+   "codigo": 31053,
+   "nome": "JANUÁRIA",
+   "codigo_macro": 3108
+  },
+  {
+   "codigo": 31055,
+   "nome": "PIRAPORA",
+   "codigo_macro": 3108
+  },
+  {
+   "codigo": 31057,
+   "nome": "PATOS DE MINAS",
+   "codigo_macro": 3109
+  },
+  {
+   "codigo": 31058,
+   "nome": "UNAÍ/PARACATU",
+   "codigo_macro": 3109
+  },
+  {
+   "codigo": 31059,
+   "nome": "MANHUAÇU",
+   "codigo_macro": 3110
+  },
+  {
+   "codigo": 31060,
+   "nome": "PONTE NOVA",
+   "codigo_macro": 3110
+  },
+  {
+   "codigo": 31061,
+   "nome": "VIÇOSA",
+   "codigo_macro": 3110
+  },
+  {
+   "codigo": 31062,
+   "nome": "ÁGUAS FORMOSAS",
+   "codigo_macro": 3111
+  },
+  {
+   "codigo": 31064,
+   "nome": "ARAÇUAÍ",
+   "codigo_macro": 3104
+  },
+  {
+   "codigo": 31065,
+   "nome": "ITAOBIM",
+   "codigo_macro": 3111
+  },
+  {
+   "codigo": 31066,
+   "nome": "NANUQUE",
+   "codigo_macro": 3111
+  },
+  {
+   "codigo": 31067,
+   "nome": "PADRE PARAÍSO",
+   "codigo_macro": 3111
+  },
+  {
+   "codigo": 31068,
+   "nome": "PEDRA AZUL",
+   "codigo_macro": 3111
+  },
+  {
+   "codigo": 31070,
+   "nome": "ARAXÁ",
+   "codigo_macro": 3112
+  },
+  {
+   "codigo": 31071,
+   "nome": "FRUTAL/ITURAMA",
+   "codigo_macro": 3112
+  },
+  {
+   "codigo": 31072,
+   "nome": "UBERABA",
+   "codigo_macro": 3112
+  },
+  {
+   "codigo": 31073,
+   "nome": "ITUIUTABA",
+   "codigo_macro": 3113
+  },
+  {
+   "codigo": 31074,
+   "nome": "PATROCÍNIO/MONTE CARMELO",
+   "codigo_macro": 3113
+  },
+  {
+   "codigo": 31075,
+   "nome": "UBERLÂNDIA/ARAGUARI",
+   "codigo_macro": 3113
+  },
+  {
+   "codigo": 31076,
+   "nome": "MANGA",
+   "codigo_macro": 3108
+  },
+  {
+   "codigo": 31077,
+   "nome": "JOÃO PINHEIRO",
+   "codigo_macro": 3109
+  },
+  {
+   "codigo": 31078,
+   "nome": "CONGONHAS",
+   "codigo_macro": 3102
+  },
+  {
+   "codigo": 31079,
+   "nome": "CONSELHEIRO LAFAIETE",
+   "codigo_macro": 3102
+  },
+  {
+   "codigo": 31082,
+   "nome": "SÃO GOTARDO",
+   "codigo_macro": 3109
+  },
+  {
+   "codigo": 31083,
+   "nome": "BOCAIÚVA",
+   "codigo_macro": 3108
+  },
+  {
+   "codigo": 31084,
+   "nome": "MONTES CLAROS",
+   "codigo_macro": 3108
+  },
+  {
+   "codigo": 31085,
+   "nome": "TAIOBEIRAS",
+   "codigo_macro": 3108
+  },
+  {
+   "codigo": 31086,
+   "nome": "DIVINÓPOLIS",
+   "codigo_macro": 3105
+  },
+  {
+   "codigo": 31087,
+   "nome": "LAGOA DA PRATA/SANTO ANTÔNIO DO MONTE",
+   "codigo_macro": 3105
+  },
+  {
+   "codigo": 31088,
+   "nome": "OLIVEIRA/SANTO ANTÔNIO DO AMPARO",
+   "codigo_macro": 3105
+  },
+  {
+   "codigo": 31089,
+   "nome": "CAMPO BELO",
+   "codigo_macro": 3105
+  },
+  {
+   "codigo": 31090,
+   "nome": "LIMA DUARTE",
+   "codigo_macro": 3107
+  },
+  {
+   "codigo": 31091,
+   "nome": "CÁSSIA",
+   "codigo_macro": 3116
+  },
+  {
+   "codigo": 31092,
+   "nome": "PASSOS",
+   "codigo_macro": 3116
+  },
+  {
+   "codigo": 31093,
+   "nome": "PIUMHI",
+   "codigo_macro": 3116
+  },
+  {
+   "codigo": 31094,
+   "nome": "ALMENARA/JACINTO",
+   "codigo_macro": 3111
+  },
+  {
+   "codigo": 31095,
+   "nome": "SERRO",
+   "codigo_macro": 3104
+  },
+  {
+   "codigo": 31096,
+   "nome": "ITAMBACURI",
+   "codigo_macro": 3111
+  },
+  {
+   "codigo": 31097,
+   "nome": "JUIZ DE FORA",
+   "codigo_macro": 3107
+  },
+  {
+   "codigo": 31098,
+   "nome": "SALINAS",
+   "codigo_macro": 3108
+  },
+  {
+   "codigo": 31099,
+   "nome": "TEÓFILO OTONI/MALACACHETA",
+   "codigo_macro": 3111
+  },
+  {
+   "codigo": 31100,
+   "nome": "SÃO FRANCISCO",
+   "codigo_macro": 3108
+  },
+  {
+   "codigo": 31101,
+   "nome": "BRASÍLIA DE MINAS",
+   "codigo_macro": 3108
+  },
+  {
+   "codigo": 31102,
+   "nome": "PEÇANHA/SÃO JOÃO EVANGELISTA/SANTA MARIA DO SUAÇUÍ",
+   "codigo_macro": 3106
+  }
+ ],
+ "municipios": [
+  {
+   "codigo_ibge": "3100104",
+   "codigo_datasus": "310010",
+   "nome": "Abadia dos Dourados",
+   "populacao_ibge_2025": 6345,
+   "urs": "Uberlândia",
+   "codigo_micro": 31074,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3100203",
+   "codigo_datasus": "310020",
+   "nome": "Abaeté",
+   "populacao_ibge_2025": 23173,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3100302",
+   "codigo_datasus": "310030",
+   "nome": "Abre Campo",
+   "populacao_ibge_2025": 14354,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3100401",
+   "codigo_datasus": "310040",
+   "nome": "Acaiaca",
+   "populacao_ibge_2025": 3998,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3100500",
+   "codigo_datasus": "310050",
+   "nome": "Açucena",
+   "populacao_ibge_2025": 8926,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3100609",
+   "codigo_datasus": "310060",
+   "nome": "Água Boa",
+   "populacao_ibge_2025": 12391,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31102,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3100708",
+   "codigo_datasus": "310070",
+   "nome": "Água Comprida",
+   "populacao_ibge_2025": 2171,
+   "urs": "Uberaba",
+   "codigo_micro": 31072,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3100807",
+   "codigo_datasus": "310080",
+   "nome": "Aguanil",
+   "populacao_ibge_2025": 4509,
+   "urs": "Divinópolis",
+   "codigo_micro": 31089,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3100906",
+   "codigo_datasus": "310090",
+   "nome": "Águas Formosas",
+   "populacao_ibge_2025": 18850,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31062,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3101003",
+   "codigo_datasus": "310100",
+   "nome": "Águas Vermelhas",
+   "populacao_ibge_2025": 14567,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31068,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3101102",
+   "codigo_datasus": "310110",
+   "nome": "Aimorés",
+   "populacao_ibge_2025": 26212,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31040,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3101201",
+   "codigo_datasus": "310120",
+   "nome": "Aiuruoca",
+   "populacao_ibge_2025": 6389,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3101300",
+   "codigo_datasus": "310130",
+   "nome": "Alagoa",
+   "populacao_ibge_2025": 2820,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3101409",
+   "codigo_datasus": "310140",
+   "nome": "Albertina",
+   "populacao_ibge_2025": 3027,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31006,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3101508",
+   "codigo_datasus": "310150",
+   "nome": "Além Paraíba",
+   "populacao_ibge_2025": 31159,
+   "urs": "Leopoldina",
+   "codigo_micro": 31041,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3101607",
+   "codigo_datasus": "310160",
+   "nome": "Alfenas",
+   "populacao_ibge_2025": 82303,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3101631",
+   "codigo_datasus": "310163",
+   "nome": "Alfredo Vasconcelos",
+   "populacao_ibge_2025": 7236,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3101706",
+   "codigo_datasus": "310170",
+   "nome": "Almenara",
+   "populacao_ibge_2025": 42019,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3101805",
+   "codigo_datasus": "310180",
+   "nome": "Alpercata",
+   "populacao_ibge_2025": 7019,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3101904",
+   "codigo_datasus": "310190",
+   "nome": "Alpinópolis",
+   "populacao_ibge_2025": 18673,
+   "urs": "Passos",
+   "codigo_micro": 31092,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3102001",
+   "codigo_datasus": "310200",
+   "nome": "Alterosa",
+   "populacao_ibge_2025": 14272,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3102050",
+   "codigo_datasus": "310205",
+   "nome": "Alto Caparaó",
+   "populacao_ibge_2025": 6014,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3153509",
+   "codigo_datasus": "315350",
+   "nome": "Alto Jequitibá",
+   "populacao_ibge_2025": 8606,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3102100",
+   "codigo_datasus": "310210",
+   "nome": "Alto Rio Doce",
+   "populacao_ibge_2025": 10931,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3102209",
+   "codigo_datasus": "310220",
+   "nome": "Alvarenga",
+   "populacao_ibge_2025": 3983,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3102308",
+   "codigo_datasus": "310230",
+   "nome": "Alvinópolis",
+   "populacao_ibge_2025": 15358,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3102407",
+   "codigo_datasus": "310240",
+   "nome": "Alvorada de Minas",
+   "populacao_ibge_2025": 4359,
+   "urs": "Diamantina",
+   "codigo_micro": 31095,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3102506",
+   "codigo_datasus": "310250",
+   "nome": "Amparo do Serra",
+   "populacao_ibge_2025": 4574,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3102605",
+   "codigo_datasus": "310260",
+   "nome": "Andradas",
+   "populacao_ibge_2025": 42501,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31006,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3102803",
+   "codigo_datasus": "310280",
+   "nome": "Andrelândia",
+   "populacao_ibge_2025": 12163,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31090,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3102852",
+   "codigo_datasus": "310285",
+   "nome": "Angelândia",
+   "populacao_ibge_2025": 7849,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31099,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3102902",
+   "codigo_datasus": "310290",
+   "nome": "Antônio Carlos",
+   "populacao_ibge_2025": 11350,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3103009",
+   "codigo_datasus": "310300",
+   "nome": "Antônio Dias",
+   "populacao_ibge_2025": 9375,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31035,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3103108",
+   "codigo_datasus": "310310",
+   "nome": "Antônio Prado de Minas",
+   "populacao_ibge_2025": 1552,
+   "urs": "Ubá",
+   "codigo_micro": 31045,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3103207",
+   "codigo_datasus": "310320",
+   "nome": "Araçaí",
+   "populacao_ibge_2025": 2222,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3103306",
+   "codigo_datasus": "310330",
+   "nome": "Aracitaba",
+   "populacao_ibge_2025": 2095,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31046,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3103405",
+   "codigo_datasus": "310340",
+   "nome": "Araçuaí",
+   "populacao_ibge_2025": 35185,
+   "urs": "Diamantina",
+   "codigo_micro": 31064,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3103504",
+   "codigo_datasus": "310350",
+   "nome": "Araguari",
+   "populacao_ibge_2025": 123432,
+   "urs": "Uberlândia",
+   "codigo_micro": 31075,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3103603",
+   "codigo_datasus": "310360",
+   "nome": "Arantina",
+   "populacao_ibge_2025": 2998,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31090,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3103702",
+   "codigo_datasus": "310370",
+   "nome": "Araponga",
+   "populacao_ibge_2025": 8218,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31061,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3103751",
+   "codigo_datasus": "310375",
+   "nome": "Araporã",
+   "populacao_ibge_2025": 9069,
+   "urs": "Uberlândia",
+   "codigo_micro": 31075,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3103801",
+   "codigo_datasus": "310380",
+   "nome": "Arapuá",
+   "populacao_ibge_2025": 2668,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31082,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3103900",
+   "codigo_datasus": "310390",
+   "nome": "Araújos",
+   "populacao_ibge_2025": 9634,
+   "urs": "Divinópolis",
+   "codigo_micro": 31086,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3104007",
+   "codigo_datasus": "310400",
+   "nome": "Araxá",
+   "populacao_ibge_2025": 118786,
+   "urs": "Uberaba",
+   "codigo_micro": 31070,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3104106",
+   "codigo_datasus": "310410",
+   "nome": "Arceburgo",
+   "populacao_ibge_2025": 9335,
+   "urs": "Alfenas",
+   "codigo_micro": 31002,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3104205",
+   "codigo_datasus": "310420",
+   "nome": "Arcos",
+   "populacao_ibge_2025": 43653,
+   "urs": "Divinópolis",
+   "codigo_micro": 31030,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3104304",
+   "codigo_datasus": "310430",
+   "nome": "Areado",
+   "populacao_ibge_2025": 14229,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3104403",
+   "codigo_datasus": "310440",
+   "nome": "Argirita",
+   "populacao_ibge_2025": 2715,
+   "urs": "Leopoldina",
+   "codigo_micro": 31044,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3104452",
+   "codigo_datasus": "310445",
+   "nome": "Aricanduva",
+   "populacao_ibge_2025": 4820,
+   "urs": "Diamantina",
+   "codigo_micro": 31027,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3104502",
+   "codigo_datasus": "310450",
+   "nome": "Arinos",
+   "populacao_ibge_2025": 17586,
+   "urs": "Unaí",
+   "codigo_micro": 31058,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3104601",
+   "codigo_datasus": "310460",
+   "nome": "Astolfo Dutra",
+   "populacao_ibge_2025": 14633,
+   "urs": "Leopoldina",
+   "codigo_micro": 31044,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3104700",
+   "codigo_datasus": "310470",
+   "nome": "Ataléia",
+   "populacao_ibge_2025": 13936,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31099,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3104809",
+   "codigo_datasus": "310480",
+   "nome": "Augusto de Lima",
+   "populacao_ibge_2025": 4572,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31019,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3104908",
+   "codigo_datasus": "310490",
+   "nome": "Baependi",
+   "populacao_ibge_2025": 18782,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3105004",
+   "codigo_datasus": "310500",
+   "nome": "Baldim",
+   "populacao_ibge_2025": 7595,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3105103",
+   "codigo_datasus": "310510",
+   "nome": "Bambuí",
+   "populacao_ibge_2025": 24203,
+   "urs": "Divinópolis",
+   "codigo_micro": 31030,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3105202",
+   "codigo_datasus": "310520",
+   "nome": "Bandeira",
+   "populacao_ibge_2025": 4811,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3105301",
+   "codigo_datasus": "310530",
+   "nome": "Bandeira do Sul",
+   "populacao_ibge_2025": 6183,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3105400",
+   "codigo_datasus": "310540",
+   "nome": "Barão de Cocais",
+   "populacao_ibge_2025": 32264,
+   "urs": "Itabira",
+   "codigo_micro": 31021,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3105509",
+   "codigo_datasus": "310550",
+   "nome": "Barão de Monte Alto",
+   "populacao_ibge_2025": 4952,
+   "urs": "Ubá",
+   "codigo_micro": 31045,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3105608",
+   "codigo_datasus": "310560",
+   "nome": "Barbacena",
+   "populacao_ibge_2025": 129695,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3105707",
+   "codigo_datasus": "310570",
+   "nome": "Barra Longa",
+   "populacao_ibge_2025": 5717,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3105905",
+   "codigo_datasus": "310590",
+   "nome": "Barroso",
+   "populacao_ibge_2025": 20604,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3106002",
+   "codigo_datasus": "310600",
+   "nome": "Bela Vista de Minas",
+   "populacao_ibge_2025": 10427,
+   "urs": "Itabira",
+   "codigo_micro": 31023,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3106101",
+   "codigo_datasus": "310610",
+   "nome": "Belmiro Braga",
+   "populacao_ibge_2025": 3292,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31097,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3106200",
+   "codigo_datasus": "310620",
+   "nome": "Belo Horizonte",
+   "populacao_ibge_2025": 2415872,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31016,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3106309",
+   "codigo_datasus": "310630",
+   "nome": "Belo Oriente",
+   "populacao_ibge_2025": 24546,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3106408",
+   "codigo_datasus": "310640",
+   "nome": "Belo Vale",
+   "populacao_ibge_2025": 9012,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31016,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3106507",
+   "codigo_datasus": "310650",
+   "nome": "Berilo",
+   "populacao_ibge_2025": 9638,
+   "urs": "Diamantina",
+   "codigo_micro": 31064,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3106655",
+   "codigo_datasus": "310665",
+   "nome": "Berizal",
+   "populacao_ibge_2025": 4270,
+   "urs": "Montes Claros",
+   "codigo_micro": 31085,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3106606",
+   "codigo_datasus": "310660",
+   "nome": "Bertópolis",
+   "populacao_ibge_2025": 4546,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31062,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3106705",
+   "codigo_datasus": "310670",
+   "nome": "Betim",
+   "populacao_ibge_2025": 431433,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31017,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3106804",
+   "codigo_datasus": "310680",
+   "nome": "Bias Fortes",
+   "populacao_ibge_2025": 3367,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31090,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3106903",
+   "codigo_datasus": "310690",
+   "nome": "Bicas",
+   "populacao_ibge_2025": 14358,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31047,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3107000",
+   "codigo_datasus": "310700",
+   "nome": "Biquinhas",
+   "populacao_ibge_2025": 2397,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3107109",
+   "codigo_datasus": "310710",
+   "nome": "Boa Esperança",
+   "populacao_ibge_2025": 41443,
+   "urs": "Varginha",
+   "codigo_micro": 31011,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3107208",
+   "codigo_datasus": "310720",
+   "nome": "Bocaina de Minas",
+   "populacao_ibge_2025": 5530,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31090,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3107307",
+   "codigo_datasus": "310730",
+   "nome": "Bocaiúva",
+   "populacao_ibge_2025": 49797,
+   "urs": "Montes Claros",
+   "codigo_micro": 31083,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3107406",
+   "codigo_datasus": "310740",
+   "nome": "Bom Despacho",
+   "populacao_ibge_2025": 54377,
+   "urs": "Divinópolis",
+   "codigo_micro": 31028,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3107505",
+   "codigo_datasus": "310750",
+   "nome": "Bom Jardim de Minas",
+   "populacao_ibge_2025": 6988,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31090,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3107604",
+   "codigo_datasus": "310760",
+   "nome": "Bom Jesus da Penha",
+   "populacao_ibge_2025": 4677,
+   "urs": "Passos",
+   "codigo_micro": 31092,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3107703",
+   "codigo_datasus": "310770",
+   "nome": "Bom Jesus do Amparo",
+   "populacao_ibge_2025": 5786,
+   "urs": "Itabira",
+   "codigo_micro": 31021,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3107802",
+   "codigo_datasus": "310780",
+   "nome": "Bom Jesus do Galho",
+   "populacao_ibge_2025": 14719,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31034,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3107901",
+   "codigo_datasus": "310790",
+   "nome": "Bom Repouso",
+   "populacao_ibge_2025": 13312,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3108008",
+   "codigo_datasus": "310800",
+   "nome": "Bom Sucesso",
+   "populacao_ibge_2025": 17515,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3108107",
+   "codigo_datasus": "310810",
+   "nome": "Bonfim",
+   "populacao_ibge_2025": 7710,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31017,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3108206",
+   "codigo_datasus": "310820",
+   "nome": "Bonfinópolis de Minas",
+   "populacao_ibge_2025": 5600,
+   "urs": "Unaí",
+   "codigo_micro": 31058,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3108255",
+   "codigo_datasus": "310825",
+   "nome": "Bonito de Minas",
+   "populacao_ibge_2025": 10525,
+   "urs": "Januária",
+   "codigo_micro": 31053,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3108305",
+   "codigo_datasus": "310830",
+   "nome": "Borda da Mata",
+   "populacao_ibge_2025": 17837,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3108404",
+   "codigo_datasus": "310840",
+   "nome": "Botelhos",
+   "populacao_ibge_2025": 15141,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3108503",
+   "codigo_datasus": "310850",
+   "nome": "Botumirim",
+   "populacao_ibge_2025": 5806,
+   "urs": "Montes Claros",
+   "codigo_micro": 31051,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3108701",
+   "codigo_datasus": "310870",
+   "nome": "Brás Pires",
+   "populacao_ibge_2025": 4296,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3108552",
+   "codigo_datasus": "310855",
+   "nome": "Brasilândia de Minas",
+   "populacao_ibge_2025": 15485,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31077,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3108602",
+   "codigo_datasus": "310860",
+   "nome": "Brasília de Minas",
+   "populacao_ibge_2025": 33262,
+   "urs": "Januária",
+   "codigo_micro": 31101,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3108800",
+   "codigo_datasus": "310880",
+   "nome": "Braúnas",
+   "populacao_ibge_2025": 4445,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3108909",
+   "codigo_datasus": "310890",
+   "nome": "Brazópolis",
+   "populacao_ibge_2025": 14491,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3109006",
+   "codigo_datasus": "310900",
+   "nome": "Brumadinho",
+   "populacao_ibge_2025": 41090,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31017,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3109105",
+   "codigo_datasus": "310910",
+   "nome": "Bueno Brandão",
+   "populacao_ibge_2025": 11168,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3109204",
+   "codigo_datasus": "310920",
+   "nome": "Buenópolis",
+   "populacao_ibge_2025": 9171,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31019,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3109253",
+   "codigo_datasus": "310925",
+   "nome": "Bugre",
+   "populacao_ibge_2025": 4159,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3109303",
+   "codigo_datasus": "310930",
+   "nome": "Buritis",
+   "populacao_ibge_2025": 24779,
+   "urs": "Unaí",
+   "codigo_micro": 31058,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3109402",
+   "codigo_datasus": "310940",
+   "nome": "Buritizeiro",
+   "populacao_ibge_2025": 23908,
+   "urs": "Pirapora",
+   "codigo_micro": 31055,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3109451",
+   "codigo_datasus": "310945",
+   "nome": "Cabeceira Grande",
+   "populacao_ibge_2025": 6811,
+   "urs": "Unaí",
+   "codigo_micro": 31058,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3109501",
+   "codigo_datasus": "310950",
+   "nome": "Cabo Verde",
+   "populacao_ibge_2025": 11269,
+   "urs": "Alfenas",
+   "codigo_micro": 31002,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3109600",
+   "codigo_datasus": "310960",
+   "nome": "Cachoeira da Prata",
+   "populacao_ibge_2025": 3785,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3109709",
+   "codigo_datasus": "310970",
+   "nome": "Cachoeira de Minas",
+   "populacao_ibge_2025": 12302,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3102704",
+   "codigo_datasus": "310270",
+   "nome": "Cachoeira de Pajeú",
+   "populacao_ibge_2025": 9347,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31068,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3109808",
+   "codigo_datasus": "310980",
+   "nome": "Cachoeira Dourada",
+   "populacao_ibge_2025": 2337,
+   "urs": "Ituiutaba",
+   "codigo_micro": 31073,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3109907",
+   "codigo_datasus": "310990",
+   "nome": "Caetanópolis",
+   "populacao_ibge_2025": 11906,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3110004",
+   "codigo_datasus": "311000",
+   "nome": "Caeté",
+   "populacao_ibge_2025": 39775,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31016,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3110103",
+   "codigo_datasus": "311010",
+   "nome": "Caiana",
+   "populacao_ibge_2025": 5484,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31042,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3110202",
+   "codigo_datasus": "311020",
+   "nome": "Cajuri",
+   "populacao_ibge_2025": 4191,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31061,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3110301",
+   "codigo_datasus": "311030",
+   "nome": "Caldas",
+   "populacao_ibge_2025": 14628,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31006,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3110400",
+   "codigo_datasus": "311040",
+   "nome": "Camacho",
+   "populacao_ibge_2025": 2851,
+   "urs": "Divinópolis",
+   "codigo_micro": 31089,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3110509",
+   "codigo_datasus": "311050",
+   "nome": "Camanducaia",
+   "populacao_ibge_2025": 27860,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3110608",
+   "codigo_datasus": "311060",
+   "nome": "Cambuí",
+   "populacao_ibge_2025": 31066,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3110707",
+   "codigo_datasus": "311070",
+   "nome": "Cambuquira",
+   "populacao_ibge_2025": 12551,
+   "urs": "Varginha",
+   "codigo_micro": 31010,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3110806",
+   "codigo_datasus": "311080",
+   "nome": "Campanário",
+   "populacao_ibge_2025": 2884,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31096,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3110905",
+   "codigo_datasus": "311090",
+   "nome": "Campanha",
+   "populacao_ibge_2025": 16372,
+   "urs": "Varginha",
+   "codigo_micro": 31012,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3111002",
+   "codigo_datasus": "311100",
+   "nome": "Campestre",
+   "populacao_ibge_2025": 21155,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3111101",
+   "codigo_datasus": "311110",
+   "nome": "Campina Verde",
+   "populacao_ibge_2025": 18188,
+   "urs": "Ituiutaba",
+   "codigo_micro": 31073,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3111150",
+   "codigo_datasus": "311115",
+   "nome": "Campo Azul",
+   "populacao_ibge_2025": 3806,
+   "urs": "Januária",
+   "codigo_micro": 31101,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3111200",
+   "codigo_datasus": "311120",
+   "nome": "Campo Belo",
+   "populacao_ibge_2025": 54027,
+   "urs": "Divinópolis",
+   "codigo_micro": 31089,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3111309",
+   "codigo_datasus": "311130",
+   "nome": "Campo do Meio",
+   "populacao_ibge_2025": 11625,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3111408",
+   "codigo_datasus": "311140",
+   "nome": "Campo Florido",
+   "populacao_ibge_2025": 8931,
+   "urs": "Uberaba",
+   "codigo_micro": 31072,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3111507",
+   "codigo_datasus": "311150",
+   "nome": "Campos Altos",
+   "populacao_ibge_2025": 13076,
+   "urs": "Uberaba",
+   "codigo_micro": 31070,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3111606",
+   "codigo_datasus": "311160",
+   "nome": "Campos Gerais",
+   "populacao_ibge_2025": 26749,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3111903",
+   "codigo_datasus": "311190",
+   "nome": "Cana Verde",
+   "populacao_ibge_2025": 5342,
+   "urs": "Divinópolis",
+   "codigo_micro": 31089,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3111705",
+   "codigo_datasus": "311170",
+   "nome": "Canaã",
+   "populacao_ibge_2025": 4839,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31061,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3111804",
+   "codigo_datasus": "311180",
+   "nome": "Canápolis",
+   "populacao_ibge_2025": 10716,
+   "urs": "Ituiutaba",
+   "codigo_micro": 31073,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3112000",
+   "codigo_datasus": "311200",
+   "nome": "Candeias",
+   "populacao_ibge_2025": 14211,
+   "urs": "Divinópolis",
+   "codigo_micro": 31089,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3112059",
+   "codigo_datasus": "311205",
+   "nome": "Cantagalo",
+   "populacao_ibge_2025": 4029,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31102,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3112109",
+   "codigo_datasus": "311210",
+   "nome": "Caparaó",
+   "populacao_ibge_2025": 5138,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31042,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3112208",
+   "codigo_datasus": "311220",
+   "nome": "Capela Nova",
+   "populacao_ibge_2025": 4397,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3112307",
+   "codigo_datasus": "311230",
+   "nome": "Capelinha",
+   "populacao_ibge_2025": 41858,
+   "urs": "Diamantina",
+   "codigo_micro": 31027,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3112406",
+   "codigo_datasus": "311240",
+   "nome": "Capetinga",
+   "populacao_ibge_2025": 6627,
+   "urs": "Passos",
+   "codigo_micro": 31091,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3112505",
+   "codigo_datasus": "311250",
+   "nome": "Capim Branco",
+   "populacao_ibge_2025": 11210,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3112604",
+   "codigo_datasus": "311260",
+   "nome": "Capinópolis",
+   "populacao_ibge_2025": 14872,
+   "urs": "Ituiutaba",
+   "codigo_micro": 31073,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3112653",
+   "codigo_datasus": "311265",
+   "nome": "Capitão Andrade",
+   "populacao_ibge_2025": 4634,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3112703",
+   "codigo_datasus": "311270",
+   "nome": "Capitão Enéas",
+   "populacao_ibge_2025": 14403,
+   "urs": "Montes Claros",
+   "codigo_micro": 31051,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3112802",
+   "codigo_datasus": "311280",
+   "nome": "Capitólio",
+   "populacao_ibge_2025": 10991,
+   "urs": "Passos",
+   "codigo_micro": 31093,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3112901",
+   "codigo_datasus": "311290",
+   "nome": "Caputira",
+   "populacao_ibge_2025": 9128,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3113008",
+   "codigo_datasus": "311300",
+   "nome": "Caraí",
+   "populacao_ibge_2025": 19511,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31067,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3113107",
+   "codigo_datasus": "311310",
+   "nome": "Caranaíba",
+   "populacao_ibge_2025": 2942,
+   "urs": "Barbacena",
+   "codigo_micro": 31079,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3113206",
+   "codigo_datasus": "311320",
+   "nome": "Carandaí",
+   "populacao_ibge_2025": 24403,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3113305",
+   "codigo_datasus": "311330",
+   "nome": "Carangola",
+   "populacao_ibge_2025": 32134,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31042,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3113404",
+   "codigo_datasus": "311340",
+   "nome": "Caratinga",
+   "populacao_ibge_2025": 90890,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31034,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3113503",
+   "codigo_datasus": "311350",
+   "nome": "Carbonita",
+   "populacao_ibge_2025": 8603,
+   "urs": "Diamantina",
+   "codigo_micro": 31026,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3113602",
+   "codigo_datasus": "311360",
+   "nome": "Careaçu",
+   "populacao_ibge_2025": 7062,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3113701",
+   "codigo_datasus": "311370",
+   "nome": "Carlos Chagas",
+   "populacao_ibge_2025": 18783,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31066,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3113800",
+   "codigo_datasus": "311380",
+   "nome": "Carmésia",
+   "populacao_ibge_2025": 2693,
+   "urs": "Itabira",
+   "codigo_micro": 31020,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3113909",
+   "codigo_datasus": "311390",
+   "nome": "Carmo da Cachoeira",
+   "populacao_ibge_2025": 11767,
+   "urs": "Varginha",
+   "codigo_micro": 31010,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3114006",
+   "codigo_datasus": "311400",
+   "nome": "Carmo da Mata",
+   "populacao_ibge_2025": 11291,
+   "urs": "Divinópolis",
+   "codigo_micro": 31088,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3114105",
+   "codigo_datasus": "311410",
+   "nome": "Carmo de Minas",
+   "populacao_ibge_2025": 14125,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3114204",
+   "codigo_datasus": "311420",
+   "nome": "Carmo do Cajuru",
+   "populacao_ibge_2025": 24581,
+   "urs": "Divinópolis",
+   "codigo_micro": 31086,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3114303",
+   "codigo_datasus": "311430",
+   "nome": "Carmo do Paranaíba",
+   "populacao_ibge_2025": 29885,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31082,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3114402",
+   "codigo_datasus": "311440",
+   "nome": "Carmo do Rio Claro",
+   "populacao_ibge_2025": 21506,
+   "urs": "Passos",
+   "codigo_micro": 31092,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3114501",
+   "codigo_datasus": "311450",
+   "nome": "Carmópolis de Minas",
+   "populacao_ibge_2025": 18561,
+   "urs": "Divinópolis",
+   "codigo_micro": 31088,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3114550",
+   "codigo_datasus": "311455",
+   "nome": "Carneirinho",
+   "populacao_ibge_2025": 9633,
+   "urs": "Uberaba",
+   "codigo_micro": 31071,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3114600",
+   "codigo_datasus": "311460",
+   "nome": "Carrancas",
+   "populacao_ibge_2025": 4161,
+   "urs": "Varginha",
+   "codigo_micro": 31004,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3114709",
+   "codigo_datasus": "311470",
+   "nome": "Carvalhópolis",
+   "populacao_ibge_2025": 3419,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3114808",
+   "codigo_datasus": "311480",
+   "nome": "Carvalhos",
+   "populacao_ibge_2025": 4503,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3114907",
+   "codigo_datasus": "311490",
+   "nome": "Casa Grande",
+   "populacao_ibge_2025": 2260,
+   "urs": "Barbacena",
+   "codigo_micro": 31079,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3115003",
+   "codigo_datasus": "311500",
+   "nome": "Cascalho Rico",
+   "populacao_ibge_2025": 2751,
+   "urs": "Uberlândia",
+   "codigo_micro": 31075,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3115102",
+   "codigo_datasus": "311510",
+   "nome": "Cássia",
+   "populacao_ibge_2025": 17491,
+   "urs": "Passos",
+   "codigo_micro": 31091,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3115300",
+   "codigo_datasus": "311530",
+   "nome": "Cataguases",
+   "populacao_ibge_2025": 67732,
+   "urs": "Leopoldina",
+   "codigo_micro": 31044,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3115359",
+   "codigo_datasus": "311535",
+   "nome": "Catas Altas",
+   "populacao_ibge_2025": 5706,
+   "urs": "Itabira",
+   "codigo_micro": 31021,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3115409",
+   "codigo_datasus": "311540",
+   "nome": "Catas Altas da Noruega",
+   "populacao_ibge_2025": 3124,
+   "urs": "Barbacena",
+   "codigo_micro": 31079,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3115458",
+   "codigo_datasus": "311545",
+   "nome": "Catuji",
+   "populacao_ibge_2025": 7248,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31067,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3115474",
+   "codigo_datasus": "311547",
+   "nome": "Catuti",
+   "populacao_ibge_2025": 4788,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3115508",
+   "codigo_datasus": "311550",
+   "nome": "Caxambu",
+   "populacao_ibge_2025": 21412,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3115607",
+   "codigo_datasus": "311560",
+   "nome": "Cedro do Abaeté",
+   "populacao_ibge_2025": 1084,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3115706",
+   "codigo_datasus": "311570",
+   "nome": "Central de Minas",
+   "populacao_ibge_2025": 6213,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31038,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3115805",
+   "codigo_datasus": "311580",
+   "nome": "Centralina",
+   "populacao_ibge_2025": 10447,
+   "urs": "Ituiutaba",
+   "codigo_micro": 31073,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3115904",
+   "codigo_datasus": "311590",
+   "nome": "Chácara",
+   "populacao_ibge_2025": 3194,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31097,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3116001",
+   "codigo_datasus": "311600",
+   "nome": "Chalé",
+   "populacao_ibge_2025": 6289,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3116100",
+   "codigo_datasus": "311610",
+   "nome": "Chapada do Norte",
+   "populacao_ibge_2025": 9763,
+   "urs": "Diamantina",
+   "codigo_micro": 31027,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3116159",
+   "codigo_datasus": "311615",
+   "nome": "Chapada Gaúcha",
+   "populacao_ibge_2025": 12904,
+   "urs": "Unaí",
+   "codigo_micro": 31058,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3116209",
+   "codigo_datasus": "311620",
+   "nome": "Chiador",
+   "populacao_ibge_2025": 2868,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31097,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3116308",
+   "codigo_datasus": "311630",
+   "nome": "Cipotânea",
+   "populacao_ibge_2025": 5549,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3116407",
+   "codigo_datasus": "311640",
+   "nome": "Claraval",
+   "populacao_ibge_2025": 4786,
+   "urs": "Passos",
+   "codigo_micro": 31091,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3116506",
+   "codigo_datasus": "311650",
+   "nome": "Claro dos Poções",
+   "populacao_ibge_2025": 7230,
+   "urs": "Montes Claros",
+   "codigo_micro": 31084,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3116605",
+   "codigo_datasus": "311660",
+   "nome": "Cláudio",
+   "populacao_ibge_2025": 31936,
+   "urs": "Divinópolis",
+   "codigo_micro": 31086,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3116704",
+   "codigo_datasus": "311670",
+   "nome": "Coimbra",
+   "populacao_ibge_2025": 7293,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3116803",
+   "codigo_datasus": "311680",
+   "nome": "Coluna",
+   "populacao_ibge_2025": 8206,
+   "urs": "Diamantina",
+   "codigo_micro": 31026,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3116902",
+   "codigo_datasus": "311690",
+   "nome": "Comendador Gomes",
+   "populacao_ibge_2025": 2804,
+   "urs": "Uberaba",
+   "codigo_micro": 31071,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3117009",
+   "codigo_datasus": "311700",
+   "nome": "Comercinho",
+   "populacao_ibge_2025": 6540,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31065,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3117108",
+   "codigo_datasus": "311710",
+   "nome": "Conceição da Aparecida",
+   "populacao_ibge_2025": 10705,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3115201",
+   "codigo_datasus": "311520",
+   "nome": "Conceição da Barra de Minas",
+   "populacao_ibge_2025": 3576,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3117306",
+   "codigo_datasus": "311730",
+   "nome": "Conceição das Alagoas",
+   "populacao_ibge_2025": 30278,
+   "urs": "Uberaba",
+   "codigo_micro": 31072,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3117207",
+   "codigo_datasus": "311720",
+   "nome": "Conceição das Pedras",
+   "populacao_ibge_2025": 2840,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3117405",
+   "codigo_datasus": "311740",
+   "nome": "Conceição de Ipanema",
+   "populacao_ibge_2025": 4503,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3117504",
+   "codigo_datasus": "311750",
+   "nome": "Conceição do Mato Dentro",
+   "populacao_ibge_2025": 24559,
+   "urs": "Diamantina",
+   "codigo_micro": 31095,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3117603",
+   "codigo_datasus": "311760",
+   "nome": "Conceição do Pará",
+   "populacao_ibge_2025": 5584,
+   "urs": "Divinópolis",
+   "codigo_micro": 31032,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3117702",
+   "codigo_datasus": "311770",
+   "nome": "Conceição do Rio Verde",
+   "populacao_ibge_2025": 12765,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3117801",
+   "codigo_datasus": "311780",
+   "nome": "Conceição dos Ouros",
+   "populacao_ibge_2025": 11218,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3117836",
+   "codigo_datasus": "311783",
+   "nome": "Cônego Marinho",
+   "populacao_ibge_2025": 7433,
+   "urs": "Januária",
+   "codigo_micro": 31053,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3117876",
+   "codigo_datasus": "311787",
+   "nome": "Confins",
+   "populacao_ibge_2025": 7758,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31025,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3117900",
+   "codigo_datasus": "311790",
+   "nome": "Congonhal",
+   "populacao_ibge_2025": 11444,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3118007",
+   "codigo_datasus": "311800",
+   "nome": "Congonhas",
+   "populacao_ibge_2025": 55272,
+   "urs": "Barbacena",
+   "codigo_micro": 31078,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3118106",
+   "codigo_datasus": "311810",
+   "nome": "Congonhas do Norte",
+   "populacao_ibge_2025": 4924,
+   "urs": "Diamantina",
+   "codigo_micro": 31026,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3118205",
+   "codigo_datasus": "311820",
+   "nome": "Conquista",
+   "populacao_ibge_2025": 6878,
+   "urs": "Uberaba",
+   "codigo_micro": 31072,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3118304",
+   "codigo_datasus": "311830",
+   "nome": "Conselheiro Lafaiete",
+   "populacao_ibge_2025": 138946,
+   "urs": "Barbacena",
+   "codigo_micro": 31079,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3118403",
+   "codigo_datasus": "311840",
+   "nome": "Conselheiro Pena",
+   "populacao_ibge_2025": 21052,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31040,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3118502",
+   "codigo_datasus": "311850",
+   "nome": "Consolação",
+   "populacao_ibge_2025": 1569,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3118601",
+   "codigo_datasus": "311860",
+   "nome": "Contagem",
+   "populacao_ibge_2025": 651718,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31018,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3118700",
+   "codigo_datasus": "311870",
+   "nome": "Coqueiral",
+   "populacao_ibge_2025": 9188,
+   "urs": "Varginha",
+   "codigo_micro": 31011,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3118809",
+   "codigo_datasus": "311880",
+   "nome": "Coração de Jesus",
+   "populacao_ibge_2025": 26138,
+   "urs": "Montes Claros",
+   "codigo_micro": 31050,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3118908",
+   "codigo_datasus": "311890",
+   "nome": "Cordisburgo",
+   "populacao_ibge_2025": 7535,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3119005",
+   "codigo_datasus": "311900",
+   "nome": "Cordislândia",
+   "populacao_ibge_2025": 3236,
+   "urs": "Varginha",
+   "codigo_micro": 31012,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3119104",
+   "codigo_datasus": "311910",
+   "nome": "Corinto",
+   "populacao_ibge_2025": 23988,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31019,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3119203",
+   "codigo_datasus": "311920",
+   "nome": "Coroaci",
+   "populacao_ibge_2025": 11240,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3119302",
+   "codigo_datasus": "311930",
+   "nome": "Coromandel",
+   "populacao_ibge_2025": 30114,
+   "urs": "Uberlândia",
+   "codigo_micro": 31074,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3119401",
+   "codigo_datasus": "311940",
+   "nome": "Coronel Fabriciano",
+   "populacao_ibge_2025": 108708,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31035,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3119500",
+   "codigo_datasus": "311950",
+   "nome": "Coronel Murta",
+   "populacao_ibge_2025": 8237,
+   "urs": "Diamantina",
+   "codigo_micro": 31064,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3119609",
+   "codigo_datasus": "311960",
+   "nome": "Coronel Pacheco",
+   "populacao_ibge_2025": 2789,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31097,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3119708",
+   "codigo_datasus": "311970",
+   "nome": "Coronel Xavier Chaves",
+   "populacao_ibge_2025": 3599,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3119807",
+   "codigo_datasus": "311980",
+   "nome": "Córrego Danta",
+   "populacao_ibge_2025": 2956,
+   "urs": "Divinópolis",
+   "codigo_micro": 31028,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3119906",
+   "codigo_datasus": "311990",
+   "nome": "Córrego do Bom Jesus",
+   "populacao_ibge_2025": 4462,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3119955",
+   "codigo_datasus": "311995",
+   "nome": "Córrego Fundo",
+   "populacao_ibge_2025": 6333,
+   "urs": "Divinópolis",
+   "codigo_micro": 31030,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3120003",
+   "codigo_datasus": "312000",
+   "nome": "Córrego Novo",
+   "populacao_ibge_2025": 2900,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31035,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3120102",
+   "codigo_datasus": "312010",
+   "nome": "Couto de Magalhães de Minas",
+   "populacao_ibge_2025": 4351,
+   "urs": "Diamantina",
+   "codigo_micro": 31026,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3120151",
+   "codigo_datasus": "312015",
+   "nome": "Crisólita",
+   "populacao_ibge_2025": 5256,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31062,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3120201",
+   "codigo_datasus": "312020",
+   "nome": "Cristais",
+   "populacao_ibge_2025": 12634,
+   "urs": "Divinópolis",
+   "codigo_micro": 31089,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3120300",
+   "codigo_datasus": "312030",
+   "nome": "Cristália",
+   "populacao_ibge_2025": 5133,
+   "urs": "Montes Claros",
+   "codigo_micro": 31051,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3120409",
+   "codigo_datasus": "312040",
+   "nome": "Cristiano Otoni",
+   "populacao_ibge_2025": 4719,
+   "urs": "Barbacena",
+   "codigo_micro": 31079,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3120508",
+   "codigo_datasus": "312050",
+   "nome": "Cristina",
+   "populacao_ibge_2025": 10643,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3120607",
+   "codigo_datasus": "312060",
+   "nome": "Crucilândia",
+   "populacao_ibge_2025": 5674,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31017,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3120706",
+   "codigo_datasus": "312070",
+   "nome": "Cruzeiro da Fortaleza",
+   "populacao_ibge_2025": 3616,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31057,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3120805",
+   "codigo_datasus": "312080",
+   "nome": "Cruzília",
+   "populacao_ibge_2025": 15831,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3120839",
+   "codigo_datasus": "312083",
+   "nome": "Cuparaque",
+   "populacao_ibge_2025": 3958,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31040,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3120870",
+   "codigo_datasus": "312087",
+   "nome": "Curral de Dentro",
+   "populacao_ibge_2025": 7662,
+   "urs": "Montes Claros",
+   "codigo_micro": 31085,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3120904",
+   "codigo_datasus": "312090",
+   "nome": "Curvelo",
+   "populacao_ibge_2025": 84297,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31019,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3121001",
+   "codigo_datasus": "312100",
+   "nome": "Datas",
+   "populacao_ibge_2025": 5635,
+   "urs": "Diamantina",
+   "codigo_micro": 31026,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3121100",
+   "codigo_datasus": "312110",
+   "nome": "Delfim Moreira",
+   "populacao_ibge_2025": 8133,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3121209",
+   "codigo_datasus": "312120",
+   "nome": "Delfinópolis",
+   "populacao_ibge_2025": 8851,
+   "urs": "Passos",
+   "codigo_micro": 31091,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3121258",
+   "codigo_datasus": "312125",
+   "nome": "Delta",
+   "populacao_ibge_2025": 11143,
+   "urs": "Uberaba",
+   "codigo_micro": 31072,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3121308",
+   "codigo_datasus": "312130",
+   "nome": "Descoberto",
+   "populacao_ibge_2025": 5070,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31047,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3121407",
+   "codigo_datasus": "312140",
+   "nome": "Desterro de Entre Rios",
+   "populacao_ibge_2025": 7941,
+   "urs": "Barbacena",
+   "codigo_micro": 31078,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3121506",
+   "codigo_datasus": "312150",
+   "nome": "Desterro do Melo",
+   "populacao_ibge_2025": 3060,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3121605",
+   "codigo_datasus": "312160",
+   "nome": "Diamantina",
+   "populacao_ibge_2025": 49493,
+   "urs": "Diamantina",
+   "codigo_micro": 31026,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3121704",
+   "codigo_datasus": "312170",
+   "nome": "Diogo de Vasconcelos",
+   "populacao_ibge_2025": 3581,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3121803",
+   "codigo_datasus": "312180",
+   "nome": "Dionísio",
+   "populacao_ibge_2025": 6689,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31035,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3121902",
+   "codigo_datasus": "312190",
+   "nome": "Divinésia",
+   "populacao_ibge_2025": 4481,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3122009",
+   "codigo_datasus": "312200",
+   "nome": "Divino",
+   "populacao_ibge_2025": 21428,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31042,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3122108",
+   "codigo_datasus": "312210",
+   "nome": "Divino das Laranjeiras",
+   "populacao_ibge_2025": 4147,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31038,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3122207",
+   "codigo_datasus": "312220",
+   "nome": "Divinolândia de Minas",
+   "populacao_ibge_2025": 6583,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3122306",
+   "codigo_datasus": "312230",
+   "nome": "Divinópolis",
+   "populacao_ibge_2025": 243583,
+   "urs": "Divinópolis",
+   "codigo_micro": 31086,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3122355",
+   "codigo_datasus": "312235",
+   "nome": "Divisa Alegre",
+   "populacao_ibge_2025": 6541,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31068,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3122405",
+   "codigo_datasus": "312240",
+   "nome": "Divisa Nova",
+   "populacao_ibge_2025": 6002,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3122454",
+   "codigo_datasus": "312245",
+   "nome": "Divisópolis",
+   "populacao_ibge_2025": 10659,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31068,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3122470",
+   "codigo_datasus": "312247",
+   "nome": "Dom Bosco",
+   "populacao_ibge_2025": 3763,
+   "urs": "Unaí",
+   "codigo_micro": 31058,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3122504",
+   "codigo_datasus": "312250",
+   "nome": "Dom Cavati",
+   "populacao_ibge_2025": 4967,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3122603",
+   "codigo_datasus": "312260",
+   "nome": "Dom Joaquim",
+   "populacao_ibge_2025": 5074,
+   "urs": "Itabira",
+   "codigo_micro": 31020,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3122702",
+   "codigo_datasus": "312270",
+   "nome": "Dom Silvério",
+   "populacao_ibge_2025": 5355,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3122801",
+   "codigo_datasus": "312280",
+   "nome": "Dom Viçoso",
+   "populacao_ibge_2025": 3184,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3122900",
+   "codigo_datasus": "312290",
+   "nome": "Dona Euzébia",
+   "populacao_ibge_2025": 6250,
+   "urs": "Leopoldina",
+   "codigo_micro": 31044,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3123007",
+   "codigo_datasus": "312300",
+   "nome": "Dores de Campos",
+   "populacao_ibge_2025": 10359,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3123106",
+   "codigo_datasus": "312310",
+   "nome": "Dores de Guanhães",
+   "populacao_ibge_2025": 5114,
+   "urs": "Itabira",
+   "codigo_micro": 31020,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3123205",
+   "codigo_datasus": "312320",
+   "nome": "Dores do Indaiá",
+   "populacao_ibge_2025": 12730,
+   "urs": "Divinópolis",
+   "codigo_micro": 31028,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3123304",
+   "codigo_datasus": "312330",
+   "nome": "Dores do Turvo",
+   "populacao_ibge_2025": 5192,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3123403",
+   "codigo_datasus": "312340",
+   "nome": "Doresópolis",
+   "populacao_ibge_2025": 1498,
+   "urs": "Passos",
+   "codigo_micro": 31093,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3123502",
+   "codigo_datasus": "312350",
+   "nome": "Douradoquara",
+   "populacao_ibge_2025": 1869,
+   "urs": "Uberlândia",
+   "codigo_micro": 31074,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3123528",
+   "codigo_datasus": "312352",
+   "nome": "Durandé",
+   "populacao_ibge_2025": 8065,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3123601",
+   "codigo_datasus": "312360",
+   "nome": "Elói Mendes",
+   "populacao_ibge_2025": 27429,
+   "urs": "Varginha",
+   "codigo_micro": 31012,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3123700",
+   "codigo_datasus": "312370",
+   "nome": "Engenheiro Caldas",
+   "populacao_ibge_2025": 14501,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3123809",
+   "codigo_datasus": "312380",
+   "nome": "Engenheiro Navarro",
+   "populacao_ibge_2025": 6373,
+   "urs": "Montes Claros",
+   "codigo_micro": 31083,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3123858",
+   "codigo_datasus": "312385",
+   "nome": "Entre Folhas",
+   "populacao_ibge_2025": 5295,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31034,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3123908",
+   "codigo_datasus": "312390",
+   "nome": "Entre Rios de Minas",
+   "populacao_ibge_2025": 15157,
+   "urs": "Barbacena",
+   "codigo_micro": 31078,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3124005",
+   "codigo_datasus": "312400",
+   "nome": "Ervália",
+   "populacao_ibge_2025": 21091,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3124104",
+   "codigo_datasus": "312410",
+   "nome": "Esmeraldas",
+   "populacao_ibge_2025": 93103,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31017,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3124203",
+   "codigo_datasus": "312420",
+   "nome": "Espera Feliz",
+   "populacao_ibge_2025": 24844,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31042,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3124302",
+   "codigo_datasus": "312430",
+   "nome": "Espinosa",
+   "populacao_ibge_2025": 31375,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3124401",
+   "codigo_datasus": "312440",
+   "nome": "Espírito Santo do Dourado",
+   "populacao_ibge_2025": 7132,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3124500",
+   "codigo_datasus": "312450",
+   "nome": "Estiva",
+   "populacao_ibge_2025": 11880,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3124609",
+   "codigo_datasus": "312460",
+   "nome": "Estrela Dalva",
+   "populacao_ibge_2025": 2189,
+   "urs": "Leopoldina",
+   "codigo_micro": 31041,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3124708",
+   "codigo_datasus": "312470",
+   "nome": "Estrela do Indaiá",
+   "populacao_ibge_2025": 2711,
+   "urs": "Divinópolis",
+   "codigo_micro": 31028,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3124807",
+   "codigo_datasus": "312480",
+   "nome": "Estrela do Sul",
+   "populacao_ibge_2025": 6897,
+   "urs": "Uberlândia",
+   "codigo_micro": 31074,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3124906",
+   "codigo_datasus": "312490",
+   "nome": "Eugenópolis",
+   "populacao_ibge_2025": 11096,
+   "urs": "Ubá",
+   "codigo_micro": 31045,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3125002",
+   "codigo_datasus": "312500",
+   "nome": "Ewbank da Câmara",
+   "populacao_ibge_2025": 3986,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31097,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3125101",
+   "codigo_datasus": "312510",
+   "nome": "Extrema",
+   "populacao_ibge_2025": 59336,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3125200",
+   "codigo_datasus": "312520",
+   "nome": "Fama",
+   "populacao_ibge_2025": 2676,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3125309",
+   "codigo_datasus": "312530",
+   "nome": "Faria Lemos",
+   "populacao_ibge_2025": 3230,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31042,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3125408",
+   "codigo_datasus": "312540",
+   "nome": "Felício dos Santos",
+   "populacao_ibge_2025": 5251,
+   "urs": "Diamantina",
+   "codigo_micro": 31026,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3125606",
+   "codigo_datasus": "312560",
+   "nome": "Felisburgo",
+   "populacao_ibge_2025": 6575,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3125705",
+   "codigo_datasus": "312570",
+   "nome": "Felixlândia",
+   "populacao_ibge_2025": 14280,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31019,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3125804",
+   "codigo_datasus": "312580",
+   "nome": "Fernandes Tourinho",
+   "populacao_ibge_2025": 2814,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3125903",
+   "codigo_datasus": "312590",
+   "nome": "Ferros",
+   "populacao_ibge_2025": 9603,
+   "urs": "Itabira",
+   "codigo_micro": 31021,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3125952",
+   "codigo_datasus": "312595",
+   "nome": "Fervedouro",
+   "populacao_ibge_2025": 10705,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31042,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3126000",
+   "codigo_datasus": "312600",
+   "nome": "Florestal",
+   "populacao_ibge_2025": 8469,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31017,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3126109",
+   "codigo_datasus": "312610",
+   "nome": "Formiga",
+   "populacao_ibge_2025": 70897,
+   "urs": "Divinópolis",
+   "codigo_micro": 31030,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3126208",
+   "codigo_datasus": "312620",
+   "nome": "Formoso",
+   "populacao_ibge_2025": 8095,
+   "urs": "Unaí",
+   "codigo_micro": 31058,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3126307",
+   "codigo_datasus": "312630",
+   "nome": "Fortaleza de Minas",
+   "populacao_ibge_2025": 3453,
+   "urs": "Passos",
+   "codigo_micro": 31092,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3126406",
+   "codigo_datasus": "312640",
+   "nome": "Fortuna de Minas",
+   "populacao_ibge_2025": 3230,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3126505",
+   "codigo_datasus": "312650",
+   "nome": "Francisco Badaró",
+   "populacao_ibge_2025": 7053,
+   "urs": "Diamantina",
+   "codigo_micro": 31064,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3126604",
+   "codigo_datasus": "312660",
+   "nome": "Francisco Dumont",
+   "populacao_ibge_2025": 4547,
+   "urs": "Montes Claros",
+   "codigo_micro": 31083,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3126703",
+   "codigo_datasus": "312670",
+   "nome": "Francisco Sá",
+   "populacao_ibge_2025": 23753,
+   "urs": "Montes Claros",
+   "codigo_micro": 31051,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3126752",
+   "codigo_datasus": "312675",
+   "nome": "Franciscópolis",
+   "populacao_ibge_2025": 5023,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31099,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3126802",
+   "codigo_datasus": "312680",
+   "nome": "Frei Gaspar",
+   "populacao_ibge_2025": 5731,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31099,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3126901",
+   "codigo_datasus": "312690",
+   "nome": "Frei Inocêncio",
+   "populacao_ibge_2025": 8301,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3126950",
+   "codigo_datasus": "312695",
+   "nome": "Frei Lagonegro",
+   "populacao_ibge_2025": 3481,
+   "urs": "Diamantina",
+   "codigo_micro": 31026,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3127008",
+   "codigo_datasus": "312700",
+   "nome": "Fronteira",
+   "populacao_ibge_2025": 14946,
+   "urs": "Uberaba",
+   "codigo_micro": 31071,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3127057",
+   "codigo_datasus": "312705",
+   "nome": "Fronteira dos Vales",
+   "populacao_ibge_2025": 4389,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31062,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3127073",
+   "codigo_datasus": "312707",
+   "nome": "Fruta de Leite",
+   "populacao_ibge_2025": 4538,
+   "urs": "Montes Claros",
+   "codigo_micro": 31098,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3127107",
+   "codigo_datasus": "312710",
+   "nome": "Frutal",
+   "populacao_ibge_2025": 61275,
+   "urs": "Uberaba",
+   "codigo_micro": 31071,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3127206",
+   "codigo_datasus": "312720",
+   "nome": "Funilândia",
+   "populacao_ibge_2025": 4934,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3127305",
+   "codigo_datasus": "312730",
+   "nome": "Galiléia",
+   "populacao_ibge_2025": 6244,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3127339",
+   "codigo_datasus": "312733",
+   "nome": "Gameleiras",
+   "populacao_ibge_2025": 4847,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3127354",
+   "codigo_datasus": "312735",
+   "nome": "Glaucilândia",
+   "populacao_ibge_2025": 2991,
+   "urs": "Montes Claros",
+   "codigo_micro": 31084,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3127370",
+   "codigo_datasus": "312737",
+   "nome": "Goiabeira",
+   "populacao_ibge_2025": 2859,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31040,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3127388",
+   "codigo_datasus": "312738",
+   "nome": "Goianá",
+   "populacao_ibge_2025": 4214,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31097,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3127404",
+   "codigo_datasus": "312740",
+   "nome": "Gonçalves",
+   "populacao_ibge_2025": 4922,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3127503",
+   "codigo_datasus": "312750",
+   "nome": "Gonzaga",
+   "populacao_ibge_2025": 5235,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3127602",
+   "codigo_datasus": "312760",
+   "nome": "Gouveia",
+   "populacao_ibge_2025": 11536,
+   "urs": "Diamantina",
+   "codigo_micro": 31026,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3127701",
+   "codigo_datasus": "312770",
+   "nome": "Governador Valadares",
+   "populacao_ibge_2025": 266561,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3127800",
+   "codigo_datasus": "312780",
+   "nome": "Grão Mogol",
+   "populacao_ibge_2025": 14037,
+   "urs": "Montes Claros",
+   "codigo_micro": 31051,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3127909",
+   "codigo_datasus": "312790",
+   "nome": "Grupiara",
+   "populacao_ibge_2025": 1428,
+   "urs": "Uberlândia",
+   "codigo_micro": 31074,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3128006",
+   "codigo_datasus": "312800",
+   "nome": "Guanhães",
+   "populacao_ibge_2025": 33517,
+   "urs": "Itabira",
+   "codigo_micro": 31020,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3128105",
+   "codigo_datasus": "312810",
+   "nome": "Guapé",
+   "populacao_ibge_2025": 14076,
+   "urs": "Passos",
+   "codigo_micro": 31093,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3128204",
+   "codigo_datasus": "312820",
+   "nome": "Guaraciaba",
+   "populacao_ibge_2025": 9901,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3128253",
+   "codigo_datasus": "312825",
+   "nome": "Guaraciama",
+   "populacao_ibge_2025": 5224,
+   "urs": "Montes Claros",
+   "codigo_micro": 31083,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3128303",
+   "codigo_datasus": "312830",
+   "nome": "Guaranésia",
+   "populacao_ibge_2025": 19646,
+   "urs": "Alfenas",
+   "codigo_micro": 31002,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3128402",
+   "codigo_datasus": "312840",
+   "nome": "Guarani",
+   "populacao_ibge_2025": 7731,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3128501",
+   "codigo_datasus": "312850",
+   "nome": "Guarará",
+   "populacao_ibge_2025": 3091,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31047,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3128600",
+   "codigo_datasus": "312860",
+   "nome": "Guarda-Mor",
+   "populacao_ibge_2025": 6687,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31057,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3128709",
+   "codigo_datasus": "312870",
+   "nome": "Guaxupé",
+   "populacao_ibge_2025": 52744,
+   "urs": "Alfenas",
+   "codigo_micro": 31002,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3128808",
+   "codigo_datasus": "312880",
+   "nome": "Guidoval",
+   "populacao_ibge_2025": 7285,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3128907",
+   "codigo_datasus": "312890",
+   "nome": "Guimarânia",
+   "populacao_ibge_2025": 8880,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31057,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3129004",
+   "codigo_datasus": "312900",
+   "nome": "Guiricema",
+   "populacao_ibge_2025": 7803,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3129103",
+   "codigo_datasus": "312910",
+   "nome": "Gurinhatã",
+   "populacao_ibge_2025": 5154,
+   "urs": "Ituiutaba",
+   "codigo_micro": 31073,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3129202",
+   "codigo_datasus": "312920",
+   "nome": "Heliodora",
+   "populacao_ibge_2025": 6278,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3129301",
+   "codigo_datasus": "312930",
+   "nome": "Iapu",
+   "populacao_ibge_2025": 12583,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3129400",
+   "codigo_datasus": "312940",
+   "nome": "Ibertioga",
+   "populacao_ibge_2025": 5346,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3129509",
+   "codigo_datasus": "312950",
+   "nome": "Ibiá",
+   "populacao_ibge_2025": 22554,
+   "urs": "Uberaba",
+   "codigo_micro": 31070,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3129608",
+   "codigo_datasus": "312960",
+   "nome": "Ibiaí",
+   "populacao_ibge_2025": 6172,
+   "urs": "Pirapora",
+   "codigo_micro": 31055,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3129657",
+   "codigo_datasus": "312965",
+   "nome": "Ibiracatu",
+   "populacao_ibge_2025": 5113,
+   "urs": "Januária",
+   "codigo_micro": 31101,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3129707",
+   "codigo_datasus": "312970",
+   "nome": "Ibiraci",
+   "populacao_ibge_2025": 10996,
+   "urs": "Passos",
+   "codigo_micro": 31091,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3129806",
+   "codigo_datasus": "312980",
+   "nome": "Ibirité",
+   "populacao_ibge_2025": 179582,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31018,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3129905",
+   "codigo_datasus": "312990",
+   "nome": "Ibitiúra de Minas",
+   "populacao_ibge_2025": 3440,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31006,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3130002",
+   "codigo_datasus": "313000",
+   "nome": "Ibituruna",
+   "populacao_ibge_2025": 2733,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3130051",
+   "codigo_datasus": "313005",
+   "nome": "Icaraí de Minas",
+   "populacao_ibge_2025": 10914,
+   "urs": "Januária",
+   "codigo_micro": 31100,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3130101",
+   "codigo_datasus": "313010",
+   "nome": "Igarapé",
+   "populacao_ibge_2025": 49120,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31017,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3130200",
+   "codigo_datasus": "313020",
+   "nome": "Igaratinga",
+   "populacao_ibge_2025": 11345,
+   "urs": "Divinópolis",
+   "codigo_micro": 31032,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3130309",
+   "codigo_datasus": "313030",
+   "nome": "Iguatama",
+   "populacao_ibge_2025": 6782,
+   "urs": "Divinópolis",
+   "codigo_micro": 31030,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3130408",
+   "codigo_datasus": "313040",
+   "nome": "Ijaci",
+   "populacao_ibge_2025": 7358,
+   "urs": "Varginha",
+   "codigo_micro": 31004,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3130507",
+   "codigo_datasus": "313050",
+   "nome": "Ilicínea",
+   "populacao_ibge_2025": 13248,
+   "urs": "Varginha",
+   "codigo_micro": 31011,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3130556",
+   "codigo_datasus": "313055",
+   "nome": "Imbé de Minas",
+   "populacao_ibge_2025": 7244,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31034,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3130606",
+   "codigo_datasus": "313060",
+   "nome": "Inconfidentes",
+   "populacao_ibge_2025": 7537,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3130655",
+   "codigo_datasus": "313065",
+   "nome": "Indaiabira",
+   "populacao_ibge_2025": 6328,
+   "urs": "Montes Claros",
+   "codigo_micro": 31085,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3130705",
+   "codigo_datasus": "313070",
+   "nome": "Indianópolis",
+   "populacao_ibge_2025": 6311,
+   "urs": "Uberlândia",
+   "codigo_micro": 31075,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3130804",
+   "codigo_datasus": "313080",
+   "nome": "Ingaí",
+   "populacao_ibge_2025": 2632,
+   "urs": "Varginha",
+   "codigo_micro": 31004,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3130903",
+   "codigo_datasus": "313090",
+   "nome": "Inhapim",
+   "populacao_ibge_2025": 22925,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31034,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3131000",
+   "codigo_datasus": "313100",
+   "nome": "Inhaúma",
+   "populacao_ibge_2025": 6465,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3131109",
+   "codigo_datasus": "313110",
+   "nome": "Inimutaba",
+   "populacao_ibge_2025": 7615,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31019,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3131158",
+   "codigo_datasus": "313115",
+   "nome": "Ipaba",
+   "populacao_ibge_2025": 17587,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3131208",
+   "codigo_datasus": "313120",
+   "nome": "Ipanema",
+   "populacao_ibge_2025": 20181,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3131307",
+   "codigo_datasus": "313130",
+   "nome": "Ipatinga",
+   "populacao_ibge_2025": 235311,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3131406",
+   "codigo_datasus": "313140",
+   "nome": "Ipiaçu",
+   "populacao_ibge_2025": 3807,
+   "urs": "Ituiutaba",
+   "codigo_micro": 31073,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3131505",
+   "codigo_datasus": "313150",
+   "nome": "Ipuiúna",
+   "populacao_ibge_2025": 9283,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3131604",
+   "codigo_datasus": "313160",
+   "nome": "Iraí de Minas",
+   "populacao_ibge_2025": 7467,
+   "urs": "Uberlândia",
+   "codigo_micro": 31074,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3131703",
+   "codigo_datasus": "313170",
+   "nome": "Itabira",
+   "populacao_ibge_2025": 118053,
+   "urs": "Itabira",
+   "codigo_micro": 31021,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3131802",
+   "codigo_datasus": "313180",
+   "nome": "Itabirinha",
+   "populacao_ibge_2025": 10548,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31038,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3131901",
+   "codigo_datasus": "313190",
+   "nome": "Itabirito",
+   "populacao_ibge_2025": 56369,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31022,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3132008",
+   "codigo_datasus": "313200",
+   "nome": "Itacambira",
+   "populacao_ibge_2025": 4227,
+   "urs": "Montes Claros",
+   "codigo_micro": 31084,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3132107",
+   "codigo_datasus": "313210",
+   "nome": "Itacarambi",
+   "populacao_ibge_2025": 17502,
+   "urs": "Januária",
+   "codigo_micro": 31053,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3132206",
+   "codigo_datasus": "313220",
+   "nome": "Itaguara",
+   "populacao_ibge_2025": 14415,
+   "urs": "Divinópolis",
+   "codigo_micro": 31031,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3132305",
+   "codigo_datasus": "313230",
+   "nome": "Itaipé",
+   "populacao_ibge_2025": 10482,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31067,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3132404",
+   "codigo_datasus": "313240",
+   "nome": "Itajubá",
+   "populacao_ibge_2025": 96855,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3132503",
+   "codigo_datasus": "313250",
+   "nome": "Itamarandiba",
+   "populacao_ibge_2025": 34210,
+   "urs": "Diamantina",
+   "codigo_micro": 31026,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3132602",
+   "codigo_datasus": "313260",
+   "nome": "Itamarati de Minas",
+   "populacao_ibge_2025": 3710,
+   "urs": "Leopoldina",
+   "codigo_micro": 31044,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3132701",
+   "codigo_datasus": "313270",
+   "nome": "Itambacuri",
+   "populacao_ibge_2025": 21210,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31096,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3132800",
+   "codigo_datasus": "313280",
+   "nome": "Itambé do Mato Dentro",
+   "populacao_ibge_2025": 2168,
+   "urs": "Itabira",
+   "codigo_micro": 31021,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3132909",
+   "codigo_datasus": "313290",
+   "nome": "Itamogi",
+   "populacao_ibge_2025": 11092,
+   "urs": "Passos",
+   "codigo_micro": 31009,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3133006",
+   "codigo_datasus": "313300",
+   "nome": "Itamonte",
+   "populacao_ibge_2025": 15245,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3133105",
+   "codigo_datasus": "313310",
+   "nome": "Itanhandu",
+   "populacao_ibge_2025": 15751,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3133204",
+   "codigo_datasus": "313320",
+   "nome": "Itanhomi",
+   "populacao_ibge_2025": 11264,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3133303",
+   "codigo_datasus": "313330",
+   "nome": "Itaobim",
+   "populacao_ibge_2025": 19263,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31065,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3133402",
+   "codigo_datasus": "313340",
+   "nome": "Itapagipe",
+   "populacao_ibge_2025": 14014,
+   "urs": "Uberaba",
+   "codigo_micro": 31071,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3133501",
+   "codigo_datasus": "313350",
+   "nome": "Itapecerica",
+   "populacao_ibge_2025": 21456,
+   "urs": "Divinópolis",
+   "codigo_micro": 31086,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3133600",
+   "codigo_datasus": "313360",
+   "nome": "Itapeva",
+   "populacao_ibge_2025": 13561,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3133709",
+   "codigo_datasus": "313370",
+   "nome": "Itatiaiuçu",
+   "populacao_ibge_2025": 13779,
+   "urs": "Divinópolis",
+   "codigo_micro": 31031,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3133758",
+   "codigo_datasus": "313375",
+   "nome": "Itaú de Minas",
+   "populacao_ibge_2025": 14634,
+   "urs": "Passos",
+   "codigo_micro": 31092,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3133808",
+   "codigo_datasus": "313380",
+   "nome": "Itaúna",
+   "populacao_ibge_2025": 103272,
+   "urs": "Divinópolis",
+   "codigo_micro": 31031,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3133907",
+   "codigo_datasus": "313390",
+   "nome": "Itaverava",
+   "populacao_ibge_2025": 5747,
+   "urs": "Barbacena",
+   "codigo_micro": 31079,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3134004",
+   "codigo_datasus": "313400",
+   "nome": "Itinga",
+   "populacao_ibge_2025": 13954,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31065,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3134103",
+   "codigo_datasus": "313410",
+   "nome": "Itueta",
+   "populacao_ibge_2025": 6234,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31040,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3134202",
+   "codigo_datasus": "313420",
+   "nome": "Ituiutaba",
+   "populacao_ibge_2025": 106775,
+   "urs": "Ituiutaba",
+   "codigo_micro": 31073,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3134301",
+   "codigo_datasus": "313430",
+   "nome": "Itumirim",
+   "populacao_ibge_2025": 6876,
+   "urs": "Varginha",
+   "codigo_micro": 31004,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3134400",
+   "codigo_datasus": "313440",
+   "nome": "Iturama",
+   "populacao_ibge_2025": 40259,
+   "urs": "Uberaba",
+   "codigo_micro": 31071,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3134509",
+   "codigo_datasus": "313450",
+   "nome": "Itutinga",
+   "populacao_ibge_2025": 4366,
+   "urs": "Varginha",
+   "codigo_micro": 31004,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3134608",
+   "codigo_datasus": "313460",
+   "nome": "Jaboticatubas",
+   "populacao_ibge_2025": 21407,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31016,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3134707",
+   "codigo_datasus": "313470",
+   "nome": "Jacinto",
+   "populacao_ibge_2025": 11115,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3134806",
+   "codigo_datasus": "313480",
+   "nome": "Jacuí",
+   "populacao_ibge_2025": 7668,
+   "urs": "Passos",
+   "codigo_micro": 31009,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3134905",
+   "codigo_datasus": "313490",
+   "nome": "Jacutinga",
+   "populacao_ibge_2025": 26888,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3135001",
+   "codigo_datasus": "313500",
+   "nome": "Jaguaraçu",
+   "populacao_ibge_2025": 3181,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31035,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3135050",
+   "codigo_datasus": "313505",
+   "nome": "Jaíba",
+   "populacao_ibge_2025": 39639,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3135076",
+   "codigo_datasus": "313507",
+   "nome": "Jampruca",
+   "populacao_ibge_2025": 4266,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3135100",
+   "codigo_datasus": "313510",
+   "nome": "Janaúba",
+   "populacao_ibge_2025": 73555,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3135209",
+   "codigo_datasus": "313520",
+   "nome": "Januária",
+   "populacao_ibge_2025": 67123,
+   "urs": "Januária",
+   "codigo_micro": 31053,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3135308",
+   "codigo_datasus": "313530",
+   "nome": "Japaraíba",
+   "populacao_ibge_2025": 4706,
+   "urs": "Divinópolis",
+   "codigo_micro": 31087,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3135357",
+   "codigo_datasus": "313535",
+   "nome": "Japonvar",
+   "populacao_ibge_2025": 8385,
+   "urs": "Januária",
+   "codigo_micro": 31101,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3135407",
+   "codigo_datasus": "313540",
+   "nome": "Jeceaba",
+   "populacao_ibge_2025": 6476,
+   "urs": "Barbacena",
+   "codigo_micro": 31078,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3135456",
+   "codigo_datasus": "313545",
+   "nome": "Jenipapo de Minas",
+   "populacao_ibge_2025": 6072,
+   "urs": "Diamantina",
+   "codigo_micro": 31064,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3135506",
+   "codigo_datasus": "313550",
+   "nome": "Jequeri",
+   "populacao_ibge_2025": 12636,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3135605",
+   "codigo_datasus": "313560",
+   "nome": "Jequitaí",
+   "populacao_ibge_2025": 6379,
+   "urs": "Montes Claros",
+   "codigo_micro": 31050,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3135704",
+   "codigo_datasus": "313570",
+   "nome": "Jequitibá",
+   "populacao_ibge_2025": 6142,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3135803",
+   "codigo_datasus": "313580",
+   "nome": "Jequitinhonha",
+   "populacao_ibge_2025": 24516,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3135902",
+   "codigo_datasus": "313590",
+   "nome": "Jesuânia",
+   "populacao_ibge_2025": 5320,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3136009",
+   "codigo_datasus": "313600",
+   "nome": "Joaíma",
+   "populacao_ibge_2025": 14035,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3136108",
+   "codigo_datasus": "313610",
+   "nome": "Joanésia",
+   "populacao_ibge_2025": 4246,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3136207",
+   "codigo_datasus": "313620",
+   "nome": "João Monlevade",
+   "populacao_ibge_2025": 83791,
+   "urs": "Itabira",
+   "codigo_micro": 31023,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3136306",
+   "codigo_datasus": "313630",
+   "nome": "João Pinheiro",
+   "populacao_ibge_2025": 48725,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31077,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3136405",
+   "codigo_datasus": "313640",
+   "nome": "Joaquim Felício",
+   "populacao_ibge_2025": 3868,
+   "urs": "Montes Claros",
+   "codigo_micro": 31083,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3136504",
+   "codigo_datasus": "313650",
+   "nome": "Jordânia",
+   "populacao_ibge_2025": 10541,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3136520",
+   "codigo_datasus": "313652",
+   "nome": "José Gonçalves de Minas",
+   "populacao_ibge_2025": 3963,
+   "urs": "Diamantina",
+   "codigo_micro": 31027,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3136553",
+   "codigo_datasus": "313655",
+   "nome": "José Raydan",
+   "populacao_ibge_2025": 4349,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31102,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3136579",
+   "codigo_datasus": "313657",
+   "nome": "Josenópolis",
+   "populacao_ibge_2025": 3557,
+   "urs": "Montes Claros",
+   "codigo_micro": 31051,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3136652",
+   "codigo_datasus": "313665",
+   "nome": "Juatuba",
+   "populacao_ibge_2025": 33249,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31017,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3136702",
+   "codigo_datasus": "313670",
+   "nome": "Juiz de Fora",
+   "populacao_ibge_2025": 567730,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31097,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3136801",
+   "codigo_datasus": "313680",
+   "nome": "Juramento",
+   "populacao_ibge_2025": 3798,
+   "urs": "Montes Claros",
+   "codigo_micro": 31084,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3136900",
+   "codigo_datasus": "313690",
+   "nome": "Juruaia",
+   "populacao_ibge_2025": 11652,
+   "urs": "Alfenas",
+   "codigo_micro": 31002,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3136959",
+   "codigo_datasus": "313695",
+   "nome": "Juvenília",
+   "populacao_ibge_2025": 5937,
+   "urs": "Januária",
+   "codigo_micro": 31076,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3137007",
+   "codigo_datasus": "313700",
+   "nome": "Ladainha",
+   "populacao_ibge_2025": 14263,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31099,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3137106",
+   "codigo_datasus": "313710",
+   "nome": "Lagamar",
+   "populacao_ibge_2025": 6622,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31057,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3137205",
+   "codigo_datasus": "313720",
+   "nome": "Lagoa da Prata",
+   "populacao_ibge_2025": 53927,
+   "urs": "Divinópolis",
+   "codigo_micro": 31087,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3137304",
+   "codigo_datasus": "313730",
+   "nome": "Lagoa dos Patos",
+   "populacao_ibge_2025": 3237,
+   "urs": "Montes Claros",
+   "codigo_micro": 31050,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3137403",
+   "codigo_datasus": "313740",
+   "nome": "Lagoa Dourada",
+   "populacao_ibge_2025": 13152,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3137502",
+   "codigo_datasus": "313750",
+   "nome": "Lagoa Formosa",
+   "populacao_ibge_2025": 19614,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31057,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3137536",
+   "codigo_datasus": "313753",
+   "nome": "Lagoa Grande",
+   "populacao_ibge_2025": 9235,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31077,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3137601",
+   "codigo_datasus": "313760",
+   "nome": "Lagoa Santa",
+   "populacao_ibge_2025": 81299,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31025,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3137700",
+   "codigo_datasus": "313770",
+   "nome": "Lajinha",
+   "populacao_ibge_2025": 21502,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3137809",
+   "codigo_datasus": "313780",
+   "nome": "Lambari",
+   "populacao_ibge_2025": 21010,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3137908",
+   "codigo_datasus": "313790",
+   "nome": "Lamim",
+   "populacao_ibge_2025": 3213,
+   "urs": "Barbacena",
+   "codigo_micro": 31079,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3138005",
+   "codigo_datasus": "313800",
+   "nome": "Laranjal",
+   "populacao_ibge_2025": 6018,
+   "urs": "Leopoldina",
+   "codigo_micro": 31044,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3138104",
+   "codigo_datasus": "313810",
+   "nome": "Lassance",
+   "populacao_ibge_2025": 7398,
+   "urs": "Pirapora",
+   "codigo_micro": 31055,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3138203",
+   "codigo_datasus": "313820",
+   "nome": "Lavras",
+   "populacao_ibge_2025": 110682,
+   "urs": "Varginha",
+   "codigo_micro": 31004,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3138302",
+   "codigo_datasus": "313830",
+   "nome": "Leandro Ferreira",
+   "populacao_ibge_2025": 3272,
+   "urs": "Divinópolis",
+   "codigo_micro": 31032,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3138351",
+   "codigo_datasus": "313835",
+   "nome": "Leme do Prado",
+   "populacao_ibge_2025": 4364,
+   "urs": "Diamantina",
+   "codigo_micro": 31027,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3138401",
+   "codigo_datasus": "313840",
+   "nome": "Leopoldina",
+   "populacao_ibge_2025": 52739,
+   "urs": "Leopoldina",
+   "codigo_micro": 31044,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3138500",
+   "codigo_datasus": "313850",
+   "nome": "Liberdade",
+   "populacao_ibge_2025": 4744,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31090,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3138609",
+   "codigo_datasus": "313860",
+   "nome": "Lima Duarte",
+   "populacao_ibge_2025": 17782,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31090,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3138625",
+   "codigo_datasus": "313862",
+   "nome": "Limeira do Oeste",
+   "populacao_ibge_2025": 9191,
+   "urs": "Uberaba",
+   "codigo_micro": 31071,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3138658",
+   "codigo_datasus": "313865",
+   "nome": "Lontra",
+   "populacao_ibge_2025": 8963,
+   "urs": "Januária",
+   "codigo_micro": 31101,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3138674",
+   "codigo_datasus": "313867",
+   "nome": "Luisburgo",
+   "populacao_ibge_2025": 7239,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3138682",
+   "codigo_datasus": "313868",
+   "nome": "Luislândia",
+   "populacao_ibge_2025": 6323,
+   "urs": "Januária",
+   "codigo_micro": 31101,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3138708",
+   "codigo_datasus": "313870",
+   "nome": "Luminárias",
+   "populacao_ibge_2025": 5744,
+   "urs": "Varginha",
+   "codigo_micro": 31004,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3138807",
+   "codigo_datasus": "313880",
+   "nome": "Luz",
+   "populacao_ibge_2025": 18336,
+   "urs": "Divinópolis",
+   "codigo_micro": 31028,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3138906",
+   "codigo_datasus": "313890",
+   "nome": "Machacalis",
+   "populacao_ibge_2025": 6556,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31062,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3139003",
+   "codigo_datasus": "313900",
+   "nome": "Machado",
+   "populacao_ibge_2025": 38809,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3139102",
+   "codigo_datasus": "313910",
+   "nome": "Madre de Deus de Minas",
+   "populacao_ibge_2025": 5360,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3139201",
+   "codigo_datasus": "313920",
+   "nome": "Malacacheta",
+   "populacao_ibge_2025": 17691,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31099,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3139250",
+   "codigo_datasus": "313925",
+   "nome": "Mamonas",
+   "populacao_ibge_2025": 6082,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3139300",
+   "codigo_datasus": "313930",
+   "nome": "Manga",
+   "populacao_ibge_2025": 19148,
+   "urs": "Januária",
+   "codigo_micro": 31076,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3139409",
+   "codigo_datasus": "313940",
+   "nome": "Manhuaçu",
+   "populacao_ibge_2025": 97328,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3139508",
+   "codigo_datasus": "313950",
+   "nome": "Manhumirim",
+   "populacao_ibge_2025": 20939,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3139607",
+   "codigo_datasus": "313960",
+   "nome": "Mantena",
+   "populacao_ibge_2025": 27350,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31038,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3139805",
+   "codigo_datasus": "313980",
+   "nome": "Mar de Espanha",
+   "populacao_ibge_2025": 13180,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31047,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3139706",
+   "codigo_datasus": "313970",
+   "nome": "Maravilhas",
+   "populacao_ibge_2025": 7532,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3139904",
+   "codigo_datasus": "313990",
+   "nome": "Maria da Fé",
+   "populacao_ibge_2025": 14567,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3140001",
+   "codigo_datasus": "314000",
+   "nome": "Mariana",
+   "populacao_ibge_2025": 64506,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31022,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3140100",
+   "codigo_datasus": "314010",
+   "nome": "Marilac",
+   "populacao_ibge_2025": 4323,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3140159",
+   "codigo_datasus": "314015",
+   "nome": "Mário Campos",
+   "populacao_ibge_2025": 16705,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31017,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3140209",
+   "codigo_datasus": "314020",
+   "nome": "Maripá de Minas",
+   "populacao_ibge_2025": 3567,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31047,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3140308",
+   "codigo_datasus": "314030",
+   "nome": "Marliéria",
+   "populacao_ibge_2025": 4796,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31035,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3140407",
+   "codigo_datasus": "314040",
+   "nome": "Marmelópolis",
+   "populacao_ibge_2025": 3314,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3140506",
+   "codigo_datasus": "314050",
+   "nome": "Martinho Campos",
+   "populacao_ibge_2025": 14546,
+   "urs": "Divinópolis",
+   "codigo_micro": 31028,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3140530",
+   "codigo_datasus": "314053",
+   "nome": "Martins Soares",
+   "populacao_ibge_2025": 8797,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3140555",
+   "codigo_datasus": "314055",
+   "nome": "Mata Verde",
+   "populacao_ibge_2025": 9532,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3140605",
+   "codigo_datasus": "314060",
+   "nome": "Materlândia",
+   "populacao_ibge_2025": 3949,
+   "urs": "Itabira",
+   "codigo_micro": 31020,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3140704",
+   "codigo_datasus": "314070",
+   "nome": "Mateus Leme",
+   "populacao_ibge_2025": 40814,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31017,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3171501",
+   "codigo_datasus": "317150",
+   "nome": "Mathias Lobato",
+   "populacao_ibge_2025": 3053,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3140803",
+   "codigo_datasus": "314080",
+   "nome": "Matias Barbosa",
+   "populacao_ibge_2025": 14547,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31097,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3140852",
+   "codigo_datasus": "314085",
+   "nome": "Matias Cardoso",
+   "populacao_ibge_2025": 8922,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3140902",
+   "codigo_datasus": "314090",
+   "nome": "Matipó",
+   "populacao_ibge_2025": 19115,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3141009",
+   "codigo_datasus": "314100",
+   "nome": "Mato Verde",
+   "populacao_ibge_2025": 12210,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3141108",
+   "codigo_datasus": "314110",
+   "nome": "Matozinhos",
+   "populacao_ibge_2025": 39529,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31025,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3141207",
+   "codigo_datasus": "314120",
+   "nome": "Matutina",
+   "populacao_ibge_2025": 3912,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31082,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3141306",
+   "codigo_datasus": "314130",
+   "nome": "Medeiros",
+   "populacao_ibge_2025": 4068,
+   "urs": "Divinópolis",
+   "codigo_micro": 31030,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3141405",
+   "codigo_datasus": "314140",
+   "nome": "Medina",
+   "populacao_ibge_2025": 20455,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31065,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3141504",
+   "codigo_datasus": "314150",
+   "nome": "Mendes Pimentel",
+   "populacao_ibge_2025": 5614,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31038,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3141603",
+   "codigo_datasus": "314160",
+   "nome": "Mercês",
+   "populacao_ibge_2025": 10615,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3141702",
+   "codigo_datasus": "314170",
+   "nome": "Mesquita",
+   "populacao_ibge_2025": 4984,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3141801",
+   "codigo_datasus": "314180",
+   "nome": "Minas Novas",
+   "populacao_ibge_2025": 23843,
+   "urs": "Diamantina",
+   "codigo_micro": 31027,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3141900",
+   "codigo_datasus": "314190",
+   "nome": "Minduri",
+   "populacao_ibge_2025": 3811,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3142007",
+   "codigo_datasus": "314200",
+   "nome": "Mirabela",
+   "populacao_ibge_2025": 14071,
+   "urs": "Montes Claros",
+   "codigo_micro": 31084,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3142106",
+   "codigo_datasus": "314210",
+   "nome": "Miradouro",
+   "populacao_ibge_2025": 8961,
+   "urs": "Ubá",
+   "codigo_micro": 31045,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3142205",
+   "codigo_datasus": "314220",
+   "nome": "Miraí",
+   "populacao_ibge_2025": 13921,
+   "urs": "Ubá",
+   "codigo_micro": 31045,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3142254",
+   "codigo_datasus": "314225",
+   "nome": "Miravânia",
+   "populacao_ibge_2025": 3982,
+   "urs": "Januária",
+   "codigo_micro": 31076,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3142304",
+   "codigo_datasus": "314230",
+   "nome": "Moeda",
+   "populacao_ibge_2025": 5314,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31016,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3142403",
+   "codigo_datasus": "314240",
+   "nome": "Moema",
+   "populacao_ibge_2025": 7812,
+   "urs": "Divinópolis",
+   "codigo_micro": 31028,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3142502",
+   "codigo_datasus": "314250",
+   "nome": "Monjolos",
+   "populacao_ibge_2025": 2187,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31019,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3142601",
+   "codigo_datasus": "314260",
+   "nome": "Monsenhor Paulo",
+   "populacao_ibge_2025": 8565,
+   "urs": "Varginha",
+   "codigo_micro": 31012,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3142700",
+   "codigo_datasus": "314270",
+   "nome": "Montalvânia",
+   "populacao_ibge_2025": 14068,
+   "urs": "Januária",
+   "codigo_micro": 31076,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3142809",
+   "codigo_datasus": "314280",
+   "nome": "Monte Alegre de Minas",
+   "populacao_ibge_2025": 20708,
+   "urs": "Uberlândia",
+   "codigo_micro": 31075,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3142908",
+   "codigo_datasus": "314290",
+   "nome": "Monte Azul",
+   "populacao_ibge_2025": 20497,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3143005",
+   "codigo_datasus": "314300",
+   "nome": "Monte Belo",
+   "populacao_ibge_2025": 13347,
+   "urs": "Alfenas",
+   "codigo_micro": 31002,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3143104",
+   "codigo_datasus": "314310",
+   "nome": "Monte Carmelo",
+   "populacao_ibge_2025": 49500,
+   "urs": "Uberlândia",
+   "codigo_micro": 31074,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3143153",
+   "codigo_datasus": "314315",
+   "nome": "Monte Formoso",
+   "populacao_ibge_2025": 4437,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31065,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3143203",
+   "codigo_datasus": "314320",
+   "nome": "Monte Santo de Minas",
+   "populacao_ibge_2025": 21294,
+   "urs": "Passos",
+   "codigo_micro": 31009,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3143401",
+   "codigo_datasus": "314340",
+   "nome": "Monte Sião",
+   "populacao_ibge_2025": 25107,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3143302",
+   "codigo_datasus": "314330",
+   "nome": "Montes Claros",
+   "populacao_ibge_2025": 437601,
+   "urs": "Montes Claros",
+   "codigo_micro": 31084,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3143450",
+   "codigo_datasus": "314345",
+   "nome": "Montezuma",
+   "populacao_ibge_2025": 6951,
+   "urs": "Montes Claros",
+   "codigo_micro": 31085,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3143500",
+   "codigo_datasus": "314350",
+   "nome": "Morada Nova de Minas",
+   "populacao_ibge_2025": 9414,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3143609",
+   "codigo_datasus": "314360",
+   "nome": "Morro da Garça",
+   "populacao_ibge_2025": 2426,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31019,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3143708",
+   "codigo_datasus": "314370",
+   "nome": "Morro do Pilar",
+   "populacao_ibge_2025": 3161,
+   "urs": "Itabira",
+   "codigo_micro": 31021,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3143807",
+   "codigo_datasus": "314380",
+   "nome": "Munhoz",
+   "populacao_ibge_2025": 7930,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3143906",
+   "codigo_datasus": "314390",
+   "nome": "Muriaé",
+   "populacao_ibge_2025": 108447,
+   "urs": "Ubá",
+   "codigo_micro": 31045,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3144003",
+   "codigo_datasus": "314400",
+   "nome": "Mutum",
+   "populacao_ibge_2025": 28749,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3144102",
+   "codigo_datasus": "314410",
+   "nome": "Muzambinho",
+   "populacao_ibge_2025": 22620,
+   "urs": "Alfenas",
+   "codigo_micro": 31002,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3144201",
+   "codigo_datasus": "314420",
+   "nome": "Nacip Raydan",
+   "populacao_ibge_2025": 2400,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3144300",
+   "codigo_datasus": "314430",
+   "nome": "Nanuque",
+   "populacao_ibge_2025": 35263,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31066,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3144359",
+   "codigo_datasus": "314435",
+   "nome": "Naque",
+   "populacao_ibge_2025": 6443,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3144375",
+   "codigo_datasus": "314437",
+   "nome": "Natalândia",
+   "populacao_ibge_2025": 3642,
+   "urs": "Unaí",
+   "codigo_micro": 31058,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3144409",
+   "codigo_datasus": "314440",
+   "nome": "Natércia",
+   "populacao_ibge_2025": 4805,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3144508",
+   "codigo_datasus": "314450",
+   "nome": "Nazareno",
+   "populacao_ibge_2025": 8407,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3144607",
+   "codigo_datasus": "314460",
+   "nome": "Nepomuceno",
+   "populacao_ibge_2025": 25757,
+   "urs": "Varginha",
+   "codigo_micro": 31004,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3144656",
+   "codigo_datasus": "314465",
+   "nome": "Ninheira",
+   "populacao_ibge_2025": 10965,
+   "urs": "Montes Claros",
+   "codigo_micro": 31085,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3144672",
+   "codigo_datasus": "314467",
+   "nome": "Nova Belém",
+   "populacao_ibge_2025": 3126,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31038,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3144706",
+   "codigo_datasus": "314470",
+   "nome": "Nova Era",
+   "populacao_ibge_2025": 17813,
+   "urs": "Itabira",
+   "codigo_micro": 31023,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3144805",
+   "codigo_datasus": "314480",
+   "nome": "Nova Lima",
+   "populacao_ibge_2025": 120959,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31016,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3144904",
+   "codigo_datasus": "314490",
+   "nome": "Nova Módica",
+   "populacao_ibge_2025": 3726,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31096,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3145000",
+   "codigo_datasus": "314500",
+   "nome": "Nova Ponte",
+   "populacao_ibge_2025": 15220,
+   "urs": "Uberlândia",
+   "codigo_micro": 31075,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3145059",
+   "codigo_datasus": "314505",
+   "nome": "Nova Porteirinha",
+   "populacao_ibge_2025": 6746,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3145109",
+   "codigo_datasus": "314510",
+   "nome": "Nova Resende",
+   "populacao_ibge_2025": 16919,
+   "urs": "Passos",
+   "codigo_micro": 31092,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3145208",
+   "codigo_datasus": "314520",
+   "nome": "Nova Serrana",
+   "populacao_ibge_2025": 114791,
+   "urs": "Divinópolis",
+   "codigo_micro": 31032,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3136603",
+   "codigo_datasus": "313660",
+   "nome": "Nova União",
+   "populacao_ibge_2025": 6107,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31016,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3145307",
+   "codigo_datasus": "314530",
+   "nome": "Novo Cruzeiro",
+   "populacao_ibge_2025": 27268,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31099,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3145356",
+   "codigo_datasus": "314535",
+   "nome": "Novo Oriente de Minas",
+   "populacao_ibge_2025": 10503,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31099,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3145372",
+   "codigo_datasus": "314537",
+   "nome": "Novorizonte",
+   "populacao_ibge_2025": 4612,
+   "urs": "Montes Claros",
+   "codigo_micro": 31098,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3145406",
+   "codigo_datasus": "314540",
+   "nome": "Olaria",
+   "populacao_ibge_2025": 1986,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31090,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3145455",
+   "codigo_datasus": "314545",
+   "nome": "Olhos-d'Água",
+   "populacao_ibge_2025": 5530,
+   "urs": "Montes Claros",
+   "codigo_micro": 31083,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3145505",
+   "codigo_datasus": "314550",
+   "nome": "Olímpio Noronha",
+   "populacao_ibge_2025": 2618,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3145604",
+   "codigo_datasus": "314560",
+   "nome": "Oliveira",
+   "populacao_ibge_2025": 40576,
+   "urs": "Divinópolis",
+   "codigo_micro": 31088,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3145703",
+   "codigo_datasus": "314570",
+   "nome": "Oliveira Fortes",
+   "populacao_ibge_2025": 2058,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31046,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3145802",
+   "codigo_datasus": "314580",
+   "nome": "Onça de Pitangui",
+   "populacao_ibge_2025": 3024,
+   "urs": "Divinópolis",
+   "codigo_micro": 31032,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3145851",
+   "codigo_datasus": "314585",
+   "nome": "Oratórios",
+   "populacao_ibge_2025": 5102,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3145877",
+   "codigo_datasus": "314587",
+   "nome": "Orizânia",
+   "populacao_ibge_2025": 8828,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31042,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3145901",
+   "codigo_datasus": "314590",
+   "nome": "Ouro Branco",
+   "populacao_ibge_2025": 40638,
+   "urs": "Barbacena",
+   "codigo_micro": 31078,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3146008",
+   "codigo_datasus": "314600",
+   "nome": "Ouro Fino",
+   "populacao_ibge_2025": 33285,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3146107",
+   "codigo_datasus": "314610",
+   "nome": "Ouro Preto",
+   "populacao_ibge_2025": 77914,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31022,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3146206",
+   "codigo_datasus": "314620",
+   "nome": "Ouro Verde de Minas",
+   "populacao_ibge_2025": 5847,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31099,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3146255",
+   "codigo_datasus": "314625",
+   "nome": "Padre Carvalho",
+   "populacao_ibge_2025": 5045,
+   "urs": "Montes Claros",
+   "codigo_micro": 31098,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3146305",
+   "codigo_datasus": "314630",
+   "nome": "Padre Paraíso",
+   "populacao_ibge_2025": 17463,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31067,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3146552",
+   "codigo_datasus": "314655",
+   "nome": "Pai Pedro",
+   "populacao_ibge_2025": 5616,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3146404",
+   "codigo_datasus": "314640",
+   "nome": "Paineiras",
+   "populacao_ibge_2025": 4253,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3146503",
+   "codigo_datasus": "314650",
+   "nome": "Pains",
+   "populacao_ibge_2025": 8353,
+   "urs": "Divinópolis",
+   "codigo_micro": 31030,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3146602",
+   "codigo_datasus": "314660",
+   "nome": "Paiva",
+   "populacao_ibge_2025": 1495,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3146701",
+   "codigo_datasus": "314670",
+   "nome": "Palma",
+   "populacao_ibge_2025": 5699,
+   "urs": "Leopoldina",
+   "codigo_micro": 31044,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3146750",
+   "codigo_datasus": "314675",
+   "nome": "Palmópolis",
+   "populacao_ibge_2025": 6342,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3146909",
+   "codigo_datasus": "314690",
+   "nome": "Papagaios",
+   "populacao_ibge_2025": 14202,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3147105",
+   "codigo_datasus": "314710",
+   "nome": "Pará de Minas",
+   "populacao_ibge_2025": 102844,
+   "urs": "Divinópolis",
+   "codigo_micro": 31032,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3147006",
+   "codigo_datasus": "314700",
+   "nome": "Paracatu",
+   "populacao_ibge_2025": 99005,
+   "urs": "Unaí",
+   "codigo_micro": 31058,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3147204",
+   "codigo_datasus": "314720",
+   "nome": "Paraguaçu",
+   "populacao_ibge_2025": 22452,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3147303",
+   "codigo_datasus": "314730",
+   "nome": "Paraisópolis",
+   "populacao_ibge_2025": 21076,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3147402",
+   "codigo_datasus": "314740",
+   "nome": "Paraopeba",
+   "populacao_ibge_2025": 24899,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3147600",
+   "codigo_datasus": "314760",
+   "nome": "Passa Quatro",
+   "populacao_ibge_2025": 15847,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3147709",
+   "codigo_datasus": "314770",
+   "nome": "Passa Tempo",
+   "populacao_ibge_2025": 8716,
+   "urs": "Divinópolis",
+   "codigo_micro": 31088,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3147808",
+   "codigo_datasus": "314780",
+   "nome": "Passa Vinte",
+   "populacao_ibge_2025": 2311,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31090,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3147501",
+   "codigo_datasus": "314750",
+   "nome": "Passabém",
+   "populacao_ibge_2025": 1609,
+   "urs": "Itabira",
+   "codigo_micro": 31021,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3147907",
+   "codigo_datasus": "314790",
+   "nome": "Passos",
+   "populacao_ibge_2025": 116951,
+   "urs": "Passos",
+   "codigo_micro": 31092,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3147956",
+   "codigo_datasus": "314795",
+   "nome": "Patis",
+   "populacao_ibge_2025": 4825,
+   "urs": "Januária",
+   "codigo_micro": 31101,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3148004",
+   "codigo_datasus": "314800",
+   "nome": "Patos de Minas",
+   "populacao_ibge_2025": 169173,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31057,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3148103",
+   "codigo_datasus": "314810",
+   "nome": "Patrocínio",
+   "populacao_ibge_2025": 94357,
+   "urs": "Uberlândia",
+   "codigo_micro": 31074,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3148202",
+   "codigo_datasus": "314820",
+   "nome": "Patrocínio do Muriaé",
+   "populacao_ibge_2025": 5754,
+   "urs": "Ubá",
+   "codigo_micro": 31045,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3148301",
+   "codigo_datasus": "314830",
+   "nome": "Paula Cândido",
+   "populacao_ibge_2025": 8757,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31061,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3148400",
+   "codigo_datasus": "314840",
+   "nome": "Paulistas",
+   "populacao_ibge_2025": 4402,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31102,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3148509",
+   "codigo_datasus": "314850",
+   "nome": "Pavão",
+   "populacao_ibge_2025": 8143,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31062,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3148608",
+   "codigo_datasus": "314860",
+   "nome": "Peçanha",
+   "populacao_ibge_2025": 17863,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31102,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3148707",
+   "codigo_datasus": "314870",
+   "nome": "Pedra Azul",
+   "populacao_ibge_2025": 25045,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31068,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3148756",
+   "codigo_datasus": "314875",
+   "nome": "Pedra Bonita",
+   "populacao_ibge_2025": 7599,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31042,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3148806",
+   "codigo_datasus": "314880",
+   "nome": "Pedra do Anta",
+   "populacao_ibge_2025": 3366,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31061,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3148905",
+   "codigo_datasus": "314890",
+   "nome": "Pedra do Indaiá",
+   "populacao_ibge_2025": 4247,
+   "urs": "Divinópolis",
+   "codigo_micro": 31087,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3149002",
+   "codigo_datasus": "314900",
+   "nome": "Pedra Dourada",
+   "populacao_ibge_2025": 2916,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31042,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3149101",
+   "codigo_datasus": "314910",
+   "nome": "Pedralva",
+   "populacao_ibge_2025": 10891,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3149150",
+   "codigo_datasus": "314915",
+   "nome": "Pedras de Maria da Cruz",
+   "populacao_ibge_2025": 10601,
+   "urs": "Januária",
+   "codigo_micro": 31053,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3149200",
+   "codigo_datasus": "314920",
+   "nome": "Pedrinópolis",
+   "populacao_ibge_2025": 3398,
+   "urs": "Uberaba",
+   "codigo_micro": 31070,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3149309",
+   "codigo_datasus": "314930",
+   "nome": "Pedro Leopoldo",
+   "populacao_ibge_2025": 65174,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31025,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3149408",
+   "codigo_datasus": "314940",
+   "nome": "Pedro Teixeira",
+   "populacao_ibge_2025": 1857,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31090,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3149507",
+   "codigo_datasus": "314950",
+   "nome": "Pequeri",
+   "populacao_ibge_2025": 3461,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31047,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3149606",
+   "codigo_datasus": "314960",
+   "nome": "Pequi",
+   "populacao_ibge_2025": 4265,
+   "urs": "Divinópolis",
+   "codigo_micro": 31032,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3149705",
+   "codigo_datasus": "314970",
+   "nome": "Perdigão",
+   "populacao_ibge_2025": 13118,
+   "urs": "Divinópolis",
+   "codigo_micro": 31086,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3149804",
+   "codigo_datasus": "314980",
+   "nome": "Perdizes",
+   "populacao_ibge_2025": 17992,
+   "urs": "Uberaba",
+   "codigo_micro": 31070,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3149903",
+   "codigo_datasus": "314990",
+   "nome": "Perdões",
+   "populacao_ibge_2025": 22075,
+   "urs": "Varginha",
+   "codigo_micro": 31004,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3149952",
+   "codigo_datasus": "314995",
+   "nome": "Periquito",
+   "populacao_ibge_2025": 6624,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3150000",
+   "codigo_datasus": "315000",
+   "nome": "Pescador",
+   "populacao_ibge_2025": 3559,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31096,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3150109",
+   "codigo_datasus": "315010",
+   "nome": "Piau",
+   "populacao_ibge_2025": 2854,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31097,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3150158",
+   "codigo_datasus": "315015",
+   "nome": "Piedade de Caratinga",
+   "populacao_ibge_2025": 8966,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31034,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3150208",
+   "codigo_datasus": "315020",
+   "nome": "Piedade de Ponte Nova",
+   "populacao_ibge_2025": 4054,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3150307",
+   "codigo_datasus": "315030",
+   "nome": "Piedade do Rio Grande",
+   "populacao_ibge_2025": 4694,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3150406",
+   "codigo_datasus": "315040",
+   "nome": "Piedade dos Gerais",
+   "populacao_ibge_2025": 5199,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31017,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3150505",
+   "codigo_datasus": "315050",
+   "nome": "Pimenta",
+   "populacao_ibge_2025": 8817,
+   "urs": "Passos",
+   "codigo_micro": 31093,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3150539",
+   "codigo_datasus": "315053",
+   "nome": "Pingo-d'Água",
+   "populacao_ibge_2025": 4864,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31035,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3150570",
+   "codigo_datasus": "315057",
+   "nome": "Pintópolis",
+   "populacao_ibge_2025": 7228,
+   "urs": "Januária",
+   "codigo_micro": 31100,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3150604",
+   "codigo_datasus": "315060",
+   "nome": "Piracema",
+   "populacao_ibge_2025": 6905,
+   "urs": "Divinópolis",
+   "codigo_micro": 31031,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3150703",
+   "codigo_datasus": "315070",
+   "nome": "Pirajuba",
+   "populacao_ibge_2025": 5814,
+   "urs": "Uberaba",
+   "codigo_micro": 31071,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3150802",
+   "codigo_datasus": "315080",
+   "nome": "Piranga",
+   "populacao_ibge_2025": 17358,
+   "urs": "Barbacena",
+   "codigo_micro": 31079,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3150901",
+   "codigo_datasus": "315090",
+   "nome": "Piranguçu",
+   "populacao_ibge_2025": 6320,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3151008",
+   "codigo_datasus": "315100",
+   "nome": "Piranguinho",
+   "populacao_ibge_2025": 9518,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3151107",
+   "codigo_datasus": "315110",
+   "nome": "Pirapetinga",
+   "populacao_ibge_2025": 11454,
+   "urs": "Leopoldina",
+   "codigo_micro": 31041,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3151206",
+   "codigo_datasus": "315120",
+   "nome": "Pirapora",
+   "populacao_ibge_2025": 57713,
+   "urs": "Pirapora",
+   "codigo_micro": 31055,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3151305",
+   "codigo_datasus": "315130",
+   "nome": "Piraúba",
+   "populacao_ibge_2025": 12006,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3151404",
+   "codigo_datasus": "315140",
+   "nome": "Pitangui",
+   "populacao_ibge_2025": 27834,
+   "urs": "Divinópolis",
+   "codigo_micro": 31032,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3151503",
+   "codigo_datasus": "315150",
+   "nome": "Piumhi",
+   "populacao_ibge_2025": 38007,
+   "urs": "Passos",
+   "codigo_micro": 31093,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3151602",
+   "codigo_datasus": "315160",
+   "nome": "Planura",
+   "populacao_ibge_2025": 11533,
+   "urs": "Uberaba",
+   "codigo_micro": 31071,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3151701",
+   "codigo_datasus": "315170",
+   "nome": "Poço Fundo",
+   "populacao_ibge_2025": 16824,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3151800",
+   "codigo_datasus": "315180",
+   "nome": "Poços de Caldas",
+   "populacao_ibge_2025": 172339,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31006,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3151909",
+   "codigo_datasus": "315190",
+   "nome": "Pocrane",
+   "populacao_ibge_2025": 8438,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3152006",
+   "codigo_datasus": "315200",
+   "nome": "Pompéu",
+   "populacao_ibge_2025": 32441,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3152105",
+   "codigo_datasus": "315210",
+   "nome": "Ponte Nova",
+   "populacao_ibge_2025": 59638,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3152131",
+   "codigo_datasus": "315213",
+   "nome": "Ponto Chique",
+   "populacao_ibge_2025": 3797,
+   "urs": "Pirapora",
+   "codigo_micro": 31055,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3152170",
+   "codigo_datasus": "315217",
+   "nome": "Ponto dos Volantes",
+   "populacao_ibge_2025": 11059,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31065,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3152204",
+   "codigo_datasus": "315220",
+   "nome": "Porteirinha",
+   "populacao_ibge_2025": 38692,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3152303",
+   "codigo_datasus": "315230",
+   "nome": "Porto Firme",
+   "populacao_ibge_2025": 10840,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31061,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3152402",
+   "codigo_datasus": "315240",
+   "nome": "Poté",
+   "populacao_ibge_2025": 13649,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31099,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3152501",
+   "codigo_datasus": "315250",
+   "nome": "Pouso Alegre",
+   "populacao_ibge_2025": 162133,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3152600",
+   "codigo_datasus": "315260",
+   "nome": "Pouso Alto",
+   "populacao_ibge_2025": 6779,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3152709",
+   "codigo_datasus": "315270",
+   "nome": "Prados",
+   "populacao_ibge_2025": 9369,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3152808",
+   "codigo_datasus": "315280",
+   "nome": "Prata",
+   "populacao_ibge_2025": 29745,
+   "urs": "Uberlândia",
+   "codigo_micro": 31075,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3152907",
+   "codigo_datasus": "315290",
+   "nome": "Pratápolis",
+   "populacao_ibge_2025": 8534,
+   "urs": "Passos",
+   "codigo_micro": 31009,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3153004",
+   "codigo_datasus": "315300",
+   "nome": "Pratinha",
+   "populacao_ibge_2025": 3691,
+   "urs": "Uberaba",
+   "codigo_micro": 31070,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3153103",
+   "codigo_datasus": "315310",
+   "nome": "Presidente Bernardes",
+   "populacao_ibge_2025": 4847,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3153202",
+   "codigo_datasus": "315320",
+   "nome": "Presidente Juscelino",
+   "populacao_ibge_2025": 3471,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31019,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3153301",
+   "codigo_datasus": "315330",
+   "nome": "Presidente Kubitschek",
+   "populacao_ibge_2025": 3162,
+   "urs": "Diamantina",
+   "codigo_micro": 31026,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3153400",
+   "codigo_datasus": "315340",
+   "nome": "Presidente Olegário",
+   "populacao_ibge_2025": 19192,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31057,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3153608",
+   "codigo_datasus": "315360",
+   "nome": "Prudente de Morais",
+   "populacao_ibge_2025": 12052,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3153707",
+   "codigo_datasus": "315370",
+   "nome": "Quartel Geral",
+   "populacao_ibge_2025": 3232,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3153806",
+   "codigo_datasus": "315380",
+   "nome": "Queluzito",
+   "populacao_ibge_2025": 1796,
+   "urs": "Barbacena",
+   "codigo_micro": 31079,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3153905",
+   "codigo_datasus": "315390",
+   "nome": "Raposos",
+   "populacao_ibge_2025": 16796,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31016,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3154002",
+   "codigo_datasus": "315400",
+   "nome": "Raul Soares",
+   "populacao_ibge_2025": 23874,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3154101",
+   "codigo_datasus": "315410",
+   "nome": "Recreio",
+   "populacao_ibge_2025": 11383,
+   "urs": "Leopoldina",
+   "codigo_micro": 31044,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3154150",
+   "codigo_datasus": "315415",
+   "nome": "Reduto",
+   "populacao_ibge_2025": 8246,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3154200",
+   "codigo_datasus": "315420",
+   "nome": "Resende Costa",
+   "populacao_ibge_2025": 11544,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3154309",
+   "codigo_datasus": "315430",
+   "nome": "Resplendor",
+   "populacao_ibge_2025": 17629,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31040,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3154408",
+   "codigo_datasus": "315440",
+   "nome": "Ressaquinha",
+   "populacao_ibge_2025": 4640,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3154457",
+   "codigo_datasus": "315445",
+   "nome": "Riachinho",
+   "populacao_ibge_2025": 6830,
+   "urs": "Unaí",
+   "codigo_micro": 31058,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3154507",
+   "codigo_datasus": "315450",
+   "nome": "Riacho dos Machados",
+   "populacao_ibge_2025": 8858,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3154606",
+   "codigo_datasus": "315460",
+   "nome": "Ribeirão das Neves",
+   "populacao_ibge_2025": 346971,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31016,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3154705",
+   "codigo_datasus": "315470",
+   "nome": "Ribeirão Vermelho",
+   "populacao_ibge_2025": 4217,
+   "urs": "Varginha",
+   "codigo_micro": 31004,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3154804",
+   "codigo_datasus": "315480",
+   "nome": "Rio Acima",
+   "populacao_ibge_2025": 10698,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31016,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3154903",
+   "codigo_datasus": "315490",
+   "nome": "Rio Casca",
+   "populacao_ibge_2025": 12851,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3155108",
+   "codigo_datasus": "315510",
+   "nome": "Rio do Prado",
+   "populacao_ibge_2025": 4649,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3155009",
+   "codigo_datasus": "315500",
+   "nome": "Rio Doce",
+   "populacao_ibge_2025": 2545,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3155207",
+   "codigo_datasus": "315520",
+   "nome": "Rio Espera",
+   "populacao_ibge_2025": 5447,
+   "urs": "Barbacena",
+   "codigo_micro": 31079,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3155306",
+   "codigo_datasus": "315530",
+   "nome": "Rio Manso",
+   "populacao_ibge_2025": 5746,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31017,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3155405",
+   "codigo_datasus": "315540",
+   "nome": "Rio Novo",
+   "populacao_ibge_2025": 8683,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31097,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3155504",
+   "codigo_datasus": "315550",
+   "nome": "Rio Paranaíba",
+   "populacao_ibge_2025": 15297,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31082,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3155603",
+   "codigo_datasus": "315560",
+   "nome": "Rio Pardo de Minas",
+   "populacao_ibge_2025": 29103,
+   "urs": "Montes Claros",
+   "codigo_micro": 31085,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3155702",
+   "codigo_datasus": "315570",
+   "nome": "Rio Piracicaba",
+   "populacao_ibge_2025": 15036,
+   "urs": "Itabira",
+   "codigo_micro": 31023,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3155801",
+   "codigo_datasus": "315580",
+   "nome": "Rio Pomba",
+   "populacao_ibge_2025": 17885,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3155900",
+   "codigo_datasus": "315590",
+   "nome": "Rio Preto",
+   "populacao_ibge_2025": 5235,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31090,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3156007",
+   "codigo_datasus": "315600",
+   "nome": "Rio Vermelho",
+   "populacao_ibge_2025": 12770,
+   "urs": "Itabira",
+   "codigo_micro": 31020,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3156106",
+   "codigo_datasus": "315610",
+   "nome": "Ritápolis",
+   "populacao_ibge_2025": 5122,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3156205",
+   "codigo_datasus": "315620",
+   "nome": "Rochedo de Minas",
+   "populacao_ibge_2025": 2374,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31047,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3156304",
+   "codigo_datasus": "315630",
+   "nome": "Rodeiro",
+   "populacao_ibge_2025": 9168,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3156403",
+   "codigo_datasus": "315640",
+   "nome": "Romaria",
+   "populacao_ibge_2025": 3430,
+   "urs": "Uberlândia",
+   "codigo_micro": 31074,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3156452",
+   "codigo_datasus": "315645",
+   "nome": "Rosário da Limeira",
+   "populacao_ibge_2025": 4926,
+   "urs": "Ubá",
+   "codigo_micro": 31045,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3156502",
+   "codigo_datasus": "315650",
+   "nome": "Rubelita",
+   "populacao_ibge_2025": 5460,
+   "urs": "Montes Claros",
+   "codigo_micro": 31098,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3156601",
+   "codigo_datasus": "315660",
+   "nome": "Rubim",
+   "populacao_ibge_2025": 10602,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3156700",
+   "codigo_datasus": "315670",
+   "nome": "Sabará",
+   "populacao_ibge_2025": 134576,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31016,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3156809",
+   "codigo_datasus": "315680",
+   "nome": "Sabinópolis",
+   "populacao_ibge_2025": 14309,
+   "urs": "Itabira",
+   "codigo_micro": 31020,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3156908",
+   "codigo_datasus": "315690",
+   "nome": "Sacramento",
+   "populacao_ibge_2025": 28076,
+   "urs": "Uberaba",
+   "codigo_micro": 31072,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3157005",
+   "codigo_datasus": "315700",
+   "nome": "Salinas",
+   "populacao_ibge_2025": 41736,
+   "urs": "Montes Claros",
+   "codigo_micro": 31098,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3157104",
+   "codigo_datasus": "315710",
+   "nome": "Salto da Divisa",
+   "populacao_ibge_2025": 6126,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3157203",
+   "codigo_datasus": "315720",
+   "nome": "Santa Bárbara",
+   "populacao_ibge_2025": 31916,
+   "urs": "Itabira",
+   "codigo_micro": 31021,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3157252",
+   "codigo_datasus": "315725",
+   "nome": "Santa Bárbara do Leste",
+   "populacao_ibge_2025": 8785,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31034,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3157278",
+   "codigo_datasus": "315727",
+   "nome": "Santa Bárbara do Monte Verde",
+   "populacao_ibge_2025": 3218,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31090,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3157302",
+   "codigo_datasus": "315730",
+   "nome": "Santa Bárbara do Tugúrio",
+   "populacao_ibge_2025": 4245,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3157336",
+   "codigo_datasus": "315733",
+   "nome": "Santa Cruz de Minas",
+   "populacao_ibge_2025": 8339,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3157377",
+   "codigo_datasus": "315737",
+   "nome": "Santa Cruz de Salinas",
+   "populacao_ibge_2025": 3919,
+   "urs": "Montes Claros",
+   "codigo_micro": 31098,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3157401",
+   "codigo_datasus": "315740",
+   "nome": "Santa Cruz do Escalvado",
+   "populacao_ibge_2025": 4728,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3157500",
+   "codigo_datasus": "315750",
+   "nome": "Santa Efigênia de Minas",
+   "populacao_ibge_2025": 4038,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3157609",
+   "codigo_datasus": "315760",
+   "nome": "Santa Fé de Minas",
+   "populacao_ibge_2025": 3528,
+   "urs": "Pirapora",
+   "codigo_micro": 31055,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3157658",
+   "codigo_datasus": "315765",
+   "nome": "Santa Helena de Minas",
+   "populacao_ibge_2025": 6056,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31062,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3157708",
+   "codigo_datasus": "315770",
+   "nome": "Santa Juliana",
+   "populacao_ibge_2025": 16820,
+   "urs": "Uberaba",
+   "codigo_micro": 31070,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3157807",
+   "codigo_datasus": "315780",
+   "nome": "Santa Luzia",
+   "populacao_ibge_2025": 230382,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31016,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3157906",
+   "codigo_datasus": "315790",
+   "nome": "Santa Margarida",
+   "populacao_ibge_2025": 16989,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3158003",
+   "codigo_datasus": "315800",
+   "nome": "Santa Maria de Itabira",
+   "populacao_ibge_2025": 10718,
+   "urs": "Itabira",
+   "codigo_micro": 31021,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3158102",
+   "codigo_datasus": "315810",
+   "nome": "Santa Maria do Salto",
+   "populacao_ibge_2025": 4777,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3158201",
+   "codigo_datasus": "315820",
+   "nome": "Santa Maria do Suaçuí",
+   "populacao_ibge_2025": 12817,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31102,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3159209",
+   "codigo_datasus": "315920",
+   "nome": "Santa Rita de Caldas",
+   "populacao_ibge_2025": 8561,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31006,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3159407",
+   "codigo_datasus": "315940",
+   "nome": "Santa Rita de Ibitipoca",
+   "populacao_ibge_2025": 3331,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3159308",
+   "codigo_datasus": "315930",
+   "nome": "Santa Rita de Jacutinga",
+   "populacao_ibge_2025": 4826,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31090,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3159357",
+   "codigo_datasus": "315935",
+   "nome": "Santa Rita de Minas",
+   "populacao_ibge_2025": 6969,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31034,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3159506",
+   "codigo_datasus": "315950",
+   "nome": "Santa Rita do Itueto",
+   "populacao_ibge_2025": 5984,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31040,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3159605",
+   "codigo_datasus": "315960",
+   "nome": "Santa Rita do Sapucaí",
+   "populacao_ibge_2025": 42517,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3159704",
+   "codigo_datasus": "315970",
+   "nome": "Santa Rosa da Serra",
+   "populacao_ibge_2025": 3487,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31082,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3159803",
+   "codigo_datasus": "315980",
+   "nome": "Santa Vitória",
+   "populacao_ibge_2025": 21914,
+   "urs": "Ituiutaba",
+   "codigo_micro": 31073,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3158300",
+   "codigo_datasus": "315830",
+   "nome": "Santana da Vargem",
+   "populacao_ibge_2025": 6756,
+   "urs": "Varginha",
+   "codigo_micro": 31011,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3158409",
+   "codigo_datasus": "315840",
+   "nome": "Santana de Cataguases",
+   "populacao_ibge_2025": 3548,
+   "urs": "Leopoldina",
+   "codigo_micro": 31044,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3158508",
+   "codigo_datasus": "315850",
+   "nome": "Santana de Pirapama",
+   "populacao_ibge_2025": 7030,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3158607",
+   "codigo_datasus": "315860",
+   "nome": "Santana do Deserto",
+   "populacao_ibge_2025": 3815,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31097,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3158706",
+   "codigo_datasus": "315870",
+   "nome": "Santana do Garambéu",
+   "populacao_ibge_2025": 2171,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3158805",
+   "codigo_datasus": "315880",
+   "nome": "Santana do Jacaré",
+   "populacao_ibge_2025": 4246,
+   "urs": "Divinópolis",
+   "codigo_micro": 31089,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3158904",
+   "codigo_datasus": "315890",
+   "nome": "Santana do Manhuaçu",
+   "populacao_ibge_2025": 9264,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3158953",
+   "codigo_datasus": "315895",
+   "nome": "Santana do Paraíso",
+   "populacao_ibge_2025": 49025,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3159001",
+   "codigo_datasus": "315900",
+   "nome": "Santana do Riacho",
+   "populacao_ibge_2025": 5654,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31025,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3159100",
+   "codigo_datasus": "315910",
+   "nome": "Santana dos Montes",
+   "populacao_ibge_2025": 3490,
+   "urs": "Barbacena",
+   "codigo_micro": 31079,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3159902",
+   "codigo_datasus": "315990",
+   "nome": "Santo Antônio do Amparo",
+   "populacao_ibge_2025": 17657,
+   "urs": "Divinópolis",
+   "codigo_micro": 31088,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3160009",
+   "codigo_datasus": "316000",
+   "nome": "Santo Antônio do Aventureiro",
+   "populacao_ibge_2025": 3896,
+   "urs": "Leopoldina",
+   "codigo_micro": 31041,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3160108",
+   "codigo_datasus": "316010",
+   "nome": "Santo Antônio do Grama",
+   "populacao_ibge_2025": 4352,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3160207",
+   "codigo_datasus": "316020",
+   "nome": "Santo Antônio do Itambé",
+   "populacao_ibge_2025": 3969,
+   "urs": "Diamantina",
+   "codigo_micro": 31095,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3160306",
+   "codigo_datasus": "316030",
+   "nome": "Santo Antônio do Jacinto",
+   "populacao_ibge_2025": 10324,
+   "urs": "Pedra Azul",
+   "codigo_micro": 31094,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3160405",
+   "codigo_datasus": "316040",
+   "nome": "Santo Antônio do Monte",
+   "populacao_ibge_2025": 28456,
+   "urs": "Divinópolis",
+   "codigo_micro": 31087,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3160454",
+   "codigo_datasus": "316045",
+   "nome": "Santo Antônio do Retiro",
+   "populacao_ibge_2025": 6729,
+   "urs": "Montes Claros",
+   "codigo_micro": 31085,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3160504",
+   "codigo_datasus": "316050",
+   "nome": "Santo Antônio do Rio Abaixo",
+   "populacao_ibge_2025": 1856,
+   "urs": "Itabira",
+   "codigo_micro": 31021,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3160603",
+   "codigo_datasus": "316060",
+   "nome": "Santo Hipólito",
+   "populacao_ibge_2025": 2692,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31019,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3160702",
+   "codigo_datasus": "316070",
+   "nome": "Santos Dumont",
+   "populacao_ibge_2025": 43218,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31046,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3160801",
+   "codigo_datasus": "316080",
+   "nome": "São Bento Abade",
+   "populacao_ibge_2025": 4846,
+   "urs": "Varginha",
+   "codigo_micro": 31010,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3160900",
+   "codigo_datasus": "316090",
+   "nome": "São Brás do Suaçuí",
+   "populacao_ibge_2025": 4161,
+   "urs": "Barbacena",
+   "codigo_micro": 31078,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3160959",
+   "codigo_datasus": "316095",
+   "nome": "São Domingos das Dores",
+   "populacao_ibge_2025": 5793,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31034,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3161007",
+   "codigo_datasus": "316100",
+   "nome": "São Domingos do Prata",
+   "populacao_ibge_2025": 17783,
+   "urs": "Itabira",
+   "codigo_micro": 31023,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3161056",
+   "codigo_datasus": "316105",
+   "nome": "São Félix de Minas",
+   "populacao_ibge_2025": 3244,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31038,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3161106",
+   "codigo_datasus": "316110",
+   "nome": "São Francisco",
+   "populacao_ibge_2025": 54223,
+   "urs": "Januária",
+   "codigo_micro": 31100,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3161205",
+   "codigo_datasus": "316120",
+   "nome": "São Francisco de Paula",
+   "populacao_ibge_2025": 6281,
+   "urs": "Divinópolis",
+   "codigo_micro": 31088,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3161304",
+   "codigo_datasus": "316130",
+   "nome": "São Francisco de Sales",
+   "populacao_ibge_2025": 5858,
+   "urs": "Uberaba",
+   "codigo_micro": 31071,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3161403",
+   "codigo_datasus": "316140",
+   "nome": "São Francisco do Glória",
+   "populacao_ibge_2025": 4848,
+   "urs": "Ubá",
+   "codigo_micro": 31045,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3161502",
+   "codigo_datasus": "316150",
+   "nome": "São Geraldo",
+   "populacao_ibge_2025": 10524,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3161601",
+   "codigo_datasus": "316160",
+   "nome": "São Geraldo da Piedade",
+   "populacao_ibge_2025": 3200,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3161650",
+   "codigo_datasus": "316165",
+   "nome": "São Geraldo do Baixio",
+   "populacao_ibge_2025": 3158,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3161700",
+   "codigo_datasus": "316170",
+   "nome": "São Gonçalo do Abaeté",
+   "populacao_ibge_2025": 7515,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31057,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3161809",
+   "codigo_datasus": "316180",
+   "nome": "São Gonçalo do Pará",
+   "populacao_ibge_2025": 12275,
+   "urs": "Divinópolis",
+   "codigo_micro": 31086,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3161908",
+   "codigo_datasus": "316190",
+   "nome": "São Gonçalo do Rio Abaixo",
+   "populacao_ibge_2025": 12475,
+   "urs": "Itabira",
+   "codigo_micro": 31021,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3125507",
+   "codigo_datasus": "312550",
+   "nome": "São Gonçalo do Rio Preto",
+   "populacao_ibge_2025": 3099,
+   "urs": "Diamantina",
+   "codigo_micro": 31026,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3162005",
+   "codigo_datasus": "316200",
+   "nome": "São Gonçalo do Sapucaí",
+   "populacao_ibge_2025": 24497,
+   "urs": "Varginha",
+   "codigo_micro": 31012,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3162104",
+   "codigo_datasus": "316210",
+   "nome": "São Gotardo",
+   "populacao_ibge_2025": 43851,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31082,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3162203",
+   "codigo_datasus": "316220",
+   "nome": "São João Batista do Glória",
+   "populacao_ibge_2025": 7959,
+   "urs": "Passos",
+   "codigo_micro": 31092,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3162252",
+   "codigo_datasus": "316225",
+   "nome": "São João da Lagoa",
+   "populacao_ibge_2025": 4962,
+   "urs": "Montes Claros",
+   "codigo_micro": 31050,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3162302",
+   "codigo_datasus": "316230",
+   "nome": "São João da Mata",
+   "populacao_ibge_2025": 3012,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3162401",
+   "codigo_datasus": "316240",
+   "nome": "São João da Ponte",
+   "populacao_ibge_2025": 24197,
+   "urs": "Januária",
+   "codigo_micro": 31101,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3162450",
+   "codigo_datasus": "316245",
+   "nome": "São João das Missões",
+   "populacao_ibge_2025": 13547,
+   "urs": "Januária",
+   "codigo_micro": 31076,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3162500",
+   "codigo_datasus": "316250",
+   "nome": "São João del Rei",
+   "populacao_ibge_2025": 94468,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3162559",
+   "codigo_datasus": "316255",
+   "nome": "São João do Manhuaçu",
+   "populacao_ibge_2025": 11676,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3162575",
+   "codigo_datasus": "316257",
+   "nome": "São João do Manteninha",
+   "populacao_ibge_2025": 5479,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31038,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3162609",
+   "codigo_datasus": "316260",
+   "nome": "São João do Oriente",
+   "populacao_ibge_2025": 7099,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31037,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3162658",
+   "codigo_datasus": "316265",
+   "nome": "São João do Pacuí",
+   "populacao_ibge_2025": 4050,
+   "urs": "Montes Claros",
+   "codigo_micro": 31050,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3162708",
+   "codigo_datasus": "316270",
+   "nome": "São João do Paraíso",
+   "populacao_ibge_2025": 24706,
+   "urs": "Montes Claros",
+   "codigo_micro": 31085,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3162807",
+   "codigo_datasus": "316280",
+   "nome": "São João Evangelista",
+   "populacao_ibge_2025": 15613,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31102,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3162906",
+   "codigo_datasus": "316290",
+   "nome": "São João Nepomuceno",
+   "populacao_ibge_2025": 26529,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31047,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3162922",
+   "codigo_datasus": "316292",
+   "nome": "São Joaquim de Bicas",
+   "populacao_ibge_2025": 37017,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31017,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3162948",
+   "codigo_datasus": "316294",
+   "nome": "São José da Barra",
+   "populacao_ibge_2025": 8145,
+   "urs": "Passos",
+   "codigo_micro": 31092,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3162955",
+   "codigo_datasus": "316295",
+   "nome": "São José da Lapa",
+   "populacao_ibge_2025": 28087,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31025,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3163003",
+   "codigo_datasus": "316300",
+   "nome": "São José da Safira",
+   "populacao_ibge_2025": 3849,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3163102",
+   "codigo_datasus": "316310",
+   "nome": "São José da Varginha",
+   "populacao_ibge_2025": 4698,
+   "urs": "Divinópolis",
+   "codigo_micro": 31032,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3163201",
+   "codigo_datasus": "316320",
+   "nome": "São José do Alegre",
+   "populacao_ibge_2025": 4252,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3163300",
+   "codigo_datasus": "316330",
+   "nome": "São José do Divino",
+   "populacao_ibge_2025": 3482,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31096,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3163409",
+   "codigo_datasus": "316340",
+   "nome": "São José do Goiabal",
+   "populacao_ibge_2025": 5482,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3163508",
+   "codigo_datasus": "316350",
+   "nome": "São José do Jacuri",
+   "populacao_ibge_2025": 6282,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31102,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3163607",
+   "codigo_datasus": "316360",
+   "nome": "São José do Mantimento",
+   "populacao_ibge_2025": 2844,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3163706",
+   "codigo_datasus": "316370",
+   "nome": "São Lourenço",
+   "populacao_ibge_2025": 46868,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3163805",
+   "codigo_datasus": "316380",
+   "nome": "São Miguel do Anta",
+   "populacao_ibge_2025": 6410,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31061,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3163904",
+   "codigo_datasus": "316390",
+   "nome": "São Pedro da União",
+   "populacao_ibge_2025": 4973,
+   "urs": "Passos",
+   "codigo_micro": 31092,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3164100",
+   "codigo_datasus": "316410",
+   "nome": "São Pedro do Suaçuí",
+   "populacao_ibge_2025": 5143,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31102,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3164001",
+   "codigo_datasus": "316400",
+   "nome": "São Pedro dos Ferros",
+   "populacao_ibge_2025": 7132,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3164209",
+   "codigo_datasus": "316420",
+   "nome": "São Romão",
+   "populacao_ibge_2025": 10562,
+   "urs": "Januária",
+   "codigo_micro": 31100,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3164308",
+   "codigo_datasus": "316430",
+   "nome": "São Roque de Minas",
+   "populacao_ibge_2025": 7370,
+   "urs": "Passos",
+   "codigo_micro": 31093,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3164407",
+   "codigo_datasus": "316440",
+   "nome": "São Sebastião da Bela Vista",
+   "populacao_ibge_2025": 6778,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3164431",
+   "codigo_datasus": "316443",
+   "nome": "São Sebastião da Vargem Alegre",
+   "populacao_ibge_2025": 3239,
+   "urs": "Ubá",
+   "codigo_micro": 31045,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3164472",
+   "codigo_datasus": "316447",
+   "nome": "São Sebastião do Anta",
+   "populacao_ibge_2025": 6415,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31034,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3164506",
+   "codigo_datasus": "316450",
+   "nome": "São Sebastião do Maranhão",
+   "populacao_ibge_2025": 10218,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31102,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3164605",
+   "codigo_datasus": "316460",
+   "nome": "São Sebastião do Oeste",
+   "populacao_ibge_2025": 9527,
+   "urs": "Divinópolis",
+   "codigo_micro": 31086,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3164704",
+   "codigo_datasus": "316470",
+   "nome": "São Sebastião do Paraíso",
+   "populacao_ibge_2025": 75179,
+   "urs": "Passos",
+   "codigo_micro": 31009,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3164803",
+   "codigo_datasus": "316480",
+   "nome": "São Sebastião do Rio Preto",
+   "populacao_ibge_2025": 1229,
+   "urs": "Itabira",
+   "codigo_micro": 31021,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3164902",
+   "codigo_datasus": "316490",
+   "nome": "São Sebastião do Rio Verde",
+   "populacao_ibge_2025": 2385,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3165008",
+   "codigo_datasus": "316500",
+   "nome": "São Tiago",
+   "populacao_ibge_2025": 11559,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3165107",
+   "codigo_datasus": "316510",
+   "nome": "São Tomás de Aquino",
+   "populacao_ibge_2025": 6837,
+   "urs": "Passos",
+   "codigo_micro": 31009,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3165206",
+   "codigo_datasus": "316520",
+   "nome": "São Tomé das Letras",
+   "populacao_ibge_2025": 7107,
+   "urs": "Varginha",
+   "codigo_micro": 31010,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3165305",
+   "codigo_datasus": "316530",
+   "nome": "São Vicente de Minas",
+   "populacao_ibge_2025": 6928,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3165404",
+   "codigo_datasus": "316540",
+   "nome": "Sapucaí-Mirim",
+   "populacao_ibge_2025": 6469,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3165503",
+   "codigo_datasus": "316550",
+   "nome": "Sardoá",
+   "populacao_ibge_2025": 5140,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3165537",
+   "codigo_datasus": "316553",
+   "nome": "Sarzedo",
+   "populacao_ibge_2025": 39974,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31018,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3165560",
+   "codigo_datasus": "316556",
+   "nome": "Sem-Peixe",
+   "populacao_ibge_2025": 2420,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3165578",
+   "codigo_datasus": "316557",
+   "nome": "Senador Amaral",
+   "populacao_ibge_2025": 6517,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3165602",
+   "codigo_datasus": "316560",
+   "nome": "Senador Cortes",
+   "populacao_ibge_2025": 2335,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31047,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3165701",
+   "codigo_datasus": "316570",
+   "nome": "Senador Firmino",
+   "populacao_ibge_2025": 7977,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3165800",
+   "codigo_datasus": "316580",
+   "nome": "Senador José Bento",
+   "populacao_ibge_2025": 2149,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3165909",
+   "codigo_datasus": "316590",
+   "nome": "Senador Modestino Gonçalves",
+   "populacao_ibge_2025": 4006,
+   "urs": "Diamantina",
+   "codigo_micro": 31026,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3166006",
+   "codigo_datasus": "316600",
+   "nome": "Senhora de Oliveira",
+   "populacao_ibge_2025": 5577,
+   "urs": "Barbacena",
+   "codigo_micro": 31079,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3166105",
+   "codigo_datasus": "316610",
+   "nome": "Senhora do Porto",
+   "populacao_ibge_2025": 3066,
+   "urs": "Itabira",
+   "codigo_micro": 31020,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3166204",
+   "codigo_datasus": "316620",
+   "nome": "Senhora dos Remédios",
+   "populacao_ibge_2025": 10657,
+   "urs": "Barbacena",
+   "codigo_micro": 31013,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3166303",
+   "codigo_datasus": "316630",
+   "nome": "Sericita",
+   "populacao_ibge_2025": 7552,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3166402",
+   "codigo_datasus": "316640",
+   "nome": "Seritinga",
+   "populacao_ibge_2025": 1866,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3166501",
+   "codigo_datasus": "316650",
+   "nome": "Serra Azul de Minas",
+   "populacao_ibge_2025": 3808,
+   "urs": "Diamantina",
+   "codigo_micro": 31095,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3166600",
+   "codigo_datasus": "316660",
+   "nome": "Serra da Saudade",
+   "populacao_ibge_2025": 856,
+   "urs": "Divinópolis",
+   "codigo_micro": 31028,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3166808",
+   "codigo_datasus": "316680",
+   "nome": "Serra do Salitre",
+   "populacao_ibge_2025": 12286,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31057,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3166709",
+   "codigo_datasus": "316670",
+   "nome": "Serra dos Aimorés",
+   "populacao_ibge_2025": 6859,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31066,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3166907",
+   "codigo_datasus": "316690",
+   "nome": "Serrania",
+   "populacao_ibge_2025": 7811,
+   "urs": "Alfenas",
+   "codigo_micro": 31001,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3166956",
+   "codigo_datasus": "316695",
+   "nome": "Serranópolis de Minas",
+   "populacao_ibge_2025": 4497,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3167004",
+   "codigo_datasus": "316700",
+   "nome": "Serranos",
+   "populacao_ibge_2025": 2036,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3167103",
+   "codigo_datasus": "316710",
+   "nome": "Serro",
+   "populacao_ibge_2025": 22624,
+   "urs": "Diamantina",
+   "codigo_micro": 31095,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3167202",
+   "codigo_datasus": "316720",
+   "nome": "Sete Lagoas",
+   "populacao_ibge_2025": 238909,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31024,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3165552",
+   "codigo_datasus": "316555",
+   "nome": "Setubinha",
+   "populacao_ibge_2025": 9985,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31099,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3167301",
+   "codigo_datasus": "316730",
+   "nome": "Silveirânia",
+   "populacao_ibge_2025": 2399,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3167400",
+   "codigo_datasus": "316740",
+   "nome": "Silvianópolis",
+   "populacao_ibge_2025": 6348,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3167509",
+   "codigo_datasus": "316750",
+   "nome": "Simão Pereira",
+   "populacao_ibge_2025": 3084,
+   "urs": "Juiz de Fora",
+   "codigo_micro": 31097,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3167608",
+   "codigo_datasus": "316760",
+   "nome": "Simonésia",
+   "populacao_ibge_2025": 20431,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3167707",
+   "codigo_datasus": "316770",
+   "nome": "Sobrália",
+   "populacao_ibge_2025": 5140,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3167806",
+   "codigo_datasus": "316780",
+   "nome": "Soledade de Minas",
+   "populacao_ibge_2025": 5733,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3167905",
+   "codigo_datasus": "316790",
+   "nome": "Tabuleiro",
+   "populacao_ibge_2025": 4097,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3168002",
+   "codigo_datasus": "316800",
+   "nome": "Taiobeiras",
+   "populacao_ibge_2025": 34537,
+   "urs": "Montes Claros",
+   "codigo_micro": 31085,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3168051",
+   "codigo_datasus": "316805",
+   "nome": "Taparuba",
+   "populacao_ibge_2025": 3508,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31059,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3168101",
+   "codigo_datasus": "316810",
+   "nome": "Tapira",
+   "populacao_ibge_2025": 4215,
+   "urs": "Uberaba",
+   "codigo_micro": 31070,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3168200",
+   "codigo_datasus": "316820",
+   "nome": "Tapiraí",
+   "populacao_ibge_2025": 1698,
+   "urs": "Divinópolis",
+   "codigo_micro": 31030,
+   "codigo_macro": 3105
+  },
+  {
+   "codigo_ibge": "3168309",
+   "codigo_datasus": "316830",
+   "nome": "Taquaraçu de Minas",
+   "populacao_ibge_2025": 4394,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31016,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3168408",
+   "codigo_datasus": "316840",
+   "nome": "Tarumirim",
+   "populacao_ibge_2025": 15104,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3168507",
+   "codigo_datasus": "316850",
+   "nome": "Teixeiras",
+   "populacao_ibge_2025": 12691,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31061,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3168606",
+   "codigo_datasus": "316860",
+   "nome": "Teófilo Otoni",
+   "populacao_ibge_2025": 142851,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31099,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3168705",
+   "codigo_datasus": "316870",
+   "nome": "Timóteo",
+   "populacao_ibge_2025": 84172,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31035,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3168804",
+   "codigo_datasus": "316880",
+   "nome": "Tiradentes",
+   "populacao_ibge_2025": 8056,
+   "urs": "São João Del Rei",
+   "codigo_micro": 31015,
+   "codigo_macro": 3102
+  },
+  {
+   "codigo_ibge": "3168903",
+   "codigo_datasus": "316890",
+   "nome": "Tiros",
+   "populacao_ibge_2025": 8231,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31082,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3169000",
+   "codigo_datasus": "316900",
+   "nome": "Tocantins",
+   "populacao_ibge_2025": 16603,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3169059",
+   "codigo_datasus": "316905",
+   "nome": "Tocos do Moji",
+   "populacao_ibge_2025": 3894,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3169109",
+   "codigo_datasus": "316910",
+   "nome": "Toledo",
+   "populacao_ibge_2025": 7625,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3169208",
+   "codigo_datasus": "316920",
+   "nome": "Tombos",
+   "populacao_ibge_2025": 8653,
+   "urs": "Manhuaçu",
+   "codigo_micro": 31042,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3169307",
+   "codigo_datasus": "316930",
+   "nome": "Três Corações",
+   "populacao_ibge_2025": 78291,
+   "urs": "Varginha",
+   "codigo_micro": 31010,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3169356",
+   "codigo_datasus": "316935",
+   "nome": "Três Marias",
+   "populacao_ibge_2025": 29985,
+   "urs": "Sete Lagoas",
+   "codigo_micro": 31019,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3169406",
+   "codigo_datasus": "316940",
+   "nome": "Três Pontas",
+   "populacao_ibge_2025": 57209,
+   "urs": "Varginha",
+   "codigo_micro": 31011,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3169505",
+   "codigo_datasus": "316950",
+   "nome": "Tumiritinga",
+   "populacao_ibge_2025": 5955,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3169604",
+   "codigo_datasus": "316960",
+   "nome": "Tupaciguara",
+   "populacao_ibge_2025": 26583,
+   "urs": "Uberlândia",
+   "codigo_micro": 31075,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3169703",
+   "codigo_datasus": "316970",
+   "nome": "Turmalina",
+   "populacao_ibge_2025": 20769,
+   "urs": "Diamantina",
+   "codigo_micro": 31027,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3169802",
+   "codigo_datasus": "316980",
+   "nome": "Turvolândia",
+   "populacao_ibge_2025": 5097,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31007,
+   "codigo_macro": 3115
+  },
+  {
+   "codigo_ibge": "3169901",
+   "codigo_datasus": "316990",
+   "nome": "Ubá",
+   "populacao_ibge_2025": 107423,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3170008",
+   "codigo_datasus": "317000",
+   "nome": "Ubaí",
+   "populacao_ibge_2025": 11985,
+   "urs": "Januária",
+   "codigo_micro": 31101,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3170057",
+   "codigo_datasus": "317005",
+   "nome": "Ubaporanga",
+   "populacao_ibge_2025": 13485,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31034,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3170107",
+   "codigo_datasus": "317010",
+   "nome": "Uberaba",
+   "populacao_ibge_2025": 356781,
+   "urs": "Uberaba",
+   "codigo_micro": 31072,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3170206",
+   "codigo_datasus": "317020",
+   "nome": "Uberlândia",
+   "populacao_ibge_2025": 761835,
+   "urs": "Uberlândia",
+   "codigo_micro": 31075,
+   "codigo_macro": 3113
+  },
+  {
+   "codigo_ibge": "3170305",
+   "codigo_datasus": "317030",
+   "nome": "Umburatiba",
+   "populacao_ibge_2025": 2742,
+   "urs": "Teófilo Otoni",
+   "codigo_micro": 31062,
+   "codigo_macro": 3111
+  },
+  {
+   "codigo_ibge": "3170404",
+   "codigo_datasus": "317040",
+   "nome": "Unaí",
+   "populacao_ibge_2025": 91320,
+   "urs": "Unaí",
+   "codigo_micro": 31058,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3170438",
+   "codigo_datasus": "317043",
+   "nome": "União de Minas",
+   "populacao_ibge_2025": 3818,
+   "urs": "Uberaba",
+   "codigo_micro": 31071,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3170479",
+   "codigo_datasus": "317047",
+   "nome": "Uruana de Minas",
+   "populacao_ibge_2025": 3365,
+   "urs": "Unaí",
+   "codigo_micro": 31058,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3170503",
+   "codigo_datasus": "317050",
+   "nome": "Urucânia",
+   "populacao_ibge_2025": 10899,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31060,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3170529",
+   "codigo_datasus": "317052",
+   "nome": "Urucuia",
+   "populacao_ibge_2025": 18515,
+   "urs": "Januária",
+   "codigo_micro": 31100,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3170578",
+   "codigo_datasus": "317057",
+   "nome": "Vargem Alegre",
+   "populacao_ibge_2025": 5800,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31034,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3170602",
+   "codigo_datasus": "317060",
+   "nome": "Vargem Bonita",
+   "populacao_ibge_2025": 2207,
+   "urs": "Passos",
+   "codigo_micro": 31093,
+   "codigo_macro": 3116
+  },
+  {
+   "codigo_ibge": "3170651",
+   "codigo_datasus": "317065",
+   "nome": "Vargem Grande do Rio Pardo",
+   "populacao_ibge_2025": 4724,
+   "urs": "Montes Claros",
+   "codigo_micro": 31085,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3170701",
+   "codigo_datasus": "317070",
+   "nome": "Varginha",
+   "populacao_ibge_2025": 143676,
+   "urs": "Varginha",
+   "codigo_micro": 31012,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3170750",
+   "codigo_datasus": "317075",
+   "nome": "Varjão de Minas",
+   "populacao_ibge_2025": 7305,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31057,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3170800",
+   "codigo_datasus": "317080",
+   "nome": "Várzea da Palma",
+   "populacao_ibge_2025": 34555,
+   "urs": "Pirapora",
+   "codigo_micro": 31055,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3170909",
+   "codigo_datasus": "317090",
+   "nome": "Varzelândia",
+   "populacao_ibge_2025": 19210,
+   "urs": "Januária",
+   "codigo_micro": 31101,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3171006",
+   "codigo_datasus": "317100",
+   "nome": "Vazante",
+   "populacao_ibge_2025": 20459,
+   "urs": "Patos de Minas",
+   "codigo_micro": 31057,
+   "codigo_macro": 3109
+  },
+  {
+   "codigo_ibge": "3171030",
+   "codigo_datasus": "317103",
+   "nome": "Verdelândia",
+   "populacao_ibge_2025": 7737,
+   "urs": "Montes Claros",
+   "codigo_micro": 31052,
+   "codigo_macro": 3108
+  },
+  {
+   "codigo_ibge": "3171071",
+   "codigo_datasus": "317107",
+   "nome": "Veredinha",
+   "populacao_ibge_2025": 5240,
+   "urs": "Diamantina",
+   "codigo_micro": 31027,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3171105",
+   "codigo_datasus": "317110",
+   "nome": "Veríssimo",
+   "populacao_ibge_2025": 3478,
+   "urs": "Uberaba",
+   "codigo_micro": 31072,
+   "codigo_macro": 3112
+  },
+  {
+   "codigo_ibge": "3171154",
+   "codigo_datasus": "317115",
+   "nome": "Vermelho Novo",
+   "populacao_ibge_2025": 5048,
+   "urs": "Coronel Fabriciano",
+   "codigo_micro": 31034,
+   "codigo_macro": 3114
+  },
+  {
+   "codigo_ibge": "3171204",
+   "codigo_datasus": "317120",
+   "nome": "Vespasiano",
+   "populacao_ibge_2025": 138583,
+   "urs": "Belo Horizonte",
+   "codigo_micro": 31025,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3171303",
+   "codigo_datasus": "317130",
+   "nome": "Viçosa",
+   "populacao_ibge_2025": 79517,
+   "urs": "Ponte Nova",
+   "codigo_micro": 31061,
+   "codigo_macro": 3110
+  },
+  {
+   "codigo_ibge": "3171402",
+   "codigo_datasus": "317140",
+   "nome": "Vieiras",
+   "populacao_ibge_2025": 3781,
+   "urs": "Ubá",
+   "codigo_micro": 31045,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3171600",
+   "codigo_datasus": "317160",
+   "nome": "Virgem da Lapa",
+   "populacao_ibge_2025": 11774,
+   "urs": "Diamantina",
+   "codigo_micro": 31064,
+   "codigo_macro": 3104
+  },
+  {
+   "codigo_ibge": "3171709",
+   "codigo_datasus": "317170",
+   "nome": "Virgínia",
+   "populacao_ibge_2025": 9164,
+   "urs": "Varginha",
+   "codigo_micro": 31008,
+   "codigo_macro": 3101
+  },
+  {
+   "codigo_ibge": "3171808",
+   "codigo_datasus": "317180",
+   "nome": "Virginópolis",
+   "populacao_ibge_2025": 10511,
+   "urs": "Itabira",
+   "codigo_micro": 31020,
+   "codigo_macro": 3103
+  },
+  {
+   "codigo_ibge": "3171907",
+   "codigo_datasus": "317190",
+   "nome": "Virgolândia",
+   "populacao_ibge_2025": 4471,
+   "urs": "Governador Valadares",
+   "codigo_micro": 31036,
+   "codigo_macro": 3106
+  },
+  {
+   "codigo_ibge": "3172004",
+   "codigo_datasus": "317200",
+   "nome": "Visconde do Rio Branco",
+   "populacao_ibge_2025": 40711,
+   "urs": "Ubá",
+   "codigo_micro": 31048,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3172103",
+   "codigo_datasus": "317210",
+   "nome": "Volta Grande",
+   "populacao_ibge_2025": 4441,
+   "urs": "Leopoldina",
+   "codigo_micro": 31041,
+   "codigo_macro": 3107
+  },
+  {
+   "codigo_ibge": "3172202",
+   "codigo_datasus": "317220",
+   "nome": "Wenceslau Braz",
+   "populacao_ibge_2025": 2377,
+   "urs": "Pouso Alegre",
+   "codigo_micro": 31003,
+   "codigo_macro": 3115
+  }
+ ],
+ "urs": [
+  {
+   "nome": "Alfenas",
+   "macros": [
+    3116
+   ]
+  },
+  {
+   "nome": "Barbacena",
+   "macros": [
+    3102
+   ]
+  },
+  {
+   "nome": "Belo Horizonte",
+   "macros": [
+    3103
+   ]
+  },
+  {
+   "nome": "Coronel Fabriciano",
+   "macros": [
+    3114
+   ]
+  },
+  {
+   "nome": "Diamantina",
+   "macros": [
+    3104
+   ]
+  },
+  {
+   "nome": "Divinópolis",
+   "macros": [
+    3105
+   ]
+  },
+  {
+   "nome": "Governador Valadares",
+   "macros": [
+    3106
+   ]
+  },
+  {
+   "nome": "Itabira",
+   "macros": [
+    3103
+   ]
+  },
+  {
+   "nome": "Ituiutaba",
+   "macros": [
+    3113
+   ]
+  },
+  {
+   "nome": "Januária",
+   "macros": [
+    3108
+   ]
+  },
+  {
+   "nome": "Juiz de Fora",
+   "macros": [
+    3107
+   ]
+  },
+  {
+   "nome": "Leopoldina",
+   "macros": [
+    3107
+   ]
+  },
+  {
+   "nome": "Manhuaçu",
+   "macros": [
+    3107,
+    3110
+   ]
+  },
+  {
+   "nome": "Montes Claros",
+   "macros": [
+    3108
+   ]
+  },
+  {
+   "nome": "Passos",
+   "macros": [
+    3116
+   ]
+  },
+  {
+   "nome": "Patos de Minas",
+   "macros": [
+    3109
+   ]
+  },
+  {
+   "nome": "Pedra Azul",
+   "macros": [
+    3111
+   ]
+  },
+  {
+   "nome": "Pirapora",
+   "macros": [
+    3108
+   ]
+  },
+  {
+   "nome": "Ponte Nova",
+   "macros": [
+    3110
+   ]
+  },
+  {
+   "nome": "Pouso Alegre",
+   "macros": [
+    3115
+   ]
+  },
+  {
+   "nome": "Sete Lagoas",
+   "macros": [
+    3103
+   ]
+  },
+  {
+   "nome": "São João Del Rei",
+   "macros": [
+    3102
+   ]
+  },
+  {
+   "nome": "Teófilo Otoni",
+   "macros": [
+    3111
+   ]
+  },
+  {
+   "nome": "Uberaba",
+   "macros": [
+    3112
+   ]
+  },
+  {
+   "nome": "Uberlândia",
+   "macros": [
+    3113
+   ]
+  },
+  {
+   "nome": "Ubá",
+   "macros": [
+    3107
+   ]
+  },
+  {
+   "nome": "Unaí",
+   "macros": [
+    3109
+   ]
+  },
+  {
+   "nome": "Varginha",
+   "macros": [
+    3101
+   ]
+  }
+ ]
+}

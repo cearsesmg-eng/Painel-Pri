@@ -1,0 +1,19 @@
+{
+  "name": "painel-pri",
+  "private": true,
+  "type": "module",
+  "description": "Painel do PRI — SES/MG · SUBR · CEAR",
+  "scripts": {
+    "build": "npm --prefix web ci && npm --prefix web run build",
+    "servidor": "node servidor/servidor.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@hono/node-server": "1.19.20",
+    "hono": "4.13.27",
+    "nodemailer": "6.10.1",
+    "pg": "8.23.1"
+  }
+}

@@ -1,0 +1,2 @@
+[{"ano": 2025, "situacao": "fechado", "rotulo": "Ciclo 2025", "periodos_cobertos": ["Q1","Q2","Q3"], "dados_ate": "Q3", "nota": "Primeiro monitoramento, encerrado."},
+ {"ano": 2026, "situacao": "aberto", "rotulo": "Ciclo 2026", "periodos_cobertos": ["Q1","Q2"], "dados_ate": "Q2", "nota": "1º e 2º quadrimestres, em coleta."}]
