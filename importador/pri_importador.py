@@ -17,6 +17,7 @@ Regras (memória única, Parte 5 e Parte 9):
 """
 import sys, re, json, unicodedata, warnings, datetime, difflib
 import openpyxl
+from openpyxl.worksheet.formula import ArrayFormula
 
 warnings.filterwarnings("ignore")
 
@@ -34,6 +35,18 @@ def chave(s):
 
 
 ERROS_EXCEL = ("#DIV/0!", "#REF!", "#N/A", "#VALUE!", "#NAME?", "#NUM!", "#NULL!")
+
+
+# Correções do feedback da CEAR (28/12/2026) valem do ciclo 2026 em diante. A leitura de 2025 não muda.
+ANO_REGRAS_2026 = 2026
+
+
+def eh_formula(f, ano):
+    """Fórmula comum ("=...") ou matricial. O openpyxl devolve a fórmula matricial, como
+    {=AVERAGE(D48:F48*1)}, em um objeto ArrayFormula, e não em texto."""
+    if isinstance(f, str):
+        return f.startswith("=")
+    return ano >= ANO_REGRAS_2026 and isinstance(f, ArrayFormula)
 
 
 def ler_numero(v):
@@ -180,7 +193,7 @@ class Leitor:
                     continue
                 f = cf.value
                 linha.append({"col": cv.column, "ref": cv.coordinate, "v": v, "t": txt(v),
-                              "formula": isinstance(f, str) and f.startswith("=")})
+                              "formula": eh_formula(f, self.ano)})
             self.grid.append(linha)
         self.avisos = []
         self.usado = set()
@@ -398,10 +411,21 @@ class Leitor:
             self.aviso("sem_cabecalho_periodos", ind["celula"], "Bloco sem colunas de período.", indicador=ind["numero"])
         # ações
         ini = (linha_acoes + 1) if linha_acoes is not None else ((cab_row + 2) if cab_row is not None else j + 3)
+        em_tabela = False
         for k in range(ini, fim):
             linha = self.grid[k]
             if not linha:
                 continue
+            # Tabela auxiliar colada abaixo das ações ("Tabela 3 - ...", anos e totais): não é ação.
+            # O texto não é descartado: segue para "nao_mapeado".
+            if self.ano >= ANO_REGRAS_2026:
+                if any(isinstance(c["v"], bool) for c in linha):
+                    em_tabela = False
+                elif re.match(r"(?i)tabela\s*\d+\b", linha[0]["t"]):
+                    em_tabela = True
+                    self.aviso("tabela_entre_acoes", linha[0]["ref"], "Tabela auxiliar abaixo das ações; não importada como ação.", indicador=ind["numero"])
+                if em_tabela:
+                    continue
             tem_lateral = any(chave(c["t"]) in ROTULOS_LATERAIS for c in linha)
             bools = [c for c in linha if isinstance(c["v"], bool)]
             textos = [c for c in linha if not isinstance(c["v"], bool) and c["ref"] not in self.usado
@@ -429,6 +453,12 @@ class Leitor:
                     "realizada_planilha": bools[0]["v"] if bools else None,
                     "responsavel": resp["t"] if resp else None}
             ind["acoes"].append(acao)
+        # Resultado consolidado (coluna G) sem nenhum quadrimestre informado: a fórmula devolve 0, que não é resultado.
+        if self.ano >= ANO_REGRAS_2026 and ind["resultado_planilha"] and all(m["estado"] == "vazio" for m in ind["medicoes"]):
+            if ind["resultado_planilha"]["valor"] is not None:
+                self.aviso("consolidado_sem_periodos", ind["resultado_planilha"]["celula"],
+                           "Coluna de resultado ignorada: nenhum período informado.", indicador=ind["numero"])
+            ind["resultado_planilha"] = None
         # avisos do indicador
         if ind["numero"] is None:
             self.aviso("indicador_sem_numero", ind["celula"], f"Indicador sem número: '{ind['nome'][:60]}'.")

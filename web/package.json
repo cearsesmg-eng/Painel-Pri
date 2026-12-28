@@ -6,7 +6,8 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "build:demo": "tsc && VITE_ARQUIVO_UNICO=1 VITE_MODO=demo vite build --outDir dist-demo",
-    "tipos": "tsc"
+    "tipos": "tsc",
+    "test": "node --experimental-strip-types --test testes/calc.test.ts"
   },
   "keywords": [],
   "author": "",

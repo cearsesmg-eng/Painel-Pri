@@ -30,7 +30,7 @@ export interface Repositorio {
 export type Inconsistencia = { ano: number | null; codigo_macro: number | null; macro: string; aba: string; celula: string; tipo: string; gravidade: string; mensagem: string }
 
 // ------------------------------------------------------------------ modo demonstração
-const CHAVE_LS = 'painel-pri-demo-v1'
+const CHAVE_LS = 'painel-pri-demo-v2'   // v2: correções do feedback da CEAR (28/12/2026)
 interface EstadoDemo { base: Base | null; alteracoes: Alteracao[]; historico: RegistroHistorico[]; usuarios: Usuario[]; sessao: string | null }
 
 function baseInicial(baseArquivo: unknown): Base {
@@ -159,17 +159,17 @@ export async function criarRepoSupabase(url: string, chavePublicavel: string): P
     modo: 'supabase',
     async carregar() {
       // a equipe lê o relato inteiro; o público, só pela vista que retém relatos com possível dado pessoal
-      const [macros, micros, municipios, urs, um, ciclos, planos, objetivos, indicadores, metas, medicoes, acoes, ac, atu] = await Promise.all([
+      const [macros, micros, municipios, urs, um, ciclos, planos, objetivos, indicadores, metas, medicoes, acoes, ac, atu, ic] = await Promise.all([
         tudo('macrorregiao'), tudo('microrregiao'), tudo('municipio', 'codigo_ibge,nome,populacao_ibge_2025,codigo_micro,codigo_macro,urs(nome)'),
         tudo('urs'), tudo('urs_macro'), tudo('ciclo'), tudo('plano'), tudo('objetivo'), tudo('indicador'), tudo('meta'), tudo('medicao'),
-        tudo('acao'), perfil ? tudo('acao_ciclo') : tudo('vw_acao_ciclo_publico'), tudo('vw_atualizado_em')])
+        tudo('acao'), perfil ? tudo('acao_ciclo') : tudo('vw_acao_ciclo_publico'), tudo('vw_atualizado_em'), tudo('indicador_ciclo')])
       const nomeUrs = new Map(urs.map(u => [u.id, u.nome as string]))
       const b = {
         gerado_em: '', atualizado_em: (atu[0]?.atualizado_em as string) || '',
         macros: macros.map(m => ({ ...m, urs: um.filter(x => x.codigo_macro === m.codigo).map(x => nomeUrs.get(x.urs_id)!) })),
         micros, municipios: municipios.map(m => ({ ...m, urs: (m.urs as { nome: string } | null)?.nome || '' })),
         urs: urs.map(u => ({ nome: u.nome, macros: um.filter(x => x.urs_id === u.id).map(x => x.codigo_macro) })),
-        ciclos, planos, objetivos, indicadores, metas, medicoes, acoes, acao_ciclo: ac,
+        ciclos, planos, objetivos, indicadores, metas, medicoes, acoes, acao_ciclo: ac, indicador_ciclo: ic,
       }
       return b as unknown as Base
     },

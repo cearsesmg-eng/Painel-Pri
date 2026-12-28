@@ -35,12 +35,13 @@ export default function Minas() {
         <label className="campo" style={{ margin: 0 }}><span>Linha de cuidado (prioridade)</span><select value={linha} onChange={e => setLinha(e.target.value)}><option value="">Todas</option>{linhas.map(l => <option key={l}>{l}</option>)}</select></label>
       </div>
       <div className="cartoes" style={{ marginBottom: 18 }}>
-        <div className="c"><small>Execução das ações</small><b>{formatarPct(tot.pct)}</b><small>{tot.realizada} de {tot.acompanhadas} acompanhadas</small></div>
-        <div className="c"><small>Ações cadastradas</small><b>{formatarNumero(tot.total)}</b></div>
-        <div className="c"><small>Realizadas</small><b style={{ color: 'var(--verde-esc)' }}>{tot.realizada}</b></div>
-        <div className="c"><small>Ainda não realizadas</small><b>{tot.nao_realizada}</b></div>
-        <div className="c"><small>Em apuração</small><b>{tot.em_apuracao}</b></div>
-        <div className="c"><small>Excluídas a pedido da área</small><b>{tot.excluida}</b></div>
+        <div className="c"><small>Execução das ações</small><b>{formatarPct(tot.pct)}</b></div>
+        <div className="c"><small>Total de ações</small><b>{formatarNumero(tot.total)}</b></div>
+        <div className="c"><small>Executadas</small><b style={{ color: 'var(--verde-esc)' }}>{tot.realizada}</b></div>
+        <div className="c"><small>Em andamento</small><b>{tot.em_andamento}</b></div>
+        <div className="c"><small>Não iniciadas</small><b>{tot.nao_realizada}</b></div>
+        {tot.em_apuracao > 0 && <div className="c"><small>Em apuração</small><b>{tot.em_apuracao}</b></div>}
+        {tot.excluida > 0 && <div className="c"><small>Excluídas a pedido da área</small><b>{tot.excluida}</b></div>}
         {tot.nao_apurado > 0 && <div className="c"><small>Não apuradas (ciclo encerrado)</small><b>{tot.nao_apurado}</b></div>}
         <div className="c"><small>Objetivos</small><b>{dados.reduce((s, d) => s + d.obj, 0)}</b></div>
         <div className="c"><small>Indicadores</small><b>{dados.reduce((s, d) => s + d.ind, 0)}</b></div>
@@ -49,18 +50,18 @@ export default function Minas() {
       <div className="secao">
         <h2>Situação dos indicadores · {ano}{ate ? ` · até o ${NOME_PERIODO_LONGO[ate]}` : ''}</h2>
         <div className="filtros" style={{ gap: 22, marginTop: 10 }}>
-          {(['alcancada', 'em_progresso', 'abaixo', 'em_apuracao', 'nao_apurado', 'sem_regra'] as SituacaoIndicador[]).filter(s => sitTot[s]).map(s => <span key={s}><SitInd s={s} /> <b className="num" style={{ fontSize: 22, marginLeft: 6 }}>{sitTot[s]}</b></span>)}
+          {(['alcancada', 'em_progresso', 'abaixo', 'em_apuracao', 'nao_apurado', 'sem_regra', 'excluida'] as SituacaoIndicador[]).filter(s => sitTot[s]).map(s => <span key={s}><SitInd s={s} /> <b className="num" style={{ fontSize: 22, marginLeft: 6 }}>{sitTot[s]}</b></span>)}
         </div>
         <p className="peq suave">"Resultado informado": há valor, mas a regra de alcance ainda não foi validada (meta relativa, de implantação, qualitativa ou sem polaridade).</p>
       </div>
       <div className="secao rolar-x">
         <h2>Por macrorregião</h2>
-        <p className="peq suave">Ordem alfabética. O percentual conta só ações realizadas e ainda não realizadas.</p>
-        <table className="tab"><thead><tr><th>Macrorregião</th><th>Linha de cuidado</th><th className="n">Obj.</th><th className="n">Ind.</th><th className="n">Ações</th><th className="n">Realizadas</th><th className="n">Não realizadas</th><th className="n">Em apuração</th><th className="n">Excluídas</th><th style={{ width: 170 }}>Execução</th></tr></thead>
+        <p className="peq suave">Ordem alfabética. Percentual = executadas ÷ (executadas + em andamento + não iniciadas).</p>
+        <table className="tab"><thead><tr><th>Macrorregião</th><th>Linha de cuidado</th><th className="n">Obj.</th><th className="n">Ind.</th><th className="n">Ações</th><th className="n">Executadas</th><th className="n">Em andamento</th><th className="n">Não iniciadas</th><th className="n">Em apuração</th><th className="n">Excluídas</th><th style={{ width: 170 }}>Execução</th></tr></thead>
           <tbody>{dados.map(({ m, c, obj, ind }) => <tr key={m.codigo}>
             <td><a href={`#/macro/${m.codigo}?ciclo=${ano}`}><b>{m.nome}</b></a></td>
             <td><span style={{ display: 'inline-block', width: 10, height: 10, borderRadius: 2, background: corLinha(m.linha_cuidado)[0], marginRight: 6 }} />{m.linha_cuidado}</td>
-            <td className="n">{obj}</td><td className="n">{ind}</td><td className="n">{c.total}</td><td className="n">{c.realizada}</td><td className="n">{c.nao_realizada}</td><td className="n">{c.em_apuracao + c.nao_apurado}</td><td className="n">{c.excluida}</td>
+            <td className="n">{obj}</td><td className="n">{ind}</td><td className="n">{c.total}</td><td className="n">{c.realizada}</td><td className="n">{c.em_andamento}</td><td className="n">{c.nao_realizada}</td><td className="n">{c.em_apuracao + c.nao_apurado}</td><td className="n">{c.excluida}</td>
             <td>{c.pct === null ? <span className="suave peq">{ciclo.situacao === 'aberto' ? 'em apuração' : 'não apurado'}</span> : <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}><div className="barra clara" style={{ flex: 1 }}><i style={{ width: c.pct + '%' }} /></div><b className="num" style={{ fontSize: 14 }}>{formatarPct(c.pct)}</b></div>}</td>
           </tr>)}</tbody></table>
         <p className="peq suave" style={{ marginTop: 10 }}>Fonte: Planos de Ação - PRI apuração {ix.anos.join(' e ')} (abas PA-), com as alterações aprovadas pela CEAR no painel.</p>

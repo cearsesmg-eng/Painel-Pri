@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { useApp, ChipLinha, MapaMacro, MapaMinas, Modal, SitInd, SitAcao, GraficoSerie, TabelaPeriodos, ir } from '../componentes'
-import { contar, formatarNumero, formatarPct, formatarValor, NOME_PERIODO, nomeIndicador, rotuloDadosAte, situacaoIndicador, situacoesMacro, ROTULO_ACAO } from '../calc'
+import { avisoAcao, contar, formatarNumero, formatarPct, formatarValor, NOME_PERIODO, nomeIndicador, ORDEM_ACAO, resumoContagem, rotuloDadosAte, situacaoIndicador, situacoesMacro, ROTULO_ACAO } from '../calc'
 import type { Indicador, SituacaoAcao } from '../tipos'
 
 export function useCiclo(params: URLSearchParams) {
@@ -35,7 +35,8 @@ export default function Macro({ codigo, params }: { codigo: number; params: URLS
   const inds = ix.indicadores(codigo)
   const objs = ix.objetivos(codigo)
   const c = contar(situacoesMacro(ix, codigo, ano))
-  const semDados = c.realizada + c.nao_realizada + c.excluida === 0 && !inds.some(i => ix.medicoes(i.id, ano).some(x => x.valor !== null || x.valor_texto))
+  const semDados = c.realizada + c.em_andamento + c.nao_realizada + c.excluida === 0 && !inds.some(i => ix.acoes(i.id).some(a => avisoAcao(ix.acaoCiclo(a.id, ano)?.situacao_origem)))
+    && !inds.some(i => ix.medicoes(i.id, ano).some(x => x.valor !== null || x.valor_texto))
   const podeEditar = usuario && (usuario.perfil === 'cear' || base.urs.find(u => u.nome === usuario.urs)?.macros.includes(codigo))
   const mudarCiclo = (a: number) => ir(`/macro/${codigo}?ciclo=${a}`)
   return (
@@ -88,14 +89,16 @@ export default function Macro({ codigo, params }: { codigo: number; params: URLS
           </section>
 
           <section className="cartoes" aria-label="Resumo da macro">
-            <div className="c"><small>Execução {ano}</small><b>{formatarPct(c.pct)}</b><small>{c.realizada} de {c.acompanhadas} acompanhadas</small></div>
+            <div className="c"><small>Execução {ano}</small><b>{formatarPct(c.pct)}</b></div>
             <div className="c"><small>Objetivos</small><b>{objs.length}</b></div>
             <div className="c"><small>Indicadores</small><b>{inds.length}</b></div>
-            <div className="c"><small>Ações</small><b>{c.total}</b></div>
-            <div className="c"><small>Realizadas</small><b style={{ color: 'var(--verde-esc)' }}>{c.realizada}</b></div>
-            <div className="c"><small>Ainda não realizadas</small><b>{c.nao_realizada}</b></div>
-            <div className="c"><small>{c.nao_apurado ? 'Em apuração / não apuradas' : 'Em apuração'}</small><b>{c.em_apuracao + c.nao_apurado}</b></div>
-            <div className="c"><small>Excluídas a pedido da área</small><b>{c.excluida}</b></div>
+            <div className="c"><small>Total de ações</small><b>{c.total}</b></div>
+            <div className="c"><small>Executadas</small><b style={{ color: 'var(--verde-esc)' }}>{c.realizada}</b></div>
+            <div className="c"><small>Em andamento</small><b>{c.em_andamento}</b></div>
+            <div className="c"><small>Não iniciadas</small><b>{c.nao_realizada}</b></div>
+            {c.em_apuracao > 0 && <div className="c"><small>Em apuração</small><b>{c.em_apuracao}</b></div>}
+            {c.nao_apurado > 0 && <div className="c"><small>Não apuradas (ciclo encerrado)</small><b>{c.nao_apurado}</b></div>}
+            {c.excluida > 0 && <div className="c"><small>Excluídas a pedido da área</small><b>{c.excluida}</b></div>}
           </section>
 
           <section className="cartao">
@@ -213,7 +216,7 @@ export function FichaIndicador({ ind, ano }: { ind: Indicador; ano: number }) {
   )
 }
 
-export function ListaAcoes({ acoes, mostrarIndicador }: { acoes: { a: { id: string; descricao: string; indicador_id: string }; ac: { situacao: SituacaoAcao; relato: string | null } | null }[]; mostrarIndicador?: boolean }) {
+export function ListaAcoes({ acoes, mostrarIndicador }: { acoes: { a: { id: string; descricao: string; indicador_id: string }; ac: { situacao: SituacaoAcao; situacao_origem?: string | null; relato: string | null } | null }[]; mostrarIndicador?: boolean }) {
   const { ix } = useApp()
   const [aberto, setAberto] = useState<string | null>(null)
   if (!acoes.length) return <p className="suave">Nenhuma ação.</p>
@@ -224,7 +227,7 @@ export function ListaAcoes({ acoes, mostrarIndicador }: { acoes: { a: { id: stri
         <div key={a.id} className="item-acao">
           <button onClick={() => setAberto(x => (x === a.id ? null : a.id))} aria-expanded={aberto === a.id} title={ind ? `Indicador ${ind.numero}: ${ind.nome}` : ''}>
             <span className="desc">{a.descricao}{mostrarIndicador && ind && <span className="suave peq" style={{ fontWeight: 400, display: 'block' }}>Indicador {ind.numero} · {nomeIndicador(ind)}</span>}</span>
-            <span style={{ display: 'flex', gap: 8, alignItems: 'center' }}>{ac ? <SitAcao s={ac.situacao} /> : <span className="pilula">Sem registro no ciclo</span>}<span aria-hidden>{aberto === a.id ? '▴' : '▾'}</span></span>
+            <span style={{ display: 'flex', gap: 8, alignItems: 'center' }}>{avisoAcao(ac?.situacao_origem) && <span className="pilula ambar">{avisoAcao(ac?.situacao_origem)}</span>}{ac ? <SitAcao s={ac.situacao} /> : <span className="pilula">Sem registro no ciclo</span>}<span aria-hidden>{aberto === a.id ? '▴' : '▾'}</span></span>
           </button>
           {aberto === a.id && <div className="relato"><span className="rotulo">Relato da macrorregião</span>{ac?.relato ? <span>{ac.relato}</span> : <i className="suave">Sem relato neste ciclo.</i>}</div>}
         </div>)
@@ -241,7 +244,7 @@ function AbaPlano({ codigo, ano }: { codigo: number; ano: number }) {
   const lista = useMemo(() => ix.indicadores(codigo).flatMap(i => ix.acoes(i.id).map(a => ({ a, ac: ix.acaoCiclo(a.id, ano), i }))), [ix, codigo, ano])
   const filtrada = lista.filter(x => (!selObj.length || selObj.includes(x.i.objetivo_id)) && (!selSit || x.ac?.situacao === selSit) && (!selInd || x.i.id === selInd))
   const alterna = (id: string) => setSelObj(s => (s.includes(id) ? s.filter(x => x !== id) : [...s, id]))
-  const sits = [...new Set(lista.map(x => x.ac?.situacao).filter(Boolean))] as SituacaoAcao[]
+  const sits = ORDEM_ACAO.filter(s => ['realizada', 'em_andamento', 'nao_realizada'].includes(s) || lista.some(x => x.ac?.situacao === s))
   return (
     <div style={{ padding: '16px 22px' }}>
       <div className="filtros"><span className="rotulo">Objetivos</span>
@@ -261,7 +264,7 @@ function AbaPlano({ codigo, ano }: { codigo: number; ano: number }) {
         if (!itens.length) return null
         const c = contar(itens.map(x => x.ac?.situacao).filter(Boolean) as SituacaoAcao[])
         return <div key={o.id} className="grupo-obj">
-          <header><span className="caixa-titulo">Objetivo {o.numero}</span><span className="peq">{o.descricao}</span><span className="peq suave" style={{ marginLeft: 'auto', whiteSpace: 'nowrap' }}>{c.realizada} de {c.acompanhadas} realizadas</span></header>
+          <header><span className="caixa-titulo">Objetivo {o.numero}</span><span className="peq">{o.descricao}</span><span className="peq suave" style={{ marginLeft: 'auto', textAlign: 'right' }}>{resumoContagem(c)}</span></header>
           <ListaAcoes acoes={itens} mostrarIndicador />
         </div>
       })}
@@ -283,9 +286,17 @@ function ComoLer({ aoFechar }: { aoFechar: () => void }) {
             <li><SitInd s="em_apuracao" />: ciclo em andamento, ainda sem valor informado.</li>
             <li><SitInd s="nao_apurado" />: ciclo encerrado sem valor enviado.</li>
             <li><SitInd s="sem_regra" />: há valor, mas a regra de alcance ainda será validada pela CEAR.</li>
+            <li><SitInd s="excluida" />: indicador retirado do acompanhamento do ciclo. O registro e o relato continuam visíveis.</li>
           </ul></div>
         <div><span className="caixa-titulo">Execução das ações</span>
-          <p>Percentual de execução = ações realizadas ÷ (realizadas + ainda não realizadas). Ações em apuração e excluídas a pedido da área aparecem, mas não entram na conta.</p></div>
+          <ul>
+            <li><SitAcao s="realizada" />: ação executada, conforme o relato e o Checklist.</li>
+            <li><SitAcao s="em_andamento" />: situação registrada pela CEAR ou pela URS.</li>
+            <li><SitAcao s="nao_realizada" />: ação ainda não realizada no ciclo.</li>
+            <li><SitAcao s="em_apuracao" />: ainda sem informação suficiente. "Checklist marcado, sem relato" indica que falta o relato.</li>
+            <li><SitAcao s="excluida" />: ação retirada do acompanhamento.</li>
+          </ul>
+          <p>Percentual de execução = executadas ÷ (executadas + em andamento + não iniciadas). Ações em apuração e excluídas a pedido da área aparecem, mas não entram na conta.</p></div>
         <p className="peq suave" style={{ margin: 0 }}>Ausência de informação nunca é tratada como zero. Os gráficos usam quadrimestres; indicadores semestrais e anuais aparecem só nos períodos em que são apurados. A meta aparece como linha tracejada.</p>
       </div>
     </Modal>

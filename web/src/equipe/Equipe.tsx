@@ -216,7 +216,7 @@ function EditarAcao({ acaoId, descricao, ano, codigo, pend, registrar }: { acaoI
     <div style={{ background: 'var(--nevoa2)', borderRadius: 8, padding: 10, margin: '8px 0' }}>
       <b className="peq">{descricao}</b>
       <div className="linha-form" style={{ gridTemplateColumns: '220px 1fr', marginTop: 6 }}>
-        <label className="campo"><span className="peq">Situação</span><select value={s} onChange={e => setS(e.target.value as SituacaoAcao)}>{(['realizada', 'nao_realizada', 'em_apuracao', 'excluida'] as SituacaoAcao[]).map(x => <option key={x} value={x}>{ROTULO_ACAO[x]}</option>)}</select></label>
+        <label className="campo"><span className="peq">Situação</span><select value={s} onChange={e => setS(e.target.value as SituacaoAcao)}>{(['realizada', 'em_andamento', 'nao_realizada', 'em_apuracao', 'excluida'] as SituacaoAcao[]).map(x => <option key={x} value={x}>{ROTULO_ACAO[x]}</option>)}</select></label>
         <label className="campo"><span className="peq">Relato da macrorregião</span><textarea value={r} onChange={e => setR(e.target.value)} style={{ minHeight: 60 }} /><small>Não escreva nomes, e-mails ou telefones de pessoas: o relato é público.</small></label>
       </div>
       {(p1 || p2) && <div className="peq"><span className="pilula ambar">alteração pendente</span></div>}

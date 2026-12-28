@@ -412,20 +412,43 @@
 2026;3102;Centro Sul;PA- MACRO CENTRO SUL;F51;ano_divergente;validar;Coluna '3º Qua- 2025' em planilha do ciclo 2026. (indicador 4)
 2026;3102;Centro Sul;PA- MACRO CENTRO SUL;G51;ano_divergente;validar;Coluna '4º Qua-2025' em planilha do ciclo 2026. (indicador 4)
 2026;3102;Centro Sul;PA- MACRO CENTRO SUL;G51;periodo_invalido;corrigir;Período inexistente no calendário SUS: '4º Qua-2025'. (indicador 4)
+2026;3102;Centro Sul;PA- MACRO CENTRO SUL;H52;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 4)
 2026;3102;Centro Sul;PA- MACRO CENTRO SUL;D22;zero_informado;validar;Indicador 1: valor 0 digitado em S1. Confirmar se é resultado zero ou campo não preenchido.
 2026;3102;Centro Sul;PA- MACRO CENTRO SUL;E22;zero_informado;validar;Indicador 1: valor 0 digitado em S2. Confirmar se é resultado zero ou campo não preenchido.
 2026;3102;Centro Sul;PA- MACRO CENTRO SUL;D29;zero_informado;validar;Indicador 5: valor 0 digitado em Q1. Confirmar se é resultado zero ou campo não preenchido.
 2026;3102;Centro Sul;PA- MACRO CENTRO SUL;E29;zero_informado;validar;Indicador 5: valor 0 digitado em Q2. Confirmar se é resultado zero ou campo não preenchido.
 2026;3102;Centro Sul;PA- MACRO CENTRO SUL;F29;zero_informado;validar;Indicador 5: valor 0 digitado em Q3. Confirmar se é resultado zero ou campo não preenchido.
 2026;3103;Centro;PA- MACRO CENTRO;G24;erro_excel;corrigir;Resultado consolidado com #DIV/0!. (indicador 1)
+2026;3103;Centro;PA- MACRO CENTRO;G33;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 2)
+2026;3103;Centro;PA- MACRO CENTRO;G42;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 3)
+2026;3103;Centro;PA- MACRO CENTRO;G51;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 4)
+2026;3103;Centro;PA- MACRO CENTRO;G60;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 5)
+2026;3103;Centro;PA- MACRO CENTRO;G70;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 6)
+2026;3103;Centro;PA- MACRO CENTRO;G78;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 7)
+2026;3103;Centro;PA- MACRO CENTRO;G88;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 8)
+2026;3103;Centro;PA- MACRO CENTRO;G97;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 9)
+2026;3103;Centro;PA- MACRO CENTRO;G107;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 10)
+2026;3103;Centro;PA- MACRO CENTRO;G116;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 11)
+2026;3115;Extremo Sul;PA- MACRO EXTREMO SUL;G38;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 3)
+2026;3115;Extremo Sul;PA- MACRO EXTREMO SUL;G47;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 4)
+2026;3115;Extremo Sul;PA- MACRO EXTREMO SUL;G55;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 5)
+2026;3115;Extremo Sul;PA- MACRO EXTREMO SUL;G65;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 6)
 2026;3115;Extremo Sul;PA- MACRO EXTREMO SUL;I78;relato_sem_acao;corrigir;Relato sem descrição da ação na mesma linha. (indicador 7)
+2026;3115;Extremo Sul;PA- MACRO EXTREMO SUL;G73;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 7)
 2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;B29;sem_valor_referencia;validar;Valor de referência ausente ou 'n/a' (n/a). (indicador 2)
+2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;G42;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 3)
 2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;D51;periodo_por_recorte;validar;Coluna por recorte territorial '1º Qua- DTNA'. (indicador 4)
 2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;E51;periodo_por_recorte;validar;Coluna por recorte territorial '1ºQua-Araçuaí'. (indicador 4)
+2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;G52;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 4)
 2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;B49;sem_valor_referencia;validar;Valor de referência ausente ou 'n/a' (n/a). (indicador 4)
 2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;B57;sem_valor_referencia;validar;Valor de referência ausente ou 'n/a' (n/a). (indicador 5)
+2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;G69;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 6)
 2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;D32;zero_informado;validar;Indicador 2: valor 0 digitado em Q1. Confirmar se é resultado zero ou campo não preenchido.
 2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;E32;zero_informado;validar;Indicador 2: valor 0 digitado em Q2. Confirmar se é resultado zero ou campo não preenchido.
+2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;B44;exclusao_inferida;informativo;"Indicador 3: relato indica remoção a pedido da área; classificada como Excluída a pedido da área (decisão de 17/12/2026)."
+2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;B45;exclusao_inferida;informativo;"Indicador 3: relato indica remoção a pedido da área; classificada como Excluída a pedido da área (decisão de 17/12/2026)."
+2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;B46;exclusao_inferida;informativo;"Indicador 3: relato indica remoção a pedido da área; classificada como Excluída a pedido da área (decisão de 17/12/2026)."
+2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;B47;exclusao_inferida;informativo;"Indicador 3: relato indica remoção a pedido da área; classificada como Excluída a pedido da área (decisão de 17/12/2026)."
 2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;B75;nome_divergente_entre_anos;validar;Indicador 7: nome difere entre ciclos.
 2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;D78;zero_informado;validar;Indicador 7: valor 0 digitado em Q1. Confirmar se é resultado zero ou campo não preenchido.
 2026;3104;Jequitinhonha;PA- MACRO JEQUITINHONA;E78;zero_informado;validar;Indicador 7: valor 0 digitado em Q2. Confirmar se é resultado zero ou campo não preenchido.
@@ -471,7 +494,10 @@
 2026;3106;Leste;PA- MACRO LESTE;B145;realizada_sem_relato;validar;Indicador 10: ação marcada como realizada sem relato.
 2026;3106;Leste;PA- MACRO LESTE;B146;exclusao_inferida;informativo;"Indicador 10: relato indica remoção a pedido da área; classificada como Excluída a pedido da área (decisão de 17/12/2026)."
 2026;3106;Leste;PA- MACRO LESTE;B155;exclusao_inferida;informativo;"Indicador 11: relato indica remoção a pedido da área; classificada como Excluída a pedido da área (decisão de 17/12/2026)."
+2026;3110;Leste do Sul;PA- MACRO LESTE DO SUL;G43;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 3)
+2026;3110;Leste do Sul;PA- MACRO LESTE DO SUL;G52;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 4)
 2026;3110;Leste do Sul;PA- MACRO LESTE DO SUL;I78;relato_sem_acao;corrigir;Relato sem descrição da ação na mesma linha. (indicador 6)
+2026;3110;Leste do Sul;PA- MACRO LESTE DO SUL;G70;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 6)
 2026;3110;Leste do Sul;PA- MACRO LESTE DO SUL;B67;sem_valor_referencia;validar;Valor de referência ausente ou 'n/a' (None). (indicador 6)
 2026;3110;Leste do Sul;PA- MACRO LESTE DO SUL;D24;zero_informado;validar;Indicador 1: valor 0 digitado em Q1. Confirmar se é resultado zero ou campo não preenchido.
 2026;3110;Leste do Sul;PA- MACRO LESTE DO SUL;B29;realizada_sem_relato;validar;Indicador 1: ação marcada como realizada sem relato.
@@ -480,9 +506,11 @@
 2026;3110;Leste do Sul;PA- MACRO LESTE DO SUL;B64;realizada_sem_relato;validar;Indicador 5: ação marcada como realizada sem relato.
 2026;3111;Nordeste;PA- MACRO NORDESTE;H32;ano_divergente;validar;Cabeçalho 'Meta total para 2025.' em planilha do ciclo 2026. (indicador 2)
 2026;3111;Nordeste;PA- MACRO NORDESTE;H40;ano_divergente;validar;Cabeçalho 'Meta total para 2025.' em planilha do ciclo 2026. (indicador 3)
+2026;3111;Nordeste;PA- MACRO NORDESTE;G41;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 3)
 2026;3111;Nordeste;PA- MACRO NORDESTE;H50;ano_divergente;validar;Cabeçalho 'Meta total para 2025.' em planilha do ciclo 2026. (indicador 4)
 2026;3111;Nordeste;PA- MACRO NORDESTE;H58;ano_divergente;validar;Cabeçalho 'Meta total para 2025.' em planilha do ciclo 2026. (indicador 5)
 2026;3111;Nordeste;PA- MACRO NORDESTE;H66;ano_divergente;validar;Cabeçalho 'Meta total para 2025.' em planilha do ciclo 2026. (indicador 6)
+2026;3111;Nordeste;PA- MACRO NORDESTE;G67;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 6)
 2026;3111;Nordeste;PA- MACRO NORDESTE;H73;ano_divergente;validar;Cabeçalho 'Meta total para 2025.' em planilha do ciclo 2026. (indicador 7)
 2026;3111;Nordeste;PA- MACRO NORDESTE;H81;ano_divergente;validar;Cabeçalho 'Meta total para 2025.' em planilha do ciclo 2026. (indicador 8)
 2026;3111;Nordeste;PA- MACRO NORDESTE;D90;ano_divergente;validar;Coluna '1º Qua- 2025' em planilha do ciclo 2026. (indicador 9)
@@ -490,6 +518,7 @@
 2026;3111;Nordeste;PA- MACRO NORDESTE;F90;ano_divergente;validar;Coluna '3º Qua- 2025' em planilha do ciclo 2026. (indicador 9)
 2026;3111;Nordeste;PA- MACRO NORDESTE;H90;ano_divergente;validar;Cabeçalho 'Meta total para 2025.' em planilha do ciclo 2026. (indicador 9)
 2026;3111;Nordeste;PA- MACRO NORDESTE;H99;ano_divergente;validar;Cabeçalho 'Meta total para 2025.' em planilha do ciclo 2026. (indicador 10)
+2026;3111;Nordeste;PA- MACRO NORDESTE;G100;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 10)
 2026;3111;Nordeste;PA- MACRO NORDESTE;D25;zero_informado;validar;Indicador 1: valor 0 digitado em Q1. Confirmar se é resultado zero ou campo não preenchido.
 2026;3111;Nordeste;PA- MACRO NORDESTE;E25;zero_informado;validar;Indicador 1: valor 0 digitado em Q2. Confirmar se é resultado zero ou campo não preenchido.
 2026;3111;Nordeste;PA- MACRO NORDESTE;F25;zero_informado;validar;Indicador 1: valor 0 digitado em Q3. Confirmar se é resultado zero ou campo não preenchido.
@@ -512,6 +541,9 @@
 2026;3109;Noroeste;PA- MACRO NOROESTE;I64;relato_sem_acao;corrigir;Relato sem descrição da ação na mesma linha. (indicador 4)
 2026;3109;Noroeste;PA- MACRO NOROESTE;D45;zero_informado;validar;Indicador 3: valor 0 digitado em Q1. Confirmar se é resultado zero ou campo não preenchido.
 2026;3109;Noroeste;PA- MACRO NOROESTE;E45;zero_informado;validar;Indicador 3: valor 0 digitado em Q2. Confirmar se é resultado zero ou campo não preenchido.
+2026;3108;Norte;PA- MACRO NORTE;G25;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 1)
+2026;3108;Norte;PA- MACRO NORTE;G75;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 7)
+2026;3108;Norte;PA- MACRO NORTE;G102;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 10)
 2026;3108;Norte;PA- MACRO NORTE;D33;zero_informado;validar;Indicador 2: valor 0 digitado em Q1. Confirmar se é resultado zero ou campo não preenchido.
 2026;3108;Norte;PA- MACRO NORTE;E33;zero_informado;validar;Indicador 2: valor 0 digitado em Q2. Confirmar se é resultado zero ou campo não preenchido.
 2026;3108;Norte;PA- MACRO NORTE;F33;zero_informado;validar;Indicador 2: valor 0 digitado em Q3. Confirmar se é resultado zero ou campo não preenchido.
@@ -524,6 +556,14 @@
 2026;3108;Norte;PA- MACRO NORTE;E84;zero_informado;validar;Indicador 8: valor 0 digitado em Q2. Confirmar se é resultado zero ou campo não preenchido.
 2026;3108;Norte;PA- MACRO NORTE;F84;zero_informado;validar;Indicador 8: valor 0 digitado em Q3. Confirmar se é resultado zero ou campo não preenchido.
 2026;3108;Norte;PA- MACRO NORTE;D111;zero_informado;validar;Indicador 11: valor 0 digitado em Q1. Confirmar se é resultado zero ou campo não preenchido.
+2026;3105;Oeste;PA- MACRO OESTE;G24;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 1)
+2026;3105;Oeste;PA- MACRO OESTE;G54;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 5)
+2026;3105;Oeste;PA- MACRO OESTE;G62;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 6)
+2026;3105;Oeste;PA- MACRO OESTE;G70;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 7)
+2026;3105;Oeste;PA- MACRO OESTE;G78;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 8)
+2026;3105;Oeste;PA- MACRO OESTE;G87;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 9)
+2026;3105;Oeste;PA- MACRO OESTE;G96;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 10)
+2026;3105;Oeste;PA- MACRO OESTE;G105;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 11)
 2026;3105;Oeste;PA- MACRO OESTE;D39;zero_informado;validar;Indicador 3: valor 0 digitado em Q1. Confirmar se é resultado zero ou campo não preenchido.
 2026;3105;Oeste;PA- MACRO OESTE;E39;zero_informado;validar;Indicador 3: valor 0 digitado em Q2. Confirmar se é resultado zero ou campo não preenchido.
 2026;3105;Oeste;PA- MACRO OESTE;F39;zero_informado;validar;Indicador 3: valor 0 digitado em Q3. Confirmar se é resultado zero ou campo não preenchido.
@@ -532,6 +572,12 @@
 2026;3105;Oeste;PA- MACRO OESTE;B90;acao_sem_marcacao;validar;Indicador 9: ação sem checklist.
 2026;3116;Sudoeste;PA- MACRO SUDOESTE;G24;erro_excel;corrigir;Resultado consolidado com #DIV/0!. (indicador 1)
 2026;3116;Sudoeste;PA- MACRO SUDOESTE;G32;erro_excel;corrigir;Resultado consolidado com #DIV/0!. (indicador 2)
+2026;3116;Sudoeste;PA- MACRO SUDOESTE;G40;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 3)
+2026;3116;Sudoeste;PA- MACRO SUDOESTE;G48;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 4)
+2026;3116;Sudoeste;PA- MACRO SUDOESTE;G57;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 5)
+2026;3116;Sudoeste;PA- MACRO SUDOESTE;G66;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 6)
+2026;3107;Sudeste;PA- MACRO SUDESTE;G40;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 3)
+2026;3107;Sudeste;PA- MACRO SUDESTE;G58;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 5)
 2026;3107;Sudeste;PA- MACRO SUDESTE;I106;relato_sem_acao;corrigir;Relato sem descrição da ação na mesma linha. (indicador 10)
 2026;3107;Sudeste;PA- MACRO SUDESTE;I107;relato_sem_acao;corrigir;Relato sem descrição da ação na mesma linha. (indicador 10)
 2026;3107;Sudeste;PA- MACRO SUDESTE;F24;zero_informado;validar;Indicador 1: valor 0 digitado em Q3. Confirmar se é resultado zero ou campo não preenchido.
@@ -557,15 +603,24 @@
 2026;3101;Sul;PA- MACRO SUL;B50;relato_apuracao_futura;validar;"Indicador 4: checklist desmarcado e relato indica apuração futura; situação proposta 'Em apuração'."
 2026;3101;Sul;PA- MACRO SUL;E63;zero_informado;validar;Indicador 6: valor 0 digitado em Q2. Confirmar se é resultado zero ou campo não preenchido.
 2026;3101;Sul;PA- MACRO SUL;F63;zero_informado;validar;Indicador 6: valor 0 digitado em Q3. Confirmar se é resultado zero ou campo não preenchido.
+2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;G20;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 1)
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B17;periodicidade_conflitante;validar;Periodicidade 'Anual' e texto 'Monitaremanto Quadrimestral'. (indicador 1)
+2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;G41;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 2)
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B38;periodicidade_conflitante;validar;Periodicidade 'Quadrimestral' e texto 'Monitaremanto anual'. (indicador 2)
+2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;G63;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 3)
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B60;periodicidade_conflitante;validar;Periodicidade 'Quadrimestral' e texto 'Monitaremanto anual'. (indicador 3)
+2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;G84;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 4)
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B81;periodicidade_conflitante;validar;Periodicidade 'Quadrimestral' e texto 'Monitaremanto anual'. (indicador 4)
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B81;objetivo_inexistente;corrigir;Bloco aponta para Objetivo 2, que não está no topo. (indicador 4)
+2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B117;tabela_entre_acoes;validar;"Tabela auxiliar abaixo das ações; não importada como ação. (indicador 5)"
+2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;G101;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 5)
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B98;periodicidade_conflitante;validar;Periodicidade 'Quadrimestral' e texto 'Monitaremanto anual'. (indicador 5)
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B98;objetivo_inexistente;corrigir;Bloco aponta para Objetivo 2, que não está no topo. (indicador 5)
+2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B140;tabela_entre_acoes;validar;"Tabela auxiliar abaixo das ações; não importada como ação. (indicador 6)"
+2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;G123;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 6)
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B120;periodicidade_conflitante;validar;Periodicidade 'Quadrimestral' e texto 'Monitaremanto anual'. (indicador 6)
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B120;objetivo_inexistente;corrigir;Bloco aponta para Objetivo 2, que não está no topo. (indicador 6)
+2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;G146;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 7)
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B143;periodicidade_conflitante;validar;Periodicidade 'Quadrimestral' e texto 'Monitaremanto anual'. (indicador 7)
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B143;objetivo_inexistente;corrigir;Bloco aponta para Objetivo 2, que não está no topo. (indicador 7)
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B24;realizada_sem_relato;validar;Indicador 1: ação marcada como realizada sem relato.
@@ -579,15 +634,16 @@
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B32;realizada_sem_relato;validar;Indicador 1: ação marcada como realizada sem relato.
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B33;realizada_sem_relato;validar;Indicador 1: ação marcada como realizada sem relato.
 2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B34;realizada_sem_relato;validar;Indicador 1: ação marcada como realizada sem relato.
-2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B117;acao_sem_marcacao;validar;Indicador 5: ação sem checklist.
-2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B118;acao_sem_marcacao;validar;Indicador 5: ação sem checklist.
-2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B118;relato_possivel_telefone;corrigir;Indicador 5: relato pode conter telefone. Revisar antes de publicar.
-2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B119;acao_sem_marcacao;validar;Indicador 5: ação sem checklist.
-2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B140;acao_sem_marcacao;validar;Indicador 6: ação sem checklist.
-2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B141;acao_sem_marcacao;validar;Indicador 6: ação sem checklist.
-2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B141;relato_possivel_telefone;corrigir;Indicador 6: relato pode conter telefone. Revisar antes de publicar.
-2026;3113;Triângulo do Norte;PA- TRIÂNGULO DO NORTE;B142;acao_sem_marcacao;validar;Indicador 6: ação sem checklist.
+2026;3112;Triângulo do Sul;PA- TRIÂNGULO DO SUL;G25;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 1)
+2026;3112;Triângulo do Sul;PA- TRIÂNGULO DO SUL;G33;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 2)
+2026;3112;Triângulo do Sul;PA- TRIÂNGULO DO SUL;G42;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 3)
+2026;3112;Triângulo do Sul;PA- TRIÂNGULO DO SUL;G51;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 4)
+2026;3112;Triângulo do Sul;PA- TRIÂNGULO DO SUL;G59;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 5)
+2026;3112;Triângulo do Sul;PA- TRIÂNGULO DO SUL;G68;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 6)
+2026;3112;Triângulo do Sul;PA- TRIÂNGULO DO SUL;G76;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 7)
+2026;3112;Triângulo do Sul;PA- TRIÂNGULO DO SUL;G85;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 8)
 2026;3112;Triângulo do Sul;PA- TRIÂNGULO DO SUL;B6;prioridade_divergente;validar;Prioridade da aba difere do texto oficial (Prioridades Sanitárias 01/02/2024).
+2026;3114;Vale do Aço;PA- VALE DO AÇO;G25;consolidado_sem_periodos;validar;Coluna de resultado ignorada: nenhum período informado. (indicador 1)
 2026;3114;Vale do Aço;PA- VALE DO AÇO;D33;zero_informado;validar;Indicador 2: valor 0 digitado em Q1. Confirmar se é resultado zero ou campo não preenchido.
 2026;3114;Vale do Aço;PA- VALE DO AÇO;E33;zero_informado;validar;Indicador 2: valor 0 digitado em Q2. Confirmar se é resultado zero ou campo não preenchido.
 2026;3114;Vale do Aço;PA- VALE DO AÇO;D42;zero_informado;validar;Indicador 3: valor 0 digitado em Q1. Confirmar se é resultado zero ou campo não preenchido.
@@ -750,13 +806,10 @@
 ;3108;Norte;;;unidade_inferida;validar;Indicador 1: unidade inferida como absoluto.
 ;3108;Norte;;;polaridade_ausente;validar;Indicador 1: polaridade não definida a partir do texto da meta.
 ;3108;Norte;;;sem_fonte_formula;informativo;Indicador 1: fonte e/ou fórmula a cadastrar.
-;3108;Norte;;;unidade_inferida;validar;Indicador 2: unidade inferida como absoluto.
 ;3108;Norte;;;polaridade_inferida;validar;Indicador 2: polaridade inferida como maior_melhor a partir do texto da meta.
 ;3108;Norte;;;sem_fonte_formula;informativo;Indicador 2: fonte e/ou fórmula a cadastrar.
-;3108;Norte;;;unidade_inferida;validar;Indicador 3: unidade inferida como absoluto.
 ;3108;Norte;;;polaridade_inferida;validar;Indicador 3: polaridade inferida como maior_melhor a partir do texto da meta.
 ;3108;Norte;;;sem_fonte_formula;informativo;Indicador 3: fonte e/ou fórmula a cadastrar.
-;3108;Norte;;;unidade_inferida;validar;Indicador 4: unidade inferida como absoluto.
 ;3108;Norte;;;polaridade_inferida;validar;Indicador 4: polaridade inferida como maior_melhor a partir do texto da meta.
 ;3108;Norte;;;sem_fonte_formula;informativo;Indicador 4: fonte e/ou fórmula a cadastrar.
 ;3108;Norte;;;unidade_inferida;validar;Indicador 5: unidade inferida como absoluto.
@@ -777,7 +830,6 @@
 ;3108;Norte;;;unidade_ausente;validar;Indicador 10: unidade não definida.
 ;3108;Norte;;;polaridade_ausente;validar;Indicador 10: polaridade não definida a partir do texto da meta.
 ;3108;Norte;;;sem_fonte_formula;informativo;Indicador 10: fonte e/ou fórmula a cadastrar.
-;3108;Norte;;;unidade_inferida;validar;Indicador 11: unidade inferida como absoluto.
 ;3108;Norte;;;polaridade_inferida;validar;Indicador 11: polaridade inferida como maior_melhor a partir do texto da meta.
 ;3108;Norte;;;sem_fonte_formula;informativo;Indicador 11: fonte e/ou fórmula a cadastrar.
 ;3108;Norte;;;unidade_inferida;validar;Indicador 12: unidade inferida como percentual.
@@ -837,13 +889,11 @@
 ;3116;Sudoeste;;;unidade_inferida;validar;Indicador 3: unidade inferida como percentual.
 ;3116;Sudoeste;;;polaridade_inferida;validar;Indicador 3: polaridade inferida como maior_melhor a partir do texto da meta.
 ;3116;Sudoeste;;;sem_fonte_formula;informativo;Indicador 3: fonte e/ou fórmula a cadastrar.
-;3116;Sudoeste;;;unidade_inferida;validar;Indicador 4: unidade inferida como absoluto.
 ;3116;Sudoeste;;;polaridade_inferida;validar;Indicador 4: polaridade inferida como menor_melhor a partir do texto da meta.
 ;3116;Sudoeste;;;sem_fonte_formula;informativo;Indicador 4: fonte e/ou fórmula a cadastrar.
 ;3116;Sudoeste;;;unidade_inferida;validar;Indicador 5: unidade inferida como percentual.
 ;3116;Sudoeste;;;polaridade_ausente;validar;Indicador 5: polaridade não definida a partir do texto da meta.
 ;3116;Sudoeste;;;sem_fonte_formula;informativo;Indicador 5: fonte e/ou fórmula a cadastrar.
-;3116;Sudoeste;;;unidade_inferida;validar;Indicador 6: unidade inferida como absoluto.
 ;3116;Sudoeste;;;polaridade_inferida;validar;Indicador 6: polaridade inferida como menor_melhor a partir do texto da meta.
 ;3116;Sudoeste;;;sem_fonte_formula;informativo;Indicador 6: fonte e/ou fórmula a cadastrar.
 ;3107;Sudeste;;;unidade_inferida;validar;Indicador 1: unidade inferida como absoluto.

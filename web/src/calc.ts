@@ -10,12 +10,16 @@ const FIM: Record<string, number> = { Q1: 4, S1: 6, Q2: 8, Q3: 12, S2: 12, ANO: 
 export const ordemPeriodo = (ano: number, p: string) => ano * 100 + FIM[p]
 
 export const ROTULO_ACAO: Record<SituacaoAcao, string> = {
-  realizada: 'Realizada', nao_realizada: 'Ainda não realizada', em_apuracao: 'Em apuração',
+  realizada: 'Executada', em_andamento: 'Em andamento', nao_realizada: 'Não iniciada', em_apuracao: 'Em apuração',
   excluida: 'Excluída a pedido da área', nao_apurado: 'Não apurado',
 }
+/** Ordem de exibição das situações em legendas, filtros e formulários. */
+export const ORDEM_ACAO: SituacaoAcao[] = ['realizada', 'em_andamento', 'nao_realizada', 'em_apuracao', 'nao_apurado', 'excluida']
+/** Aviso exibido junto da situação, conforme a origem da classificação. */
+export const avisoAcao = (origem: string | null | undefined) => (origem === 'checklist_sem_relato' ? 'Checklist marcado, sem relato' : null)
 export const ROTULO_IND: Record<SituacaoIndicador, string> = {
   alcancada: 'Meta alcançada', em_progresso: 'Em progresso', abaixo: 'Abaixo do previsto',
-  em_apuracao: 'Em apuração', nao_apurado: 'Não apurado', sem_regra: 'Resultado informado',
+  em_apuracao: 'Em apuração', nao_apurado: 'Não apurado', sem_regra: 'Resultado informado', excluida: 'Excluída a pedido da área',
 }
 
 export const CORES_LINHA: Record<string, [string, string]> = {
@@ -57,7 +61,9 @@ export class Indice {
   acoesPorInd = new Map<string, Base['acoes']>()
   acPorAcao = new Map<string, AcaoCiclo[]>()
   ciclo = new Map<number, Ciclo>()
-  constructor(public b: Base) {
+  b: Base
+  constructor(b: Base) {
+    this.b = b
     for (const i of b.indicadores.filter(i => i.ativo !== false)) push(this.indPorMacro, i.codigo_macro, i)
     for (const l of this.indPorMacro.values()) l.sort((a, c) => a.numero - c.numero)
     for (const m of b.medicoes) push(this.medPorInd, m.indicador_id, m)
@@ -80,6 +86,7 @@ export class Indice {
     const ps = this.b.planos.filter(p => p.codigo_macro === c && p.diretriz).sort((a, b) => b.ano - a.ano)
     return ps[0]?.diretriz || null
   }
+  indicadorCiclo(indId: string, ano: number) { return (this.b.indicador_ciclo || []).find(x => x.indicador_id === indId && x.ano === ano) || null }
   acaoCiclo(acaoId: string, ano: number) { return (this.acPorAcao.get(acaoId) || []).find(x => x.ano === ano) || null }
   medicoes(indId: string, ano?: number) {
     return (this.medPorInd.get(indId) || []).filter(m => (ano === undefined || m.ano === ano) && !m.recorte)
@@ -118,6 +125,9 @@ export function situacaoIndicador(ix: Indice, ind: Indicador, ano: number, ate?:
   const r = resultadoRecente(ix, ind, ano, ate)
   const m = ix.meta(ind.id, ano)
   const base = { valor: r?.valor ?? null, texto: r?.texto ?? null, periodo: r?.periodo ?? null, meta: m?.valor ?? null, metaTexto: m?.texto ?? null }
+  // decisão da CEAR para o indicador no ciclo
+  const dec = ix.indicadorCiclo(ind.id, ano)
+  if (dec) return { ...base, situacao: dec.situacao, nota: dec.nota || undefined }
   if (!r) return { ...base, situacao: aberto ? 'em_apuracao' : 'nao_apurado' }
   // escala qualitativa (ex.: Regular < Bom < Ótimo)
   if (r.valor === null && r.texto) {
@@ -138,13 +148,23 @@ export function situacaoIndicador(ix: Indice, ind: Indicador, ano: number, ate?:
 }
 
 // ------------------------------------------------------------ ações
-export interface Contagem { realizada: number; nao_realizada: number; em_apuracao: number; excluida: number; nao_apurado: number; total: number; pct: number | null; acompanhadas: number }
+/** Única contagem de ações do painel. pct = executadas ÷ (executadas + em andamento + não iniciadas). */
+export interface Contagem extends Record<SituacaoAcao, number> { total: number; pct: number | null }
 export function contar(situacoes: SituacaoAcao[]): Contagem {
-  const c: Contagem = { realizada: 0, nao_realizada: 0, em_apuracao: 0, excluida: 0, nao_apurado: 0, total: situacoes.length, pct: null, acompanhadas: 0 }
+  const c: Contagem = { realizada: 0, em_andamento: 0, nao_realizada: 0, em_apuracao: 0, excluida: 0, nao_apurado: 0, total: situacoes.length, pct: null }
   for (const s of situacoes) c[s]++
-  c.acompanhadas = c.realizada + c.nao_realizada
-  c.pct = c.acompanhadas ? (100 * c.realizada) / c.acompanhadas : null
+  const base = c.realizada + c.em_andamento + c.nao_realizada
+  c.pct = base ? (100 * c.realizada) / base : null
   return c
+}
+const PLURAL: Record<SituacaoAcao, [string, string]> = {
+  realizada: ['executada', 'executadas'], em_andamento: ['em andamento', 'em andamento'], nao_realizada: ['não iniciada', 'não iniciadas'],
+  em_apuracao: ['em apuração', 'em apuração'], nao_apurado: ['não apurada', 'não apuradas'], excluida: ['excluída', 'excluídas'],
+}
+/** Ex.: "13 executadas · 0 em andamento · 11 não iniciadas". As demais situações só aparecem quando maiores que zero. */
+export function resumoContagem(c: Contagem): string {
+  return ORDEM_ACAO.filter(s => c[s] > 0 || (['realizada', 'em_andamento', 'nao_realizada'].includes(s) && c.pct !== null))
+    .map(s => `${c[s]} ${PLURAL[s][c[s] === 1 ? 0 : 1]}`).join(' · ')
 }
 export function situacoesMacro(ix: Indice, cod: number, ano: number, filtro?: (indId: string) => boolean): SituacaoAcao[] {
   const out: SituacaoAcao[] = []
@@ -154,7 +174,7 @@ export function situacoesMacro(ix: Indice, cod: number, ano: number, filtro?: (i
   }
   return out
 }
-/** Avanços: soma todos os ciclos. Cada ação conta uma vez, pela situação do ciclo mais recente em que aparece. */
+/** Avanços, opção "todos os ciclos": cada ação conta uma vez, pela situação do ciclo mais recente em que aparece. */
 export function situacaoConsolidada(ix: Indice, acaoId: string): SituacaoAcao | null {
   const l = (ix.acPorAcao.get(acaoId) || []).slice().sort((a, b) => b.ano - a.ano)
   if (!l.length) return null

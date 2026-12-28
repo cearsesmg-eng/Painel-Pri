@@ -103,8 +103,8 @@ table.tab td.n, table.tab th.n { text-align: right; font-variant-numeric: tabula
 .barra { height: 8px; background: rgba(255,255,255,.25); border-radius: 4px; overflow: hidden; }
 .barra > i { display: block; height: 100%; background: var(--verde); }
 .barra.clara { background: var(--nevoa); }
-.trio { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid rgba(255,255,255,.18); margin-top: 12px; padding-top: 10px; }
-.trio > div + div { border-left: 1px solid rgba(255,255,255,.18); padding-left: 12px; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); row-gap: 10px; border-top: 1px solid rgba(255,255,255,.18); margin-top: 12px; padding-top: 10px; }
+.trio > div:not(:nth-child(3n+1)) { border-left: 1px solid rgba(255,255,255,.18); padding-left: 12px; }
 .trio small { font-size: 12.5px; opacity: .85; display: block; }
 .trio b { font-family: var(--titulo); font-size: 20px; }
 .inicio .area-mapa { background: var(--nevoa); position: relative; padding: 22px 28px 18px; display: flex; flex-direction: column; }
@@ -182,12 +182,14 @@ table.tab td.n, table.tab th.n { text-align: right; font-variant-numeric: tabula
 .avancos-grade { display: grid; grid-template-columns: 1fr 430px; gap: 22px; align-items: start; }
 .quad { display: inline-block; width: 18px; height: 18px; border-radius: 4px; margin: 1px; vertical-align: middle; }
 .quad.realizada { background: var(--verde); }
+.quad.em_andamento { background: linear-gradient(90deg, var(--verde) 50%, #fff 50%); border: 2px solid var(--verde); }
 .quad.nao_realizada { background: #fff; border: 2px solid var(--tinta); }
 .quad.em_apuracao { background: #fff; border: 2px dashed #8a96a3; }
 .quad.excluida { background: #c8d0d8; position: relative; }
 .quad.excluida::after { content: '–'; position: absolute; inset: 0; display: grid; place-items: center; font-weight: 700; font-size: 13px; color: var(--tinta2); line-height: 18px; }
 .quad.nao_apurado { background: #e6eaee; }
 .bloco-verde .quad.nao_realizada { border-color: #fff; background: transparent; }
+.bloco-verde .quad.em_andamento { background: linear-gradient(90deg, #fff 50%, transparent 50%); border-color: #fff; }
 .bloco-verde .quad.realizada { background: #fff; }
 .bloco-verde .quad.em_apuracao { border-color: rgba(255,255,255,.8); background: transparent; }
 .trilho { position: relative; height: 10px; background: var(--nevoa); border-radius: 5px; margin: 6px 0; }

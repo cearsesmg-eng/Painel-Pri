@@ -24,6 +24,12 @@ Todas as contas devem ser do setor, não pessoais.
    5. `supabase/carga_inicial.sql` (dados de 2025 e 2026)
 
    Alternativa para colar no SQL Editor: os arquivos de `supabase/para_colar/`, na ordem de 1 a 5, e depois `0004_permissoes.sql`.
+   Instalação nova: executar também `supabase/migrations/0005_feedback_cear.sql`, antes da carga. Quem usar `para_colar/` (carga original de 18/12) executa depois a correção abaixo.
+
+   **Correção de 28/12/2026 no banco já carregado**, um arquivo por vez, nesta ordem, antes de publicar o site novo:
+   1. `supabase/correcao-2026-12/1_copia_de_seguranca.sql` (conferir se original e cópia têm a mesma quantidade)
+   2. `supabase/correcao-2026-12/2_estrutura.sql`
+   3. `supabase/correcao-2026-12/3_dados.sql` (se houver diferença, nada é gravado e a mensagem informa o registro)
 4. Em **Authentication → Sign In / Providers**:
    - desligar **Allow new users to sign up** (não há cadastro aberto);
    - manter **Email** ligado (login por link enviado ao e-mail).
