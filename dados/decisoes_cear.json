@@ -1,0 +1,21 @@
+{
+  "origem": "Feedback da CEAR sobre o painel, pedido de 28/12/2026. Prevalece sobre a leitura automática da planilha.",
+  "acoes": [
+    {"codigo_macro": 3108, "ano": 2026, "celula": "B86", "situacao": "realizada",
+     "motivo": "CEAR validou como executada. O relato começa com 'Ainda não realizado', mas o Checklist está marcado."}
+  ],
+  "indicadores": [
+    {"indicador_id": "3108-I11", "ano": 2026, "situacao": "sem_regra",
+     "nota": "O relato informa que o indicador não se aplica mais, pela desmobilização da Central de Regulação. Definição pendente na CEAR."},
+    {"indicador_id": "3104-I3", "ano": 2026, "situacao": "excluida",
+     "nota": "Excluído a pedido da área: não há política estadual que contemple a implantação."}
+  ],
+  "unidades": [
+    {"indicador_id": "3108-I2", "unidade": "percentual"},
+    {"indicador_id": "3108-I3", "unidade": "percentual"},
+    {"indicador_id": "3108-I4", "unidade": "percentual"},
+    {"indicador_id": "3108-I11", "unidade": "percentual"},
+    {"indicador_id": "3116-I4", "unidade": "percentual"},
+    {"indicador_id": "3116-I6", "unidade": "percentual"}
+  ]
+}

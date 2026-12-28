@@ -1,6 +1,6 @@
 # Registro de decisões e pendências — Painel do PRI
 
-Atualizado em 17/12/2026.
+Atualizado em 28/12/2026.
 
 ## Decididas pela CEAR (17/12/2026)
 
@@ -9,9 +9,23 @@ Atualizado em 17/12/2026.
 3. **Planilha 2026 de 14/12/2026**: versão final da apuração 2026.
 4. **Hospedagem (17/12/2026)**: mantidos GitHub, Supabase e Vercel. A versão com PostgreSQL próprio ficou guardada em `alternativas/`, sem uso.
 
+## Correções do feedback da CEAR (pedido de 28/12/2026)
+
+Valem do ciclo 2026 em diante. Os dados de 2025 não mudam. Decisões por registro: `dados/decisoes_cear.json`.
+
+1. **Resultado consolidado (coluna G)**: ignorado quando nenhum quadrimestre foi informado. Zero digitado continua sendo zero.
+2. **Triângulo do Norte (3113)**: a situação segue o relato; o Checklist só confirma. Checklist marcado sem relato = Em apuração, com aviso.
+3. **Norte (3108)**: ação sem relato e sem Checklist marcado = Não iniciada. Nas demais macros = Em apuração.
+4. **Rótulos**: Executada, Em andamento, Não iniciada, Em apuração, Excluída a pedido da área. "Em andamento" só entra por registro da CEAR ou da URS.
+5. **% de execução** = executadas ÷ (executadas + em andamento + não iniciadas). Substitui a regra 2 abaixo.
+6. **Norte, Indicador 8, linha 86**: executada, por decisão da CEAR.
+7. **Norte, Indicador 11**: "Resultado informado". **Jequitinhonha (3104), Indicador 3 e 4 ações**: Excluída a pedido da área.
+8. **Tabelas auxiliares** abaixo das ações ("Tabela 2", "Tabela 3") não são importadas como ação.
+9. **Avanços**: a tela abre no ciclo mais recente. A soma de todos os ciclos continua disponível no seletor.
+
 ## Regras adotadas na primeira versão (aguardam validação)
 
-1. Situação da ação: checklist marcado = Realizada; desmarcado com relato = Ainda não realizada; sem dado = Em apuração (ciclo aberto) ou Não apurado (ciclo fechado, fora do %).
+1. Situação da ação (demais macros): checklist marcado = Realizada; desmarcado com relato = Ainda não realizada; sem dado = Em apuração (ciclo aberto) ou Não apurado (ciclo fechado, fora do %).
 2. % de execução = realizadas ÷ (realizadas + ainda não realizadas) × 100.
 3. Unidade e polaridade inferidas do texto do indicador quando ausentes na planilha. Exibidas como "a cadastrar" quando não há base.
 4. Campo vazio não vira zero. Zeros digitados na planilha foram mantidos como zero [CONFERIR].

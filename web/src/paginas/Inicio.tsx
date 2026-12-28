@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'react'
 import { useApp, MapaMinas, ir, ChipLinha } from '../componentes'
-import { CORES_LINHA, contar, corLinha, formatarData, formatarNumero, formatarPct, rotuloDadosAte, situacoesMacro } from '../calc'
+import { CORES_LINHA, contar, corLinha, formatarData, formatarNumero, formatarPct, resumoContagem, rotuloDadosAte, situacoesMacro } from '../calc'
 
 export default function Inicio() {
   const { base, ix } = useApp()
@@ -30,13 +30,16 @@ export default function Inicio() {
         <div className="execucao">
           <div className="rotulo" style={{ color: '#8FD3F4' }}>Execução das ações em Minas</div>
           <div style={{ display: 'flex', gap: 12, alignItems: 'center', margin: '8px 0 12px' }}>
-            <span className="pct">{formatarPct(minas.pct)}</span><span>das ações do PRI já foram realizadas</span>
+            <span className="pct">{formatarPct(minas.pct)}</span><span>de execução das ações do PRI</span>
           </div>
           <div className="barra"><i style={{ width: (minas.pct || 0) + '%' }} /></div>
           <div className="trio">
-            <div><small>Realizadas</small><b>{formatarNumero(minas.realizada)}</b></div>
-            <div><small>Acompanhadas</small><b>{formatarNumero(minas.acompanhadas)}</b></div>
-            <div><small>Período</small><b>{rotuloDadosAte(ciclo)}</b></div>
+            <div><small>Executadas</small><b>{formatarNumero(minas.realizada)}</b></div>
+            <div><small>Em andamento</small><b>{formatarNumero(minas.em_andamento)}</b></div>
+            <div><small>Não iniciadas</small><b>{formatarNumero(minas.nao_realizada)}</b></div>
+            {minas.em_apuracao > 0 && <div><small>Em apuração</small><b>{formatarNumero(minas.em_apuracao)}</b></div>}
+            {minas.excluida > 0 && <div><small>Excluídas a pedido da área</small><b>{formatarNumero(minas.excluida)}</b></div>}
+            <div><small>Total de ações</small><b>{formatarNumero(minas.total)}</b></div>
           </div>
           <a className="btn" style={{ marginTop: 14, background: 'transparent', color: '#fff', borderColor: 'rgba(255,255,255,.6)' }} href="#/minas">Ver os números de Minas</a>
         </div>
@@ -84,6 +87,7 @@ function CartaoMacro({ codigo, pos, aoFechar }: { codigo: number; pos: { left: n
         <div><b>{c.total}</b><small>ações</small></div>
         <div><b>{formatarPct(c.pct)}</b><small>execução {ano}</small></div>
       </div>
+      <p className="peq suave" style={{ margin: '0 0 10px' }}>{resumoContagem(c)}</p>
       <button className="btn prim" style={{ width: '100%', justifyContent: 'center' }} onClick={() => ir(`/macro/${codigo}`)}>Abrir a macro →</button>
     </div>
   )

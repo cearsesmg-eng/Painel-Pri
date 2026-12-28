@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useApp } from '../componentes'
-import { contar, formatarPct, formatarValor, NOME_PERIODO, NOME_PERIODO_LONGO, nomeIndicador, resultadoRecente, situacoesMacro } from '../calc'
+import { contar, formatarPct, formatarValor, NOME_PERIODO, NOME_PERIODO_LONGO, nomeIndicador, ROTULO_IND, resultadoRecente, resumoContagem, situacaoIndicador, situacoesMacro } from '../calc'
 
 // Comparação entre ciclos. Só calcula variação quando os períodos são equivalentes.
 export default function Comparar({ params }: { params: URLSearchParams }) {
@@ -25,9 +25,9 @@ export default function Comparar({ params }: { params: URLSearchParams }) {
       <div className="aviso info" style={{ marginBottom: 16 }}>Ciclo {a}: {ix.ciclo.get(a)?.periodos_cobertos.map(p => NOME_PERIODO[p]).join(', ')} ({ix.ciclo.get(a)?.situacao === 'fechado' ? 'encerrado' : 'em coleta'}). Ciclo {b}: {ix.ciclo.get(b)?.periodos_cobertos.map(p => NOME_PERIODO[p]).join(', ')} ({ix.ciclo.get(b)?.situacao === 'fechado' ? 'encerrado' : 'em coleta'}). A variação só é calculada quando os dois resultados se referem ao mesmo quadrimestre ou semestre.</div>
       <div className="secao rolar-x">
         <h2>Execução dos planos de ação</h2>
-        <table className="tab"><thead><tr><th>Macrorregião</th><th className="n">{a}: realizadas / acompanhadas</th><th className="n">{a}</th><th className="n">{b}: realizadas / acompanhadas</th><th className="n">{b}</th><th className="n">Variação</th></tr></thead>
+        <table className="tab"><thead><tr><th>Macrorregião</th><th>{a}: ações</th><th className="n">{a}: execução</th><th>{b}: ações</th><th className="n">{b}: execução</th><th className="n">Variação</th></tr></thead>
           <tbody>{macros.map(m => { const ca = contar(situacoesMacro(ix, m.codigo, a)), cb = contar(situacoesMacro(ix, m.codigo, b)); return <tr key={m.codigo}>
-            <td><a href={`#/macro/${m.codigo}`}>{m.nome}</a></td><td className="n">{ca.realizada} / {ca.acompanhadas}</td><td className="n"><b>{formatarPct(ca.pct)}</b></td><td className="n">{cb.realizada} / {cb.acompanhadas}</td><td className="n"><b>{formatarPct(cb.pct)}</b></td><td className="n">{pp(ca.pct, cb.pct)}</td></tr> })}</tbody></table>
+            <td><a href={`#/macro/${m.codigo}`}>{m.nome}</a></td><td className="peq">{resumoContagem(ca)}</td><td className="n"><b>{formatarPct(ca.pct)}</b></td><td className="peq">{resumoContagem(cb)}</td><td className="n"><b>{formatarPct(cb.pct)}</b></td><td className="n">{pp(ca.pct, cb.pct)}</td></tr> })}</tbody></table>
       </div>
       {macro > 0 && <div className="secao rolar-x">
         <h2>Indicadores · {ix.macro(macro).nome}</h2>
@@ -38,7 +38,7 @@ export default function Comparar({ params }: { params: URLSearchParams }) {
             const equivalente = ra && rb && ra.periodo === rb.periodo && ra.valor !== null && rb.valor !== null
             let v = '—'
             if (equivalente) v = i.unidade === 'percentual' ? pp(ra!.valor! * (ra!.valor! <= 1.5 ? 100 : 1), rb!.valor! * (rb!.valor! <= 1.5 ? 100 : 1)) : ra!.valor ? `${((rb!.valor! - ra!.valor!) / Math.abs(ra!.valor!) * 100).toFixed(1).replace('.', ',')}%` : '—'
-            const cel = (r: typeof ra, ano: number) => r ? <>{formatarValor(r.valor, i, r.texto)}<br /><span className="peq suave">{NOME_PERIODO[r.periodo]} {ano}</span></> : <span className="suave peq">{ix.ciclo.get(ano)?.situacao === 'fechado' ? 'não apurado' : 'em apuração'}</span>
+            const cel = (r: typeof ra, ano: number) => r ? <>{formatarValor(r.valor, i, r.texto)}<br /><span className="peq suave">{NOME_PERIODO[r.periodo]} {ano}</span></> : <span className="suave peq">{ROTULO_IND[situacaoIndicador(ix, i, ano, per || undefined).situacao].toLowerCase()}</span>
             return <tr key={i.id}><td><b>{i.numero}.</b> {nomeIndicador(i)}</td><td className="n">{cel(ra, a)}</td><td className="n">{ma ? formatarValor(ma.valor, i, ma.texto) : '—'}</td><td className="n">{cel(rb, b)}</td><td className="n">{mb ? formatarValor(mb.valor, i, mb.texto) : '—'}</td>
               <td className="n">{v}{!equivalente && ra && rb && <><br /><span className="peq suave">períodos diferentes</span></>}</td></tr>
           })}</tbody></table>

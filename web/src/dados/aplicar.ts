@@ -1,15 +1,15 @@
 // Aplica uma gravação a uma base em memória (modo demonstração). Mesmas chaves do banco.
 import type { Base } from '../tipos'
 
-export type Tabela = 'macrorregiao' | 'plano' | 'objetivo' | 'indicador' | 'meta' | 'medicao' | 'acao' | 'acao_ciclo' | 'ciclo'
+export type Tabela = 'macrorregiao' | 'plano' | 'objetivo' | 'indicador' | 'meta' | 'medicao' | 'acao' | 'acao_ciclo' | 'indicador_ciclo' | 'ciclo'
 
 export const CHAVES: Record<Tabela, string[]> = {
   macrorregiao: ['codigo'], plano: ['codigo_macro', 'ano'], objetivo: ['id'], indicador: ['id'], meta: ['indicador_id', 'ano'],
-  medicao: ['indicador_id', 'ano', 'periodo', 'recorte'], acao: ['id'], acao_ciclo: ['acao_id', 'ano'], ciclo: ['ano'],
+  medicao: ['indicador_id', 'ano', 'periodo', 'recorte'], acao: ['id'], acao_ciclo: ['acao_id', 'ano'], indicador_ciclo: ['indicador_id', 'ano'], ciclo: ['ano'],
 }
 const LISTA: Record<Tabela, keyof Base> = {
   macrorregiao: 'macros', plano: 'planos', objetivo: 'objetivos', indicador: 'indicadores', meta: 'metas',
-  medicao: 'medicoes', acao: 'acoes', acao_ciclo: 'acao_ciclo', ciclo: 'ciclos',
+  medicao: 'medicoes', acao: 'acoes', acao_ciclo: 'acao_ciclo', indicador_ciclo: 'indicador_ciclo', ciclo: 'ciclos',
 }
 const norm = (v: unknown) => (v === null || v === undefined ? '' : String(v))
 
@@ -41,7 +41,7 @@ export function vinculos(b: Base, t: Tabela, chave: Record<string, unknown>): st
   if (t === 'objetivo' && b.indicadores.some(i => i.objetivo_id === c('id'))) return 'O objetivo tem indicadores vinculados. Exclua ou mova os indicadores antes.'
   if (t === 'indicador') {
     if (b.acoes.some(a => a.indicador_id === c('id'))) return 'O indicador tem ações vinculadas. Exclua ou mova as ações antes.'
-    if (b.metas.some(m => m.indicador_id === c('id')) || b.medicoes.some(m => m.indicador_id === c('id'))) return 'O indicador tem metas ou apurações registradas. Exclua-as antes, ou desative o indicador.'
+    if (b.metas.some(m => m.indicador_id === c('id')) || b.medicoes.some(m => m.indicador_id === c('id')) || (b.indicador_ciclo || []).some(m => m.indicador_id === c('id'))) return 'O indicador tem metas ou apurações registradas. Exclua-as antes, ou desative o indicador.'
   }
   if (t === 'acao' && b.acao_ciclo.some(a => a.acao_id === c('id'))) return 'A ação tem situação e relato registrados em ciclos. Para retirá-la do plano, use "Excluída a pedido da área" no ciclo, ou exclua os registros do ciclo antes.'
   if (t === 'ciclo' && (b.metas.some(m => norm(m.ano) === c('ano')) || b.acao_ciclo.some(m => norm(m.ano) === c('ano')))) return 'O ciclo tem metas ou apurações registradas.'

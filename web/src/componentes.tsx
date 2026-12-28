@@ -30,15 +30,16 @@ export function SimboloInd({ s, tam = 14 }: { s: SituacaoIndicador; tam?: number
     case 'abaixo': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r - .5} fill="none" stroke="#B7791F" strokeWidth="2.4" /></svg>
     case 'em_apuracao': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r} fill="none" stroke="#7A8794" strokeWidth="1.8" strokeDasharray="3 2.4" /></svg>
     case 'nao_apurado': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r} fill="#9AA5B1" /></svg>
+    case 'excluida': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r} fill="#c8d0d8" /><rect x={c - 3} y={c - 1} width="6" height="2" fill="#46525E" /></svg>
     default: return <svg width={tam} height={tam} aria-hidden><rect x="2" y={c - 1.5} width={tam - 4} height="3" fill="#46525E" /></svg>
   }
 }
-const COR_IND: Record<SituacaoIndicador, string> = { alcancada: '#0B7D45', em_progresso: '#0B5FA5', abaixo: '#8a5a12', em_apuracao: '#46525E', nao_apurado: '#46525E', sem_regra: '#46525E' }
+const COR_IND: Record<SituacaoIndicador, string> = { alcancada: '#0B7D45', em_progresso: '#0B5FA5', abaixo: '#8a5a12', em_apuracao: '#46525E', nao_apurado: '#46525E', sem_regra: '#46525E', excluida: '#46525E' }
 export function SitInd({ s, nota }: { s: SituacaoIndicador; nota?: string }) {
   return <span className="sit" style={{ color: COR_IND[s] }} title={nota}><SimboloInd s={s} />{ROTULO_IND[s]}</span>
 }
-const PIL_ACAO: Record<SituacaoAcao, string> = { realizada: 'verde', nao_realizada: '', em_apuracao: 'azul', excluida: '', nao_apurado: '' }
-const SIMB_ACAO: Record<SituacaoAcao, string> = { realizada: '✓', nao_realizada: '○', em_apuracao: '◌', excluida: '–', nao_apurado: '·' }
+const PIL_ACAO: Record<SituacaoAcao, string> = { realizada: 'verde', em_andamento: 'ambar', nao_realizada: '', em_apuracao: 'azul', excluida: '', nao_apurado: '' }
+const SIMB_ACAO: Record<SituacaoAcao, string> = { realizada: '✓', em_andamento: '◐', nao_realizada: '○', em_apuracao: '◌', excluida: '–', nao_apurado: '·' }
 export function SitAcao({ s }: { s: SituacaoAcao }) {
   return <span className={'pilula ' + PIL_ACAO[s]}>{SIMB_ACAO[s]} {ROTULO_ACAO[s]}</span>
 }
@@ -218,8 +219,9 @@ export function TabelaPeriodos({ ind }: { ind: Indicador }) {
     <table className="tab"><thead><tr><th>Ciclo</th>{usadas.map(p => <th key={p} className="n">{NOME_PERIODO[p]}</th>)}<th className="n">Meta do ano</th></tr></thead>
       <tbody>{linhas.map(l => <tr key={l.a}><td>{l.a}</td>{usadas.map(p => {
         const v = l.cels.find(c => c[0] === p)![1]
+        const excluido = ix.indicadorCiclo(ind.id, l.a)?.situacao === 'excluida'
         const coberto = l.ciclo.situacao === 'fechado' || l.ciclo.periodos_cobertos.includes(p)
-        return <td key={p} className="n">{v ?? <span className="suave">{coberto ? (l.ciclo.situacao === 'fechado' ? 'não apurado' : 'em apuração') : 'a apurar'}</span>}</td>
+        return <td key={p} className="n">{v ?? <span className="suave">{excluido ? '—' : coberto ? (l.ciclo.situacao === 'fechado' ? 'não apurado' : 'em apuração') : 'a apurar'}</span>}</td>
       })}<td className="n">{(() => { const m = ix.meta(ind.id, l.a); return m ? (m.valor !== null ? formatarValor(m.valor, ind) : m.texto) : '—' })()}</td></tr>)}</tbody>
     </table>
   )

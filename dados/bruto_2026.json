@@ -1,7 +1,7 @@
 {
  "ano": 2026,
  "arquivo": "Planos de Ação - PRI apuração 2026.xlsx",
- "importado_em": "2026-12-17T12:40:45",
+ "importado_em": "2026-12-28T19:52:38",
  "planos": [
   {
    "aba": "PA- MACRO CENTRO SUL",
@@ -267,13 +267,7 @@
        "invalido": true
       }
      ],
-     "resultado_planilha": {
-      "valor": null,
-      "texto": "#DIV/0!",
-      "formula": true,
-      "celula": "H36",
-      "tipo": "erro"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.1,
@@ -358,13 +352,7 @@
        "invalido": true
       }
      ],
-     "resultado_planilha": {
-      "valor": null,
-      "texto": "#DIV/0!",
-      "formula": true,
-      "celula": "H43",
-      "tipo": "erro"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.1,
@@ -456,13 +444,7 @@
        "invalido": true
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": true,
-      "celula": "H52",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.35,
@@ -684,6 +666,13 @@
      "tipo": "periodo_invalido",
      "mensagem": "Período inexistente no calendário SUS: '4º Qua-2025'.",
      "indicador": 4
+    },
+    {
+     "aba": "PA- MACRO CENTRO SUL",
+     "celula": "H52",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 4
     }
    ]
   },
@@ -759,13 +748,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": null,
-      "texto": "#DIV/0!",
-      "formula": true,
-      "celula": "G24",
-      "tipo": "erro"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.3,
@@ -851,13 +834,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G33",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.2,
@@ -943,13 +920,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G42",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.2,
@@ -1028,13 +999,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G51",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.1,
@@ -1120,13 +1085,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G60",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.95,
@@ -1212,13 +1171,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G70",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 7.0,
@@ -1297,13 +1250,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G78",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 50.0,
@@ -1389,13 +1336,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G88",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.1,
@@ -1474,13 +1415,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G97",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.3,
@@ -1566,13 +1501,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G107",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.1,
@@ -1651,13 +1580,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G116",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.85,
@@ -1727,6 +1650,76 @@
      "tipo": "erro_excel",
      "mensagem": "Resultado consolidado com #DIV/0!.",
      "indicador": 1
+    },
+    {
+     "aba": "PA- MACRO CENTRO",
+     "celula": "G33",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 2
+    },
+    {
+     "aba": "PA- MACRO CENTRO",
+     "celula": "G42",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 3
+    },
+    {
+     "aba": "PA- MACRO CENTRO",
+     "celula": "G51",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 4
+    },
+    {
+     "aba": "PA- MACRO CENTRO",
+     "celula": "G60",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 5
+    },
+    {
+     "aba": "PA- MACRO CENTRO",
+     "celula": "G70",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 6
+    },
+    {
+     "aba": "PA- MACRO CENTRO",
+     "celula": "G78",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 7
+    },
+    {
+     "aba": "PA- MACRO CENTRO",
+     "celula": "G88",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 8
+    },
+    {
+     "aba": "PA- MACRO CENTRO",
+     "celula": "G97",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 9
+    },
+    {
+     "aba": "PA- MACRO CENTRO",
+     "celula": "G107",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 10
+    },
+    {
+     "aba": "PA- MACRO CENTRO",
+     "celula": "G116",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 11
     }
    ]
   },
@@ -1890,7 +1883,7 @@
      "resultado_planilha": {
       "valor": 0.26666666666666666,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G30",
       "tipo": "numero"
      },
@@ -1972,13 +1965,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G38",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.15,
@@ -2057,13 +2044,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G47",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.25,
@@ -2142,13 +2123,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G55",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.25,
@@ -2234,13 +2209,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G65",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.25,
@@ -2319,13 +2288,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G73",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.27,
@@ -2371,9 +2334,44 @@
    "avisos": [
     {
      "aba": "PA- MACRO EXTREMO SUL",
+     "celula": "G38",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 3
+    },
+    {
+     "aba": "PA- MACRO EXTREMO SUL",
+     "celula": "G47",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 4
+    },
+    {
+     "aba": "PA- MACRO EXTREMO SUL",
+     "celula": "G55",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 5
+    },
+    {
+     "aba": "PA- MACRO EXTREMO SUL",
+     "celula": "G65",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 6
+    },
+    {
+     "aba": "PA- MACRO EXTREMO SUL",
      "celula": "I78",
      "tipo": "relato_sem_acao",
      "mensagem": "Relato sem descrição da ação na mesma linha.",
+     "indicador": 7
+    },
+    {
+     "aba": "PA- MACRO EXTREMO SUL",
+     "celula": "G73",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
      "indicador": 7
     }
    ]
@@ -2453,7 +2451,7 @@
      "resultado_planilha": {
       "valor": 32.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G25",
       "tipo": "numero"
      },
@@ -2531,7 +2529,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G32",
       "tipo": "numero"
      },
@@ -2627,13 +2625,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G42",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 2.0,
@@ -2714,13 +2706,7 @@
        "recorte": "Araçuaí"
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G52",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.85,
@@ -2802,7 +2788,7 @@
      "resultado_planilha": {
       "valor": 32.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G60",
       "tipo": "numero"
      },
@@ -2884,13 +2870,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G69",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.7,
@@ -2979,7 +2959,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G78",
       "tipo": "numero"
      },
@@ -3032,6 +3012,13 @@
     },
     {
      "aba": "PA- MACRO JEQUITINHONA",
+     "celula": "G42",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 3
+    },
+    {
+     "aba": "PA- MACRO JEQUITINHONA",
      "celula": "D51",
      "tipo": "periodo_por_recorte",
      "mensagem": "Coluna por recorte territorial '1º Qua- DTNA'.",
@@ -3042,6 +3029,13 @@
      "celula": "E51",
      "tipo": "periodo_por_recorte",
      "mensagem": "Coluna por recorte territorial '1ºQua-Araçuaí'.",
+     "indicador": 4
+    },
+    {
+     "aba": "PA- MACRO JEQUITINHONA",
+     "celula": "G52",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
      "indicador": 4
     },
     {
@@ -3057,6 +3051,13 @@
      "tipo": "sem_valor_referencia",
      "mensagem": "Valor de referência ausente ou 'n/a' (n/a).",
      "indicador": 5
+    },
+    {
+     "aba": "PA- MACRO JEQUITINHONA",
+     "celula": "G69",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 6
     }
    ]
   },
@@ -3788,7 +3789,7 @@
      "resultado_planilha": {
       "valor": null,
       "texto": "#VALUE!",
-      "formula": false,
+      "formula": true,
       "celula": "G99",
       "tipo": "erro"
      },
@@ -4582,7 +4583,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G24",
       "tipo": "numero"
      },
@@ -4681,7 +4682,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G34",
       "tipo": "numero"
      },
@@ -4770,13 +4771,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G43",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.6,
@@ -4855,13 +4850,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G52",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.3,
@@ -4943,7 +4932,7 @@
      "resultado_planilha": {
       "valor": 0.264,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G60",
       "tipo": "numero"
      },
@@ -5032,13 +5021,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G70",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.65,
@@ -5112,9 +5095,30 @@
    "avisos": [
     {
      "aba": "PA- MACRO LESTE DO SUL",
+     "celula": "G43",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 3
+    },
+    {
+     "aba": "PA- MACRO LESTE DO SUL",
+     "celula": "G52",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 4
+    },
+    {
+     "aba": "PA- MACRO LESTE DO SUL",
      "celula": "I78",
      "tipo": "relato_sem_acao",
      "mensagem": "Relato sem descrição da ação na mesma linha.",
+     "indicador": 6
+    },
+    {
+     "aba": "PA- MACRO LESTE DO SUL",
+     "celula": "G70",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
      "indicador": 6
     },
     {
@@ -5201,7 +5205,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G25",
       "tipo": "numero"
      },
@@ -5286,7 +5290,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G33",
       "tipo": "numero"
      },
@@ -5368,13 +5372,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G41",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.03,
@@ -5463,7 +5461,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G51",
       "tipo": "numero"
      },
@@ -5548,7 +5546,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G59",
       "tipo": "numero"
      },
@@ -5623,13 +5621,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G67",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.0,
@@ -5704,7 +5696,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G74",
       "tipo": "numero"
      },
@@ -5782,7 +5774,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G82",
       "tipo": "numero"
      },
@@ -5867,7 +5859,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G91",
       "tipo": "numero"
      },
@@ -5949,13 +5941,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G100",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.0,
@@ -6007,6 +5993,13 @@
     },
     {
      "aba": "PA- MACRO NORDESTE",
+     "celula": "G41",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 3
+    },
+    {
+     "aba": "PA- MACRO NORDESTE",
      "celula": "H50",
      "tipo": "ano_divergente",
      "mensagem": "Cabeçalho 'Meta total para 2025.' em planilha do ciclo 2026.",
@@ -6024,6 +6017,13 @@
      "celula": "H66",
      "tipo": "ano_divergente",
      "mensagem": "Cabeçalho 'Meta total para 2025.' em planilha do ciclo 2026.",
+     "indicador": 6
+    },
+    {
+     "aba": "PA- MACRO NORDESTE",
+     "celula": "G67",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
      "indicador": 6
     },
     {
@@ -6073,6 +6073,13 @@
      "celula": "H99",
      "tipo": "ano_divergente",
      "mensagem": "Cabeçalho 'Meta total para 2025.' em planilha do ciclo 2026.",
+     "indicador": 10
+    },
+    {
+     "aba": "PA- MACRO NORDESTE",
+     "celula": "G100",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
      "indicador": 10
     }
    ]
@@ -6148,7 +6155,7 @@
      "resultado_planilha": {
       "valor": -0.016499999999999997,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G23",
       "tipo": "numero"
      },
@@ -6254,7 +6261,7 @@
      "resultado_planilha": {
       "valor": 0.17300000000000001,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G34",
       "tipo": "numero"
      },
@@ -6360,7 +6367,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G45",
       "tipo": "numero"
      },
@@ -6480,7 +6487,7 @@
      "resultado_planilha": {
       "valor": 0.1295666666666667,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G59",
       "tipo": "numero"
      },
@@ -6615,13 +6622,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G25",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.01,
@@ -6703,7 +6704,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G33",
       "tipo": "numero"
      },
@@ -6788,7 +6789,7 @@
      "resultado_planilha": {
       "valor": 0.9500000000000001,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G41",
       "tipo": "numero"
      },
@@ -6873,7 +6874,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G50",
       "tipo": "numero"
      },
@@ -6958,7 +6959,7 @@
      "resultado_planilha": {
       "valor": 1.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G58",
       "tipo": "numero"
      },
@@ -7125,13 +7126,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G75",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.02,
@@ -7213,7 +7208,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G84",
       "tipo": "numero"
      },
@@ -7298,7 +7293,7 @@
      "resultado_planilha": {
       "valor": 1.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G93",
       "tipo": "numero"
      },
@@ -7380,13 +7375,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G102",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.0,
@@ -7468,7 +7457,7 @@
      "resultado_planilha": {
       "valor": 0.6666666666666666,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G111",
       "tipo": "numero"
      },
@@ -7553,7 +7542,7 @@
      "resultado_planilha": {
       "valor": 1.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G119",
       "tipo": "numero"
      },
@@ -7594,7 +7583,29 @@
     ]
    },
    "nao_mapeado": [],
-   "avisos": []
+   "avisos": [
+    {
+     "aba": "PA- MACRO NORTE",
+     "celula": "G25",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 1
+    },
+    {
+     "aba": "PA- MACRO NORTE",
+     "celula": "G75",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 7
+    },
+    {
+     "aba": "PA- MACRO NORTE",
+     "celula": "G102",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 10
+    }
+   ]
   },
   {
    "aba": "PA- MACRO OESTE",
@@ -7668,13 +7679,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G24",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.5,
@@ -7749,7 +7754,7 @@
      "resultado_planilha": {
       "valor": 15.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G31",
       "tipo": "numero"
      },
@@ -7834,7 +7839,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G39",
       "tipo": "numero"
      },
@@ -7987,13 +7992,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G54",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 2.0,
@@ -8065,13 +8064,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G62",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 10.0,
@@ -8150,13 +8143,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G70",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.01,
@@ -8228,13 +8215,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G78",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.0,
@@ -8313,13 +8294,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G87",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.65,
@@ -8398,13 +8373,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G96",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 1.0,
@@ -8483,13 +8452,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G105",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.0,
@@ -8536,7 +8499,64 @@
      "texto": "Fórmula: Número de microrregiões com cobertura da AAE"
     }
    ],
-   "avisos": []
+   "avisos": [
+    {
+     "aba": "PA- MACRO OESTE",
+     "celula": "G24",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 1
+    },
+    {
+     "aba": "PA- MACRO OESTE",
+     "celula": "G54",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 5
+    },
+    {
+     "aba": "PA- MACRO OESTE",
+     "celula": "G62",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 6
+    },
+    {
+     "aba": "PA- MACRO OESTE",
+     "celula": "G70",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 7
+    },
+    {
+     "aba": "PA- MACRO OESTE",
+     "celula": "G78",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 8
+    },
+    {
+     "aba": "PA- MACRO OESTE",
+     "celula": "G87",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 9
+    },
+    {
+     "aba": "PA- MACRO OESTE",
+     "celula": "G96",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 10
+    },
+    {
+     "aba": "PA- MACRO OESTE",
+     "celula": "G105",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 11
+    }
+   ]
   },
   {
    "aba": "PA- MACRO SUDOESTE",
@@ -8610,13 +8630,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": null,
-      "texto": "#DIV/0!",
-      "formula": true,
-      "celula": "G24",
-      "tipo": "erro"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.85,
@@ -8695,13 +8709,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": null,
-      "texto": "#DIV/0!",
-      "formula": true,
-      "celula": "G32",
-      "tipo": "erro"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.02,
@@ -8780,13 +8788,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G40",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.4,
@@ -8858,13 +8860,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G48",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.02,
@@ -8950,13 +8946,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G57",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.25,
@@ -9035,13 +9025,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G66",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.02,
@@ -9107,6 +9091,34 @@
      "tipo": "erro_excel",
      "mensagem": "Resultado consolidado com #DIV/0!.",
      "indicador": 2
+    },
+    {
+     "aba": "PA- MACRO SUDOESTE",
+     "celula": "G40",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 3
+    },
+    {
+     "aba": "PA- MACRO SUDOESTE",
+     "celula": "G48",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 4
+    },
+    {
+     "aba": "PA- MACRO SUDOESTE",
+     "celula": "G57",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 5
+    },
+    {
+     "aba": "PA- MACRO SUDOESTE",
+     "celula": "G66",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 6
     }
    ]
   },
@@ -9185,7 +9197,7 @@
      "resultado_planilha": {
       "valor": 13.92,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G24",
       "tipo": "numero"
      },
@@ -9352,13 +9364,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G40",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.8,
@@ -9447,7 +9453,7 @@
      "resultado_planilha": {
       "valor": 0.02,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G50",
       "tipo": "numero"
      },
@@ -9529,13 +9535,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G58",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.3,
@@ -9617,7 +9617,7 @@
      "resultado_planilha": {
       "valor": 0.0033333333333333335,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G67",
       "tipo": "numero"
      },
@@ -9695,7 +9695,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G74",
       "tipo": "numero"
      },
@@ -9787,7 +9787,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G84",
       "tipo": "numero"
      },
@@ -9872,7 +9872,7 @@
      "resultado_planilha": {
       "valor": 0.6666666666666666,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G93",
       "tipo": "numero"
      },
@@ -9957,7 +9957,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G102",
       "tipo": "numero"
      },
@@ -10008,6 +10008,20 @@
    },
    "nao_mapeado": [],
    "avisos": [
+    {
+     "aba": "PA- MACRO SUDESTE",
+     "celula": "G40",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 3
+    },
+    {
+     "aba": "PA- MACRO SUDESTE",
+     "celula": "G58",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 5
+    },
     {
      "aba": "PA- MACRO SUDESTE",
      "celula": "I106",
@@ -10266,13 +10280,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": null,
-      "texto": "#DIV/0!",
-      "formula": true,
-      "celula": "G40",
-      "tipo": "erro"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.8,
@@ -10344,13 +10352,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": null,
-      "texto": "#DIV/0!",
-      "formula": true,
-      "celula": "G48",
-      "tipo": "erro"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.8,
@@ -10618,13 +10620,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G20",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.281,
@@ -10786,13 +10782,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G41",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.407,
@@ -10961,13 +10951,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G63",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.468,
@@ -11122,13 +11106,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G84",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.59,
@@ -11262,13 +11240,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G101",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.349,
@@ -11361,27 +11333,6 @@
        "relato": null,
        "realizada_planilha": false,
        "responsavel": null
-      },
-      {
-       "descricao": "Tabela 3 - Distribuição percentual dos casos de câncer segundo intervalo acima de 60 dias entre o diagnóstico e o primeiro tratamento oncológico, Macrorregião de Saúde Triângulo do Norte, RHC Minas Gerais, 2020-2024.",
-       "celula": "B117",
-       "relato": null,
-       "realizada_planilha": null,
-       "responsavel": null
-      },
-      {
-       "descricao": "% >60 dias",
-       "celula": "B118",
-       "relato": "2020 2021 2022 2023 2024 2025 2026 2027 Total",
-       "realizada_planilha": null,
-       "responsavel": null
-      },
-      {
-       "descricao": "Total Geral",
-       "celula": "B119",
-       "relato": "0.551 0.574 0.609 0.57 0.586 0.567 0.578",
-       "realizada_planilha": null,
-       "responsavel": null
       }
      ],
      "relatos_sem_acao": [],
@@ -11451,13 +11402,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G123",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.346,
@@ -11557,27 +11502,6 @@
        "relato": null,
        "realizada_planilha": false,
        "responsavel": null
-      },
-      {
-       "descricao": "Tabela 2 – Estado da doença ao final do Primeiro Tratamento do tumor, por macrorregião de saúde – Minas Gerais, 2024",
-       "celula": "B140",
-       "relato": null,
-       "realizada_planilha": null,
-       "responsavel": null
-      },
-      {
-       "descricao": "Estado da Doença",
-       "celula": "B141",
-       "relato": "2020 2021 2022 2023 2024 2025 2026 2027 Total",
-       "realizada_planilha": null,
-       "responsavel": null
-      },
-      {
-       "descricao": "Total geral do estado da doença ao final do Primeiro Tratamento do tumor",
-       "celula": "B142",
-       "relato": "1 1 1 1 1 1 1",
-       "realizada_planilha": null,
-       "responsavel": null
       }
      ],
      "relatos_sem_acao": [],
@@ -11634,13 +11558,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G146",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.273,
@@ -11681,15 +11599,181 @@
     {
      "celula": "B14",
      "texto": "Solicitação dados REDE DE ONCOLOGIA - MACRO TRIÂNGULO DO NORTE"
+    },
+    {
+     "celula": "B117",
+     "texto": "Tabela 3 - Distribuição percentual dos casos de câncer segundo intervalo acima de 60 dias entre o diagnóstico e o primeiro tratamento oncológico, Macrorregião de Saúde Triângulo do Norte, RHC Minas Gerais, 2020-2024."
+    },
+    {
+     "celula": "B118",
+     "texto": "% >60 dias"
+    },
+    {
+     "celula": "C118",
+     "texto": "2020"
+    },
+    {
+     "celula": "D118",
+     "texto": "2021"
+    },
+    {
+     "celula": "E118",
+     "texto": "2022"
+    },
+    {
+     "celula": "F118",
+     "texto": "2023"
+    },
+    {
+     "celula": "G118",
+     "texto": "2024"
+    },
+    {
+     "celula": "H118",
+     "texto": "2025"
+    },
+    {
+     "celula": "I118",
+     "texto": "2026"
+    },
+    {
+     "celula": "J118",
+     "texto": "2027"
+    },
+    {
+     "celula": "K118",
+     "texto": "Total"
+    },
+    {
+     "celula": "B119",
+     "texto": "Total Geral"
+    },
+    {
+     "celula": "C119",
+     "texto": "0.551"
+    },
+    {
+     "celula": "D119",
+     "texto": "0.574"
+    },
+    {
+     "celula": "E119",
+     "texto": "0.609"
+    },
+    {
+     "celula": "F119",
+     "texto": "0.57"
+    },
+    {
+     "celula": "G119",
+     "texto": "0.586"
+    },
+    {
+     "celula": "H119",
+     "texto": "0.567"
+    },
+    {
+     "celula": "K119",
+     "texto": "0.578"
+    },
+    {
+     "celula": "B140",
+     "texto": "Tabela 2 – Estado da doença ao final do Primeiro Tratamento do tumor, por macrorregião de saúde – Minas Gerais, 2024"
+    },
+    {
+     "celula": "B141",
+     "texto": "Estado da Doença"
+    },
+    {
+     "celula": "C141",
+     "texto": "2020"
+    },
+    {
+     "celula": "D141",
+     "texto": "2021"
+    },
+    {
+     "celula": "E141",
+     "texto": "2022"
+    },
+    {
+     "celula": "F141",
+     "texto": "2023"
+    },
+    {
+     "celula": "G141",
+     "texto": "2024"
+    },
+    {
+     "celula": "H141",
+     "texto": "2025"
+    },
+    {
+     "celula": "I141",
+     "texto": "2026"
+    },
+    {
+     "celula": "J141",
+     "texto": "2027"
+    },
+    {
+     "celula": "K141",
+     "texto": "Total"
+    },
+    {
+     "celula": "B142",
+     "texto": "Total geral do estado da doença ao final do Primeiro Tratamento do tumor"
+    },
+    {
+     "celula": "C142",
+     "texto": "1"
+    },
+    {
+     "celula": "D142",
+     "texto": "1"
+    },
+    {
+     "celula": "E142",
+     "texto": "1"
+    },
+    {
+     "celula": "F142",
+     "texto": "1"
+    },
+    {
+     "celula": "G142",
+     "texto": "1"
+    },
+    {
+     "celula": "H142",
+     "texto": "1"
+    },
+    {
+     "celula": "K142",
+     "texto": "1"
     }
    ],
    "avisos": [
+    {
+     "aba": "PA- TRIÂNGULO DO NORTE",
+     "celula": "G20",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 1
+    },
     {
      "aba": "PA- TRIÂNGULO DO NORTE",
      "celula": "B17",
      "tipo": "periodicidade_conflitante",
      "mensagem": "Periodicidade 'Anual' e texto 'Monitaremanto Quadrimestral'.",
      "indicador": 1
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO NORTE",
+     "celula": "G41",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 2
     },
     {
      "aba": "PA- TRIÂNGULO DO NORTE",
@@ -11700,6 +11784,13 @@
     },
     {
      "aba": "PA- TRIÂNGULO DO NORTE",
+     "celula": "G63",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 3
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO NORTE",
      "celula": "B60",
      "tipo": "periodicidade_conflitante",
      "mensagem": "Periodicidade 'Quadrimestral' e texto 'Monitaremanto anual'.",
@@ -11707,6 +11798,13 @@
     },
     {
      "aba": "PA- TRIÂNGULO DO NORTE",
+     "celula": "G84",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 4
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO NORTE",
      "celula": "B81",
      "tipo": "periodicidade_conflitante",
      "mensagem": "Periodicidade 'Quadrimestral' e texto 'Monitaremanto anual'.",
@@ -11718,6 +11816,20 @@
      "tipo": "objetivo_inexistente",
      "mensagem": "Bloco aponta para Objetivo 2, que não está no topo.",
      "indicador": 4
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO NORTE",
+     "celula": "B117",
+     "tipo": "tabela_entre_acoes",
+     "mensagem": "Tabela auxiliar abaixo das ações; não importada como ação.",
+     "indicador": 5
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO NORTE",
+     "celula": "G101",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 5
     },
     {
      "aba": "PA- TRIÂNGULO DO NORTE",
@@ -11735,6 +11847,20 @@
     },
     {
      "aba": "PA- TRIÂNGULO DO NORTE",
+     "celula": "B140",
+     "tipo": "tabela_entre_acoes",
+     "mensagem": "Tabela auxiliar abaixo das ações; não importada como ação.",
+     "indicador": 6
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO NORTE",
+     "celula": "G123",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 6
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO NORTE",
      "celula": "B120",
      "tipo": "periodicidade_conflitante",
      "mensagem": "Periodicidade 'Quadrimestral' e texto 'Monitaremanto anual'.",
@@ -11746,6 +11872,13 @@
      "tipo": "objetivo_inexistente",
      "mensagem": "Bloco aponta para Objetivo 2, que não está no topo.",
      "indicador": 6
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO NORTE",
+     "celula": "G146",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 7
     },
     {
      "aba": "PA- TRIÂNGULO DO NORTE",
@@ -11835,13 +11968,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G25",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.0445,
@@ -11920,13 +12047,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G33",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.45,
@@ -12012,13 +12133,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G42",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.4,
@@ -12097,13 +12212,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G51",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.2,
@@ -12182,13 +12291,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G59",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.0,
@@ -12267,13 +12370,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G68",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.5,
@@ -12352,13 +12449,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G76",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.1,
@@ -12437,13 +12528,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G85",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.8,
@@ -12481,7 +12566,64 @@
     ]
    },
    "nao_mapeado": [],
-   "avisos": []
+   "avisos": [
+    {
+     "aba": "PA- TRIÂNGULO DO SUL",
+     "celula": "G25",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 1
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO SUL",
+     "celula": "G33",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 2
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO SUL",
+     "celula": "G42",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 3
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO SUL",
+     "celula": "G51",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 4
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO SUL",
+     "celula": "G59",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 5
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO SUL",
+     "celula": "G68",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 6
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO SUL",
+     "celula": "G76",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 7
+    },
+    {
+     "aba": "PA- TRIÂNGULO DO SUL",
+     "celula": "G85",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 8
+    }
+   ]
   },
   {
    "aba": "PA- VALE DO AÇO",
@@ -12555,13 +12697,7 @@
        "recorte": null
       }
      ],
-     "resultado_planilha": {
-      "valor": 0.0,
-      "texto": null,
-      "formula": false,
-      "celula": "G25",
-      "tipo": "numero"
-     },
+     "resultado_planilha": null,
      "meta_ano": {
       "ano": 2026,
       "valor": 0.08,
@@ -12643,7 +12779,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G33",
       "tipo": "numero"
      },
@@ -12735,7 +12871,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G42",
       "tipo": "numero"
      },
@@ -12820,7 +12956,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G51",
       "tipo": "numero"
      },
@@ -12905,7 +13041,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G59",
       "tipo": "numero"
      },
@@ -12990,7 +13126,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G68",
       "tipo": "numero"
      },
@@ -13075,7 +13211,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G76",
       "tipo": "numero"
      },
@@ -13160,7 +13296,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G85",
       "tipo": "numero"
      },
@@ -13245,7 +13381,7 @@
      "resultado_planilha": {
       "valor": 0.0,
       "texto": null,
-      "formula": false,
+      "formula": true,
       "celula": "G93",
       "tipo": "numero"
      },
@@ -13286,7 +13422,15 @@
     ]
    },
    "nao_mapeado": [],
-   "avisos": []
+   "avisos": [
+    {
+     "aba": "PA- VALE DO AÇO",
+     "celula": "G25",
+     "tipo": "consolidado_sem_periodos",
+     "mensagem": "Coluna de resultado ignorada: nenhum período informado.",
+     "indicador": 1
+    }
+   ]
   }
  ],
  "abas_ignoradas": [

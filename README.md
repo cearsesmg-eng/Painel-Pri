@@ -27,6 +27,11 @@ python3 gerar_carga_sql.py ../dados/base.json ../supabase/carga_inicial.sql
 cp ../dados/base.json ../dados/mapa.json ../dados/inconsistencias.json ../web/src/dados/
 ```
 
+`dados/decisoes_cear.json` guarda decisões da CEAR por registro. Prevalece sobre a leitura da planilha.
+
+Corrigir um ciclo já carregado: `python3 gerar_correcao_sql.py <base_antes.json> <base_depois.json> <ano> <pasta>`. Ver `supabase/correcao-2026-12/`.
+Testes: `python3 -m unittest test_correcoes` em `importador/` e `npm test` em `web/`.
+
 `normalizar.py`, `gerar_mapa.py` e `gerar_carga_sql.py` rodam sem `-I`, pois importam módulos da própria pasta.
 Dependências: `openpyxl`, `shapely`.
 

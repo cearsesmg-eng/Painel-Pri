@@ -1,5 +1,7 @@
 """Gera a base normalizada do Painel do PRI a partir das saídas do importador.
 
+Decisões da CEAR por registro: decisoes_cear.json, na pasta de saída (dados/). Prevalecem sobre a leitura da planilha.
+
 Uso: python3 normalizar.py <territorio.json> <ciclos.json> <saida_base.json> <saida_inconsistencias.csv> bruto_2025.json bruto_2026.json [...]
 
 - ciclos.json: [{"ano": 2025, "situacao": "fechado", "periodos_cobertos": ["Q3"]}, ...]
@@ -8,8 +10,8 @@ Uso: python3 normalizar.py <territorio.json> <ciclos.json> <saida_base.json> <sa
 - Identidade: macro (Código Macro) + nº do objetivo + nº do indicador; ação pelo texto
   normalizado dentro do indicador (semelhança >= 0,90).
 """
-import sys, json, csv, re, difflib, unicodedata
-from pri_importador import NOMES_MACRO, chave
+import os, sys, json, csv, re, difflib, unicodedata
+from pri_importador import ANO_REGRAS_2026, NOMES_MACRO, chave
 
 LINHAS = {
     3101: "Hipertensão e diabetes", 3102: "Oncologia", 3103: None, 3104: "Cardiovascular",
@@ -95,7 +97,11 @@ def periodicidade(txt):
     return None
 
 
-def main(p_terr, p_ciclos, p_out, p_csv, brutos):
+def main(p_terr, p_ciclos, p_out, p_csv, brutos, decisoes=None):
+    if decisoes is None:
+        p_dec = os.path.join(os.path.dirname(p_out), "decisoes_cear.json")
+        decisoes = json.load(open(p_dec)) if os.path.exists(p_dec) else {}
+    dec_acao = {(d["codigo_macro"], d["ano"], d["celula"]): d for d in decisoes.get("acoes", [])}
     terr = json.load(open(p_terr))
     ciclos = {c["ano"]: c for c in json.load(open(p_ciclos))}
     incons = []
@@ -253,7 +259,12 @@ def main(p_terr, p_ciclos, p_out, p_csv, brutos):
                         A = {"id": f"{I['id']}-A{len(cand) + 1}", "indicador_id": I["id"], "ordem": ordem_a,
                              "descricao": a["descricao"], "responsavel": a["responsavel"]}
                         acoes.append(A)
-                    sit, origem = situacao_acao(a, cic)
+                    sit, origem = situacao_acao(a, cic, mc)
+                    dec = dec_acao.pop((mc, ano, a["celula"]), None)
+                    if dec:
+                        sit, origem = dec["situacao"], "decisao_cear"
+                    if origem == "relato_a_conferir":
+                        inc(ano, mc, "relato_a_conferir", a["celula"], f"Indicador {num}: há relato e o Checklist está desmarcado; situação a definir pela CEAR.", "validar", p["aba"])
                     if origem == "inferida_relato_exclusao":
                         inc(ano, mc, "exclusao_inferida", a["celula"], f"Indicador {num}: relato indica remoção a pedido da área; classificada como Excluída a pedido da área (decisão de 17/12/2026).", "informativo", p["aba"])
                     if origem == "relato_indica_apuracao_futura":
@@ -288,6 +299,13 @@ def main(p_terr, p_ciclos, p_out, p_csv, brutos):
             if a0 in tem and a1 not in tem and a1 in I["anos"]:
                 inc(a1, A["indicador_id"] and I["codigo_macro"], "acao_ausente_no_ciclo", None,
                     f"Ação '{A['descricao'][:70]}' (indicador {I['numero']}) existe em {a0} e não aparece em {a1}. Regra: 'Excluída a pedido da área' — confirmar.", "validar")
+    # decisões da CEAR sobre indicadores
+    if dec_acao:
+        raise SystemExit(f"Decisão da CEAR sem ação correspondente na planilha: {sorted(dec_acao)}")
+    por_id = {I["id"]: I for I in indicadores}
+    for d in decisoes.get("unidades", []):
+        por_id[d["indicador_id"]].update(unidade=d["unidade"], unidade_origem="cear")
+    indicador_ciclo = [{k: d[k] for k in ("indicador_id", "ano", "situacao", "nota")} for d in decisoes.get("indicadores", []) if por_id[d["indicador_id"]]]
     # indicadores sem fonte/fórmula/unidade
     for I in indicadores:
         if I["unidade_origem"] in ("ausente", "inferida"):
@@ -311,7 +329,7 @@ def main(p_terr, p_ciclos, p_out, p_csv, brutos):
         "ciclos": [ciclos[a] for a in anos],
         "macros": macros, "micros": terr["micros"], "municipios": terr["municipios"], "urs": terr["urs"],
         "planos": planos, "objetivos": objetivos, "indicadores": indicadores, "metas": metas,
-        "medicoes": medicoes, "acoes": acoes, "acao_ciclo": acao_ciclo, "relatos_sem_acao": relatos_orfaos,
+        "medicoes": medicoes, "indicador_ciclo": indicador_ciclo, "acoes": acoes, "acao_ciclo": acao_ciclo, "relatos_sem_acao": relatos_orfaos,
         "nao_mapeado": nao_mapeado,
     }
     json.dump(base, open(p_out, "w"), ensure_ascii=False, indent=0, default=str)
@@ -323,17 +341,36 @@ def main(p_terr, p_ciclos, p_out, p_csv, brutos):
     return base, incons
 
 
-def situacao_acao(a, cic):
+# Regras por macrorregião (Código Macro), do ciclo 2026 em diante. Feedback da CEAR, 28/12/2026.
+RELATO_ANTES_DO_CHECKLIST = {3113}      # Triângulo do Norte
+EM_BRANCO_NAO_INICIADA = {3108}         # Norte
+RE_NEGATIVO = re.compile(r"^\W*(ainda n[aã]o|n[aã]o)\b", re.I)
+
+
+def situacao_acao(a, cic, macro=None):
+    """Situação da ação no ciclo e a origem da classificação."""
     r = a["realizada_planilha"]
     rel = a["relato"] or ""
-    if r is True:
+    novas = cic["ano"] >= ANO_REGRAS_2026
+    relato_primeiro = novas and macro in RELATO_ANTES_DO_CHECKLIST
+    if r is True and not relato_primeiro:
         return "realizada", "checklist"
+    if r is True and not rel:
+        return "em_apuracao", "checklist_sem_relato"
     if rel and RE_EXCLUSAO.search(rel) and re.search(r"(?i)(solicit|pedid|a pedido)", rel):
+        return "excluida", "inferida_relato_exclusao"
+    if novas and re.match(r"(?i)\s*excluir indicador\b", rel):
         return "excluida", "inferida_relato_exclusao"
     if rel and RE_FUTURO.search(rel):
         return "em_apuracao", "relato_indica_apuracao_futura"
+    if rel and relato_primeiro:
+        if RE_NEGATIVO.search(rel):
+            return "nao_realizada", "relato"
+        return ("realizada", "relato_e_checklist") if r is True else ("em_apuracao", "relato_a_conferir")
     if r is False and rel:
         return "nao_realizada", "checklist_e_relato"
+    if novas and macro in EM_BRANCO_NAO_INICIADA and not rel:
+        return "nao_realizada", "em_branco_nao_iniciada"
     # sem resposta: ciclo aberto -> em apuração; fechado -> não apurado (fora do %)
     if cic["situacao"] == "aberto":
         return "em_apuracao", "sem_resposta"

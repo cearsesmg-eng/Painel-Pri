@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { useApp, MapaMacro, GraficoSerie, TabelaPeriodos, SitInd } from '../componentes'
-import { contar, formatarData, formatarNumero, formatarPct, formatarValor, NOME_PERIODO, NOME_PERIODO_LONGO, nomeIndicador, ROTULO_ACAO, situacaoIndicador, situacoesMacro } from '../calc'
+import { avisoAcao, contar, formatarData, formatarNumero, formatarPct, formatarValor, NOME_PERIODO, NOME_PERIODO_LONGO, nomeIndicador, ROTULO_ACAO, situacaoIndicador, situacoesMacro } from '../calc'
 import { useCiclo, SeletorCiclo } from './Macro'
 import { ir } from '../componentes'
 
@@ -50,13 +50,13 @@ export default function Relatorio({ codigo, params }: { codigo: number; params: 
           <span className="caixa-titulo">Resumo do ciclo</span>
           <div style={{ marginTop: 10 }}>
             <div className="bloco-nao-quebrar" style={{ border: '2px solid #111', borderTopWidth: 6, padding: 12, borderRadius: 4, display: 'grid', gridTemplateColumns: 'auto 1fr 2fr', gap: 18, alignItems: 'center', marginBottom: 12 }}>
-              <b className="num" style={{ fontSize: 44 }}>{formatarPct(c.pct)}</b><div className="peq">das ações acompanhadas já foram realizadas</div>
-              <div className="peq" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 6 }}><span>Realizadas<br /><b>{c.realizada}</b></span><span>Acompanhadas<br /><b>{c.acompanhadas}</b></span><span>Em apuração<br /><b>{c.em_apuracao + c.nao_apurado}</b></span><span>Excluídas<br /><b>{c.excluida}</b></span></div>
+              <b className="num" style={{ fontSize: 44 }}>{formatarPct(c.pct)}</b><div className="peq">de execução das ações<br />Total: <b>{c.total}</b> ações</div>
+              <div className="peq" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(74px, 1fr))', gap: 6 }}><span>Executadas<br /><b>{c.realizada}</b></span><span>Em andamento<br /><b>{c.em_andamento}</b></span><span>Não iniciadas<br /><b>{c.nao_realizada}</b></span>{c.em_apuracao > 0 && <span>Em apuração<br /><b>{c.em_apuracao}</b></span>}{c.nao_apurado > 0 && <span>Não apuradas<br /><b>{c.nao_apurado}</b></span>}{c.excluida > 0 && <span>Excluídas a pedido da área<br /><b>{c.excluida}</b></span>}</div>
             </div>
             <table className="tab"><thead><tr><th>Indicador</th><th className="n">Resultado</th><th className="n">Meta {ano}</th><th>Situação</th></tr></thead>
               <tbody>{inds.map(i => { const av = situacaoIndicador(ix, i, ano); return <tr key={i.id} className="bloco-nao-quebrar"><td><b>{i.numero}.</b> {nomeIndicador(i)}<br /><span className="peq suave">Objetivo {ix.b.objetivos.find(o => o.id === i.objetivo_id)?.numero}</span></td><td className="n">{av.valor !== null ? formatarValor(av.valor, i) : av.texto || '—'}</td><td className="n">{av.meta !== null ? formatarValor(av.meta, i) : av.metaTexto || '—'}</td><td><SitInd s={av.situacao} /></td></tr> })}</tbody></table>
           </div>
-          <p className="peq suave">Como ler: o percentual de execução conta só as ações realizadas e as ainda não realizadas. Ações em apuração ou excluídas a pedido da área aparecem no relatório, mas não entram na conta. "Resultado" é o valor mais recente apurado no ciclo.</p>
+          <p className="peq suave">Como ler: percentual de execução = executadas ÷ (executadas + em andamento + não iniciadas). Ações em apuração ou excluídas a pedido da área aparecem no relatório, mas não entram na conta. "Resultado" é o valor mais recente apurado no ciclo.</p>
         </section>
         {ix.objetivos(codigo).map(o => {
           const is = inds.filter(i => i.objetivo_id === o.id)
@@ -96,7 +96,7 @@ function QuadroIndicador({ indId, ano }: { indId: string; ano: number }) {
       <div style={{ padding: '0 12px 10px' }}>
         <span className="rotulo">Ações desenvolvidas</span>
         <table className="tab"><thead><tr><th style={{ width: '38%' }}>Ação</th><th>Relato da macrorregião</th><th style={{ width: 120 }}>Situação</th></tr></thead>
-          <tbody>{acoes.map(a => { const ac = ix.acaoCiclo(a.id, ano); return <tr key={a.id}><td><b>{a.descricao}</b></td><td className="peq">{ac?.relato || '—'}</td><td className="peq">{ac ? ROTULO_ACAO[ac.situacao] : '—'}</td></tr> })}
+          <tbody>{acoes.map(a => { const ac = ix.acaoCiclo(a.id, ano); return <tr key={a.id}><td><b>{a.descricao}</b></td><td className="peq">{ac?.relato || '—'}</td><td className="peq">{ac ? ROTULO_ACAO[ac.situacao] : '—'}{avisoAcao(ac?.situacao_origem) && <><br /><i>{avisoAcao(ac?.situacao_origem)}</i></>}</td></tr> })}
             {!acoes.length && <tr><td colSpan={3} className="suave">Nenhuma ação cadastrada.</td></tr>}</tbody></table>
       </div>
     </div>
