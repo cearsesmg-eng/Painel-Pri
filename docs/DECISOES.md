@@ -23,7 +23,7 @@ Valem do ciclo 2026 em diante. Os dados de 2025 não mudam. Decisões por regist
 8. **Tabelas auxiliares** abaixo das ações ("Tabela 2", "Tabela 3") não são importadas como ação.
 9. **Avanços**: a tela abre no ciclo mais recente. A soma de todos os ciclos continua disponível no seletor.
 
-## Regras adotadas na primeira versão (aguardam validação)
+## Regras adotadas na primeira versão (as regras do ciclo 2026 foram substituídas em 28/12/2026)
 
 1. Situação da ação (demais macros): checklist marcado = Realizada; desmarcado com relato = Ainda não realizada; sem dado = Em apuração (ciclo aberto) ou Não apurado (ciclo fechado, fora do %).
 2. % de execução = realizadas ÷ (realizadas + ainda não realizadas) × 100.
@@ -45,3 +45,10 @@ Valem do ciclo 2026 em diante. Os dados de 2025 não mudam. Decisões por regist
 9. Brasão oficial: arquivo não localizado. Não foi substituído por imagem genérica.
 10. Lista de usuários (CEAR e uma conta por URS).
 11. Endereços dos documentos oficiais (resoluções e deliberações) para a página "O que é o PRI" [CONFERIR].
+
+## Publicação da correção (28/12/2026)
+
+- Aprovada pela CEAR em 28/12/2026. Banco corrigido (145 registros) e site publicado no mesmo dia.
+- Conferência: tabelas do banco de produção iguais às do banco de teste; dados de 2025 sem alteração; 100 telas do site publicado iguais às da versão conferida.
+- Cópia anterior: esquema `copia_2026_feedback` no Supabase e ramo `backup` no GitHub.
+- Para desfazer: `supabase/correcao-2026-12/4_restaurar_se_necessario.sql` e publicação anterior na Vercel.
