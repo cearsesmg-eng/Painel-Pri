@@ -59,7 +59,9 @@ def main(p_antes, p_depois, ano, pasta):
     cont = collections.Counter((ac[x["acao_id"]], x["situacao"]) for x in d["acao_ciclo"] if x["ano"] == ano)
 
     copia = f"copia_{ano}_feedback"
-    tabelas = ["indicador", "meta", "medicao", "acao", "acao_ciclo", "alteracao"]
+    # todas as tabelas do painel, na ordem de 0001_estrutura.sql
+    tabelas = ["macrorregiao", "urs", "urs_macro", "microrregiao", "municipio", "ciclo", "plano", "objetivo", "indicador", "meta", "medicao",
+               "acao", "acao_ciclo", "perfil_usuario", "alteracao", "historico", "painel_atualizacao", "importacao", "inconsistencia"]
     sql1 = [f"-- 1. Cópia de segurança. Fica no próprio banco, no esquema {copia}, sem acesso pelo site.",
             "-- Se o esquema já existir, o comando falha e a cópia anterior é preservada.",
             "begin;", f"create schema {copia};", f"revoke all on schema {copia} from public;"]
@@ -101,8 +103,29 @@ def main(p_antes, p_depois, ano, pasta):
     extra += [f"insert into inconsistencia({', '.join(cols)}) values ({', '.join(q(v) for v in l)});" for l in sorted(idp - ia, key=chave)]
     pos = s.index("commit;")
     s[pos:pos] = extra
+    # restauração: devolve os dados do plano ao estado da cópia, mexendo só no que estiver diferente
+    igual = lambda t: f"not exists (select 1 from {copia}.{t} c where to_jsonb(c) = to_jsonb(x))"
+    r = ["-- 4. Restauração. Usar SOMENTE para desfazer a correção.",
+         f"-- Devolve indicadores, metas, resultados, ações e situações ao estado da cópia ({copia}).",
+         "-- Atenção: edições feitas pela equipe nessas tabelas depois da cópia também são desfeitas.",
+         "begin;", "select set_config('pri.importando', 'sim', true);", "select set_config('pri.justificativa', 'Restauração da cópia de segurança', true);",
+         "delete from indicador_ciclo;"]
+    r += [f"delete from {t} x where {igual(t)};" for t in ("acao_ciclo", "medicao", "meta")]
+    for t in ("indicador", "acao"):
+        cols = ["codigo_macro", "objetivo_id", "numero", "ordem", "nome", "nome_curto", "meta_texto", "unidade", "unidade_origem", "polaridade", "polaridade_origem",
+                "tipo_meta", "regra_alcance_validada", "periodicidade", "valor_referencia", "valor_referencia_texto", "ano_referencia", "fonte", "formula", "serie_externa", "ativo"] \
+            if t == "indicador" else ["indicador_id", "ordem", "descricao", "responsavel", "ativo"]
+        r += [f"update {t} x set {', '.join(f'{c} = c.{c}' for c in cols)} from {copia}.{t} c where c.id = x.id and to_jsonb(c) <> to_jsonb(x);",
+              f"insert into {t} select * from {copia}.{t} on conflict do nothing;"]
+    r += [f"insert into {t} select * from {copia}.{t} on conflict do nothing;" for t in ("meta", "medicao", "acao_ciclo")]
+    r += [f"delete from acao x where not exists (select 1 from {copia}.acao c where c.id = x.id);",
+          "do $conf$ begin"]
+    r += [f"  if exists (select to_jsonb(x) from {t} x except select to_jsonb(c) from {copia}.{t} c) or exists (select to_jsonb(c) from {copia}.{t} c except select to_jsonb(x) from {t} x) then raise exception 'Restauração incompleta em {t}, nada foi gravado.'; end if;"
+          for t in ("indicador", "meta", "medicao", "acao", "acao_ciclo")]
+    r += ["end $conf$;", "insert into painel_atualizacao(descricao) values ('Restauração da cópia de segurança');", "commit;"]
     os.makedirs(pasta, exist_ok=True)
     open(os.path.join(pasta, "1_copia_de_seguranca.sql"), "w").write("\n".join(sql1) + "\n")
+    open(os.path.join(pasta, "4_restaurar_se_necessario.sql"), "w").write("\n".join(r) + "\n")
     open(os.path.join(pasta, "3_dados.sql"), "w").write("\n".join(s) + "\n")
     print(len(cmds), "registros", collections.Counter((t, c.split()[0]) for t, _, c in cmds))
 

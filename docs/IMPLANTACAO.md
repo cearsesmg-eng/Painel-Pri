@@ -30,6 +30,8 @@ Todas as contas devem ser do setor, não pessoais.
    1. `supabase/correcao-2026-12/1_copia_de_seguranca.sql` (conferir se original e cópia têm a mesma quantidade)
    2. `supabase/correcao-2026-12/2_estrutura.sql`
    3. `supabase/correcao-2026-12/3_dados.sql` (se houver diferença, nada é gravado e a mensagem informa o registro)
+
+   Para desfazer: `supabase/correcao-2026-12/4_restaurar_se_necessario.sql` no banco e, na Vercel, voltar à publicação anterior (Deployments → Promote/Rollback).
 4. Em **Authentication → Sign In / Providers**:
    - desligar **Allow new users to sign up** (não há cadastro aberto);
    - manter **Email** ligado (login por link enviado ao e-mail).
