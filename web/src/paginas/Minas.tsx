@@ -17,8 +17,8 @@ export default function Minas() {
   const dados = useMemo(() => macros.map(m => {
     const c = contar(situacoesMacro(ix, m.codigo, ano))
     const sit: Record<string, number> = {}
-    for (const i of ix.indicadores(m.codigo)) { const s = situacaoIndicador(ix, i, ano, ate || undefined).situacao; sit[s] = (sit[s] || 0) + 1 }
-    return { m, c, sit, obj: ix.objetivos(m.codigo).length, ind: ix.indicadores(m.codigo).length }
+    for (const i of ix.indicadores(m.codigo, ano)) { const s = situacaoIndicador(ix, i, ano, ate || undefined).situacao; sit[s] = (sit[s] || 0) + 1 }
+    return { m, c, sit, obj: ix.objetivos(m.codigo).length, ind: ix.indicadores(m.codigo, ano).length }
   }), [macros, ix, ano, ate])
   const tot = contar(macros.flatMap(m => situacoesMacro(ix, m.codigo, ano)))
   const sitTot: Record<string, number> = {}

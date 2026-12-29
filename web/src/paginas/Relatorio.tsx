@@ -12,7 +12,7 @@ export default function Relatorio({ codigo, params }: { codigo: number; params: 
   const m = ix.macro(codigo)
   const ciclo = ix.ciclo.get(ano)!
   const c = contar(situacoesMacro(ix, codigo, ano))
-  const inds = ix.indicadores(codigo)
+  const inds = ix.indicadores(codigo, ano)
   useEffect(() => {
     const st = document.createElement('style')
     st.textContent = `@page { size: A4 portrait; margin: 14mm 13mm 18mm;

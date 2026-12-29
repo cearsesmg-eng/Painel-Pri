@@ -75,7 +75,7 @@ function CartaoMacro({ codigo, pos, aoFechar }: { codigo: number; pos: { left: n
   const m = ix.macro(codigo)
   const ano = ix.anoRecente
   const c = contar(situacoesMacro(ix, codigo, ano))
-  const inds = ix.indicadores(codigo)
+  const inds = ix.indicadores(codigo, ano)
   return (
     <div className="cartao-macro" style={pos} role="dialog" aria-label={`Macrorregião ${m.nome}`}>
       <div style={{ display: 'flex', justifyContent: 'space-between' }}><ChipLinha linha={m.linha_cuidado} /><button className="fechar" onClick={aoFechar} aria-label="Fechar">×</button></div>

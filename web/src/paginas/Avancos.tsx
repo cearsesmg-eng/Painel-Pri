@@ -9,7 +9,7 @@ export default function Avancos({ codigo }: { codigo: number }) {
   const { ix } = useApp()
   const [ano, setAno] = useState(ix.anoRecente)   // 0 = todos os ciclos
   const m = ix.macro(codigo)
-  const inds = ix.indicadores(codigo)
+  const inds = ix.indicadores(codigo, ano)
   const sitDe = (id: string) => (ano ? ix.acaoCiclo(id, ano)?.situacao ?? null : situacaoConsolidada(ix, id))
   const todas = inds.flatMap(i => ix.acoes(i.id).map(a => sitDe(a.id))).filter(Boolean) as SituacaoAcao[]
   const c = contar(todas)
@@ -62,7 +62,7 @@ export default function Avancos({ codigo }: { codigo: number }) {
           <div className="cartao" style={{ padding: 18 }}>
             <span className="caixa-titulo verde">⚑ E as metas?</span>
             <p className="peq suave">As ações levam tempo para mudar os indicadores. Veja a situação mais recente de cada indicador.</p>
-            {inds.map(i => <TrilhoMeta key={i.id} ind={i} ano={ano || ix.anoRecente} />)}
+            {ix.indicadores(codigo, ano || ix.anoRecente).map(i => <TrilhoMeta key={i.id} ind={i} ano={ano || ix.anoRecente} />)}
             <p className="peq suave" style={{ marginTop: 10 }}>○ resultado anterior · ● resultado mais recente · ⚑ meta do ano</p>
             <a href={`#/macro/${codigo}`}>Ver na aba Indicadores</a>
           </div>

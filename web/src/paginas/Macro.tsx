@@ -32,7 +32,7 @@ export default function Macro({ codigo, params }: { codigo: number; params: URLS
   const ciclo = ix.ciclo.get(ano)!
   const [aba, setAba] = useState<'ind' | 'acoes'>(params.get('aba') === 'acoes' ? 'acoes' : 'ind')
   const [modal, setModal] = useState<'trocar' | 'ler' | null>(null)
-  const inds = ix.indicadores(codigo)
+  const inds = ix.indicadores(codigo, ano)
   const objs = ix.objetivos(codigo)
   const c = contar(situacoesMacro(ix, codigo, ano))
   const semDados = c.realizada + c.em_andamento + c.nao_realizada + c.excluida === 0 && !inds.some(i => ix.acoes(i.id).some(a => avisoAcao(ix.acaoCiclo(a.id, ano)?.situacao_origem)))
@@ -135,7 +135,7 @@ function MunicipiosMacro({ codigo }: { codigo: number }) {
 
 function AbaIndicadores({ codigo, ano }: { codigo: number; ano: number }) {
   const { ix } = useApp()
-  const inds = ix.indicadores(codigo)
+  const inds = ix.indicadores(codigo, ano)
   const [sel, setSel] = useState<string | null>(null)
   const [ficha, setFicha] = useState(false)
   const ind = inds.find(i => i.id === sel) || inds[0]
@@ -193,7 +193,7 @@ function DetalheIndicador({ ind, ano, aoFicha, aoVoltar }: { ind: Indicador; ano
 export function FichaIndicador({ ind, ano }: { ind: Indicador; ano: number }) {
   const { ix } = useApp()
   const av = situacaoIndicador(ix, ind, ano)
-  const metas = ix.b.metas.filter(m => m.indicador_id === ind.id).sort((a, b) => a.ano - b.ano)
+  const metas = ix.b.metas.filter(m => m.indicador_id === ind.id && !ix.retirado(ind.id, m.ano)).sort((a, b) => a.ano - b.ano)
   const campo = (r: string, v: React.ReactNode, origem?: string | null) => <div style={{ borderBottom: '1px solid var(--linha)', padding: '8px 0' }}><div className="rotulo">{r}</div><div>{v || <i className="suave">{ACAD}</i>}{origem === 'inferida' && <span className="pilula ambar" style={{ marginLeft: 6 }}>inferida, a validar</span>}</div></div>
   return (
     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '0 26px' }}>
@@ -242,7 +242,7 @@ function AbaPlano({ codigo, ano }: { codigo: number; ano: number }) {
   const [selObj, setSelObj] = useState<string[]>([])
   const [selSit, setSelSit] = useState<SituacaoAcao | ''>('')
   const [selInd, setSelInd] = useState('')
-  const lista = useMemo(() => ix.indicadores(codigo).flatMap(i => ix.acoes(i.id).map(a => ({ a, ac: ix.acaoCiclo(a.id, ano), i }))), [ix, codigo, ano])
+  const lista = useMemo(() => ix.indicadores(codigo, ano).flatMap(i => ix.acoes(i.id).map(a => ({ a, ac: ix.acaoCiclo(a.id, ano), i }))), [ix, codigo, ano])
   const filtrada = lista.filter(x => (!selObj.length || selObj.includes(x.i.objetivo_id)) && (!selSit || x.ac?.situacao === selSit) && (!selInd || x.i.id === selInd))
   const alterna = (id: string) => setSelObj(s => (s.includes(id) ? s.filter(x => x !== id) : [...s, id]))
   const sits = ORDEM_ACAO.filter(s => ['realizada', 'em_andamento', 'nao_realizada'].includes(s) || lista.some(x => x.ac?.situacao === s))
@@ -256,7 +256,7 @@ function AbaPlano({ codigo, ano }: { codigo: number; ano: number }) {
         <button className={'tag' + (!selSit ? ' ativo' : '')} onClick={() => setSelSit('')}>Todas</button>
         {sits.map(s => <button key={s} className={'tag' + (selSit === s ? ' ativo' : '')} onClick={() => setSelSit(s)}>{ROTULO_ACAO[s]} ({lista.filter(x => x.ac?.situacao === s).length})</button>)}
         <select value={selInd} onChange={e => setSelInd(e.target.value)} style={{ border: '1.5px solid #c9d2db', borderRadius: 999, padding: '5px 12px', marginLeft: 'auto' }}>
-          <option value="">Todos os indicadores</option>{ix.indicadores(codigo).map(i => <option key={i.id} value={i.id}>Indicador {i.numero} · {nomeIndicador(i).slice(0, 60)}</option>)}
+          <option value="">Todos os indicadores</option>{ix.indicadores(codigo, ano).map(i => <option key={i.id} value={i.id}>Indicador {i.numero} · {nomeIndicador(i).slice(0, 60)}</option>)}
         </select>
       </div>
       <p className="peq suave">Ciclo {ano} · dados até o {rotuloDadosAte(ix.ciclo.get(ano))}. As planilhas registram a situação das ações por ciclo anual, não por quadrimestre. Clique numa ação para ler o relato.</p>

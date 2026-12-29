@@ -149,7 +149,7 @@ function EditarApuracao({ codigo, params, aoMudar, alts }: { codigo: number; par
       </section>
       {ix.objetivos(cod).map(o => <section key={o.id} className="secao">
         <span className="caixa-titulo">Objetivo {o.numero}</span> <span className="peq">{o.descricao}</span>
-        {ix.indicadores(cod).filter(i => i.objetivo_id === o.id).map(i => <EditarIndicador key={i.id + ano} ind={i} ano={ano} alts={alts} registrar={registrar} />)}
+        {ix.indicadores(cod, ano).filter(i => i.objetivo_id === o.id).map(i => <EditarIndicador key={i.id + ano} ind={i} ano={ano} alts={alts} registrar={registrar} />)}
       </section>)}
     </>
   )

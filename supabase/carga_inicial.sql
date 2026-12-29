@@ -1,4 +1,4 @@
--- Carga gerada por gerar_carga_sql.py em 2026-12-29T13:17:53
+-- Carga gerada por gerar_carga_sql.py em 2026-12-29T13:33:22
 begin;
 select set_config('pri.importando', 'sim', true);
 select set_config('pri.justificativa', 'Carga inicial: planilhas de apuração 2025 e 2026, Regionalização 2026, Prioridades Sanitárias', true);
@@ -2001,7 +2001,8 @@ on conflict (indicador_id, ano, periodo, recorte) do nothing;
 
 insert into indicador_ciclo (indicador_id, ano, situacao, nota) values
 ('3108-I11', 2026, 'sem_regra', 'Este indicador não se aplica mais, pela desmobilização da Central de Regulação na Macro Norte. Não foi excluído do plano.'),
-('3104-I3', 2026, 'excluida', 'Há pedido de exclusão deste indicador. O relato informa que não há política estadual que contemple a implantação.')
+('3104-I3', 2026, 'excluida', 'Há pedido de exclusão deste indicador. O relato informa que não há política estadual que contemple a implantação.'),
+('3102-I3', 2026, 'retirado', 'Indicador retirado do ciclo 2026. A planilha de 2026 registra a exclusão de todo o indicador.')
 on conflict do nothing;
 
 insert into acao (id, indicador_id, ordem, descricao, responsavel) values
