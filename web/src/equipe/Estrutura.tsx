@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useApp, Confirmar, Modal, CampoTexto } from './util'
-import { formatarValor, nomeIndicador, CORES_LINHA } from '../calc'
+import { formatarMeta, formatarValor, nomeIndicador, CORES_LINHA } from '../calc'
 import type { Indicador, Objetivo, Acao } from '../tipos'
 import type { Tabela } from '../dados/aplicar'
 
@@ -68,7 +68,7 @@ function BlocoIndicador({ ind, aoEditar, aoExcluir, aoAcao, aoExcluirAcao, grava
           <div className="peq suave">Unidade: {ind.unidade || '—'}{ind.unidade_origem === 'inferida' ? ' (inferida)' : ''} · Polaridade: {ind.polaridade || '—'}{ind.polaridade_origem === 'inferida' ? ' (inferida)' : ''} · Periodicidade: {ind.periodicidade || '—'} · Tipo de meta: {ind.tipo_meta}</div></div>
         <button className="btn peq" onClick={aoEditar}>Editar indicador</button><button className="btn peq perigo" onClick={aoExcluir}>Excluir</button>
       </div>
-      <div className="peq" style={{ margin: '6px 0 6px 34px' }}><b>Metas por ano:</b> {metas.map(m => <span key={m.ano} className="pilula" style={{ marginRight: 6 }}>{m.ano}: {formatarValor(m.valor, ind, m.texto)} <button className="fechar" style={{ fontSize: 13 }} onClick={() => setMeta({ ano: m.ano, valor: m.valor === null ? '' : String(m.valor), texto: m.texto || '', novo: false })} title="Editar">✎</button><button className="fechar" style={{ fontSize: 13 }} onClick={() => setDelMeta(m.ano)} title="Excluir">×</button></span>)}
+      <div className="peq" style={{ margin: '6px 0 6px 34px' }}><b>Metas por ano:</b> {metas.map(m => <span key={m.ano} className="pilula" style={{ marginRight: 6 }}>{m.ano}: {formatarMeta(m, ind)} <button className="fechar" style={{ fontSize: 13 }} onClick={() => setMeta({ ano: m.ano, valor: m.valor === null ? '' : String(m.valor), texto: m.texto || '', novo: false })} title="Editar">✎</button><button className="fechar" style={{ fontSize: 13 }} onClick={() => setDelMeta(m.ano)} title="Excluir">×</button></span>)}
         <button className="btn peq" onClick={() => setMeta({ ano: Math.max(ix.anoRecente, ...metas.map(m => m.ano)) + (metas.some(m => m.ano === ix.anoRecente) ? 1 : 0), valor: '', texto: '', novo: true })}>+ Adicionar meta</button></div>
       <div style={{ marginLeft: 34 }}>
         {acoes.map((a, k) => <div key={a.id} className="peq" style={{ display: 'flex', gap: 6, alignItems: 'center', padding: '4px 0', borderTop: '1px dashed var(--linha)' }}>
@@ -85,7 +85,7 @@ function BlocoIndicador({ ind, aoEditar, aoExcluir, aoAcao, aoExcluirAcao, grava
       }} />}>
         <div className="linha-form"><label className="campo"><span>Ano</span><input type="number" value={meta.ano} disabled={!meta.novo} onChange={e => setMeta({ ...meta, ano: +e.target.value })} /></label>
           <label className="campo"><span>Valor numérico</span><input value={meta.valor} onChange={e => setMeta({ ...meta, valor: e.target.value })} /><small>{ind.unidade === 'percentual' ? 'Percentual em fração: 0,9 = 90%.' : ' '}</small></label>
-          <label className="campo"><span>Ou meta em texto</span><input value={meta.texto} onChange={e => setMeta({ ...meta, texto: e.target.value })} placeholder="ex.: Bom" /></label></div>
+          <label className="campo"><span>Meta em texto (se preenchida, é a exibida)</span><input value={meta.texto} onChange={e => setMeta({ ...meta, texto: e.target.value })} placeholder="ex.: Bom" /></label></div>
       </Modal>}
       {delMeta !== null && <Confirmar titulo={`Excluir a meta de ${delMeta}?`} perigo pedirJustificativa rotulo="Excluir" texto="A meta deixa de aparecer no painel. A exclusão fica no histórico." aoFechar={() => setDelMeta(null)}
         aoConfirmar={async j => { try { await repo.excluir('meta', { indicador_id: ind.id, ano: delMeta }, j); await recarregar(); avisar('Meta excluída.', 'ok') } catch (e) { avisar((e as Error).message, 'erro') } setDelMeta(null) }} />}

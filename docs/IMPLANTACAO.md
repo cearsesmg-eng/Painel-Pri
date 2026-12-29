@@ -34,6 +34,8 @@ Todas as contas devem ser do setor, não pessoais.
    Para desfazer: `supabase/correcao-2026-12/4_restaurar_se_necessario.sql` no banco e, na Vercel, voltar à publicação anterior (Deployments → Promote/Rollback).
 
    **Observações de 29/12/2026**: executar `supabase/observacoes-2026-12-29/1_observacoes.sql` depois da correção. Para desfazer: `2_desfazer.sql`, na mesma pasta.
+
+   **Metas de 29/12/2026**: executar em seguida `supabase/metas-2026-12-29/1_metas.sql`. Para desfazer: `2_desfazer.sql`, na mesma pasta.
 4. Em **Authentication → Sign In / Providers**:
    - desligar **Allow new users to sign up** (não há cadastro aberto);
    - manter **Email** ligado (login por link enviado ao e-mail).

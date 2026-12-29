@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { useApp, ChipLinha, MapaMacro, MapaMinas, Modal, SitInd, SitAcao, GraficoSerie, TabelaPeriodos, ir } from '../componentes'
-import { avisoAcao, contar, formatarNumero, formatarPct, formatarValor, NOME_PERIODO, nomeIndicador, ORDEM_ACAO, resumoContagem, rotuloDadosAte, situacaoIndicador, situacoesMacro, ROTULO_ACAO } from '../calc'
+import { avisoAcao, contar, formatarMeta, formatarNumero, formatarPct, formatarValor, NOME_PERIODO, nomeIndicador, ORDEM_ACAO, resumoContagem, rotuloDadosAte, situacaoIndicador, situacoesMacro, ROTULO_ACAO } from '../calc'
 import type { Indicador, SituacaoAcao } from '../tipos'
 
 export function useCiclo(params: URLSearchParams) {
@@ -175,7 +175,7 @@ function DetalheIndicador({ ind, ano, aoFicha, aoVoltar }: { ind: Indicador; ano
       <div className="quatro">
         <div><small>Valor de referência</small><b>{ind.valor_referencia !== null ? formatarValor(ind.valor_referencia, ind) : ind.valor_referencia_texto || '—'}</b></div>
         <div><small>Resultado mais recente</small><b>{av.valor !== null ? formatarValor(av.valor, ind) : av.texto || '—'}</b>{av.periodo && <small>{NOME_PERIODO[av.periodo]} de {ano}</small>}</div>
-        <div><small>Meta para {ano}</small><b>{av.meta !== null ? formatarValor(av.meta, ind) : av.metaTexto || '—'}</b></div>
+        <div><small>Meta para {ano}</small><b>{formatarMeta(ix.meta(ind.id, ano), ind)}</b></div>
         <div><small>Periodicidade</small><b style={{ fontSize: 20 }}>{ind.periodicidade ? PER[ind.periodicidade] : '—'}</b></div>
       </div>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 6 }}>
@@ -206,7 +206,7 @@ export function FichaIndicador({ ind, ano }: { ind: Indicador; ano: number }) {
       </div>
       <div>
         {campo('Valor de referência', (ind.valor_referencia_texto || '') + (ind.ano_referencia ? ` (${ind.ano_referencia})` : ''))}
-        {campo('Metas por ano', metas.length ? metas.map(m => `${m.ano}: ${m.valor !== null ? formatarValor(m.valor, ind) : m.texto}`).join(' · ') : null)}
+        {campo('Metas por ano', metas.length ? metas.map(m => `${m.ano}: ${formatarMeta(m, ind)}`).join(' · ') : null)}
         {campo(`Resultado mais recente (${ano})`, av.valor !== null ? `${formatarValor(av.valor, ind)} · ${NOME_PERIODO[av.periodo!]} ${ano}` : av.texto)}
         {campo('Fonte', ind.fonte)}
         {campo('Fórmula de cálculo', ind.formula)}

@@ -1,6 +1,6 @@
 {
 "versao_base": 1,
-"gerado_em": "2026-12-29T13:01:21",
+"gerado_em": "2026-12-29T13:17:53",
 "fontes": {
 "territorio": {
 "regionalizacao": "Planilha-de-Regionalizacao_Versao-2026 (4).xlsx",
@@ -14413,7 +14413,7 @@
 "indicador_id": "3102-I1",
 "ano": 2026,
 "valor": 1.0,
-"texto": null,
+"texto": "100%",
 "origem": "planilha",
 "celula": "I22",
 "aba": "PA- MACRO CENTRO SUL"
@@ -14422,7 +14422,7 @@
 "indicador_id": "3102-I5",
 "ano": 2026,
 "valor": 1.0,
-"texto": null,
+"texto": "100%",
 "origem": "planilha",
 "celula": "I29",
 "aba": "PA- MACRO CENTRO SUL"
@@ -14440,7 +14440,7 @@
 "indicador_id": "3102-I3",
 "ano": 2026,
 "valor": 0.1,
-"texto": null,
+"texto": "10%",
 "origem": "planilha",
 "celula": "I43",
 "aba": "PA- MACRO CENTRO SUL"
@@ -14476,7 +14476,7 @@
 "indicador_id": "3103-I3",
 "ano": 2026,
 "valor": 0.2,
-"texto": null,
+"texto": "20%",
 "origem": "planilha",
 "celula": "H42",
 "aba": "PA- MACRO CENTRO"
@@ -14485,7 +14485,7 @@
 "indicador_id": "3103-I4",
 "ano": 2026,
 "valor": 0.1,
-"texto": null,
+"texto": "10%",
 "origem": "planilha",
 "celula": "H51",
 "aba": "PA- MACRO CENTRO"
@@ -14494,7 +14494,7 @@
 "indicador_id": "3103-I5",
 "ano": 2026,
 "valor": 0.95,
-"texto": null,
+"texto": "95%",
 "origem": "planilha",
 "celula": "H60",
 "aba": "PA- MACRO CENTRO"
@@ -14521,7 +14521,7 @@
 "indicador_id": "3103-I8",
 "ano": 2026,
 "valor": 0.1,
-"texto": null,
+"texto": "10%",
 "origem": "planilha",
 "celula": "H88",
 "aba": "PA- MACRO CENTRO"
@@ -14530,7 +14530,7 @@
 "indicador_id": "3103-I9",
 "ano": 2026,
 "valor": 0.3,
-"texto": null,
+"texto": "30%",
 "origem": "planilha",
 "celula": "H97",
 "aba": "PA- MACRO CENTRO"
@@ -14539,7 +14539,7 @@
 "indicador_id": "3103-I10",
 "ano": 2026,
 "valor": 0.1,
-"texto": null,
+"texto": "10%",
 "origem": "planilha",
 "celula": "H107",
 "aba": "PA- MACRO CENTRO"
@@ -14548,7 +14548,7 @@
 "indicador_id": "3103-I11",
 "ano": 2026,
 "valor": 0.85,
-"texto": null,
+"texto": "85%",
 "origem": "planilha",
 "celula": "H116",
 "aba": "PA- MACRO CENTRO"
@@ -14575,7 +14575,7 @@
 "indicador_id": "3115-I3",
 "ano": 2026,
 "valor": 0.15,
-"texto": null,
+"texto": "15%",
 "origem": "planilha",
 "celula": "H38",
 "aba": "PA- MACRO EXTREMO SUL"
@@ -14593,7 +14593,7 @@
 "indicador_id": "3115-I5",
 "ano": 2026,
 "valor": 0.25,
-"texto": null,
+"texto": "25%",
 "origem": "planilha",
 "celula": "H55",
 "aba": "PA- MACRO EXTREMO SUL"
@@ -14602,7 +14602,7 @@
 "indicador_id": "3115-I6",
 "ano": 2026,
 "valor": 0.25,
-"texto": null,
+"texto": "25%",
 "origem": "planilha",
 "celula": "H65",
 "aba": "PA- MACRO EXTREMO SUL"
@@ -14611,7 +14611,7 @@
 "indicador_id": "3115-I7",
 "ano": 2026,
 "valor": 0.27,
-"texto": null,
+"texto": "27%",
 "origem": "planilha",
 "celula": "H73",
 "aba": "PA- MACRO EXTREMO SUL"
@@ -14818,7 +14818,7 @@
 "indicador_id": "3110-I4",
 "ano": 2026,
 "valor": 0.3,
-"texto": null,
+"texto": "30%",
 "origem": "planilha",
 "celula": "H52",
 "aba": "PA- MACRO LESTE DO SUL"
@@ -14827,7 +14827,7 @@
 "indicador_id": "3110-I5",
 "ano": 2026,
 "valor": 0.85,
-"texto": null,
+"texto": "85%",
 "origem": "planilha",
 "celula": "H60",
 "aba": "PA- MACRO LESTE DO SUL"
@@ -14836,7 +14836,7 @@
 "indicador_id": "3110-I6",
 "ano": 2026,
 "valor": 0.65,
-"texto": null,
+"texto": "65%",
 "origem": "planilha",
 "celula": "H70",
 "aba": "PA- MACRO LESTE DO SUL"
@@ -14854,7 +14854,7 @@
 "indicador_id": "3111-I2",
 "ano": 2026,
 "valor": 0.45,
-"texto": null,
+"texto": "45%",
 "origem": "planilha",
 "celula": "H33",
 "aba": "PA- MACRO NORDESTE"
@@ -14863,7 +14863,7 @@
 "indicador_id": "3111-I3",
 "ano": 2026,
 "valor": 0.03,
-"texto": null,
+"texto": "3%",
 "origem": "planilha",
 "celula": "H41",
 "aba": "PA- MACRO NORDESTE"
@@ -14935,7 +14935,7 @@
 "indicador_id": "3109-I1",
 "ano": 2026,
 "valor": 0.0,
-"texto": null,
+"texto": "0%",
 "origem": "planilha",
 "celula": "H23",
 "aba": "PA- MACRO NOROESTE"
@@ -14944,7 +14944,7 @@
 "indicador_id": "3109-I2",
 "ano": 2026,
 "valor": 0.0,
-"texto": null,
+"texto": "0%",
 "origem": "planilha",
 "celula": "H34",
 "aba": "PA- MACRO NOROESTE"
@@ -14953,7 +14953,7 @@
 "indicador_id": "3109-I3",
 "ano": 2026,
 "valor": 0.0,
-"texto": null,
+"texto": "0%",
 "origem": "planilha",
 "celula": "H45",
 "aba": "PA- MACRO NOROESTE"
@@ -14962,7 +14962,7 @@
 "indicador_id": "3109-I4",
 "ano": 2026,
 "valor": 0.0,
-"texto": null,
+"texto": "0%",
 "origem": "planilha",
 "celula": "H59",
 "aba": "PA- MACRO NOROESTE"
@@ -14971,7 +14971,7 @@
 "indicador_id": "3108-I1",
 "ano": 2026,
 "valor": 0.01,
-"texto": null,
+"texto": "1%",
 "origem": "planilha",
 "celula": "H25",
 "aba": "PA- MACRO NORTE"
@@ -15007,7 +15007,7 @@
 "indicador_id": "3108-I5",
 "ano": 2026,
 "valor": 0.01,
-"texto": null,
+"texto": "1%",
 "origem": "planilha",
 "celula": "H58",
 "aba": "PA- MACRO NORTE"
@@ -15025,7 +15025,7 @@
 "indicador_id": "3108-I7",
 "ano": 2026,
 "valor": 0.02,
-"texto": null,
+"texto": "2%",
 "origem": "planilha",
 "celula": "H75",
 "aba": "PA- MACRO NORTE"
@@ -15034,7 +15034,7 @@
 "indicador_id": "3108-I8",
 "ano": 2026,
 "valor": 0.0,
-"texto": null,
+"texto": "0%",
 "origem": "planilha",
 "celula": "H84",
 "aba": "PA- MACRO NORTE"
@@ -15043,7 +15043,7 @@
 "indicador_id": "3108-I9",
 "ano": 2026,
 "valor": 1.0,
-"texto": null,
+"texto": "100%",
 "origem": "planilha",
 "celula": "H93",
 "aba": "PA- MACRO NORTE"
@@ -15052,7 +15052,7 @@
 "indicador_id": "3108-I10",
 "ano": 2026,
 "valor": 0.0,
-"texto": null,
+"texto": "0%",
 "origem": "planilha",
 "celula": "H102",
 "aba": "PA- MACRO NORTE"
@@ -15133,7 +15133,7 @@
 "indicador_id": "3105-I7",
 "ano": 2026,
 "valor": 0.01,
-"texto": null,
+"texto": "1%",
 "origem": "planilha",
 "celula": "H70",
 "aba": "PA- MACRO OESTE"
@@ -15232,7 +15232,7 @@
 "indicador_id": "3107-I1",
 "ano": 2026,
 "valor": 0.03,
-"texto": null,
+"texto": "3%",
 "origem": "planilha",
 "celula": "H24",
 "aba": "PA- MACRO SUDESTE"
@@ -15250,7 +15250,7 @@
 "indicador_id": "3107-I3",
 "ano": 2026,
 "valor": 0.8,
-"texto": null,
+"texto": "80%",
 "origem": "planilha",
 "celula": "H40",
 "aba": "PA- MACRO SUDESTE"
@@ -15259,7 +15259,7 @@
 "indicador_id": "3107-I4",
 "ano": 2026,
 "valor": 0.3,
-"texto": null,
+"texto": "30%",
 "origem": "planilha",
 "celula": "H50",
 "aba": "PA- MACRO SUDESTE"
@@ -15268,7 +15268,7 @@
 "indicador_id": "3107-I5",
 "ano": 2026,
 "valor": 0.3,
-"texto": null,
+"texto": "30%",
 "origem": "planilha",
 "celula": "H58",
 "aba": "PA- MACRO SUDESTE"
@@ -15277,7 +15277,7 @@
 "indicador_id": "3107-I6",
 "ano": 2026,
 "valor": 0.01,
-"texto": null,
+"texto": "1%",
 "origem": "planilha",
 "celula": "H67",
 "aba": "PA- MACRO SUDESTE"
@@ -15286,7 +15286,7 @@
 "indicador_id": "3107-I7",
 "ano": 2026,
 "valor": 0.04,
-"texto": null,
+"texto": "4%",
 "origem": "planilha",
 "celula": "H74",
 "aba": "PA- MACRO SUDESTE"
@@ -15304,7 +15304,7 @@
 "indicador_id": "3107-I9",
 "ano": 2026,
 "valor": 0.8,
-"texto": null,
+"texto": "80%",
 "origem": "planilha",
 "celula": "H93",
 "aba": "PA- MACRO SUDESTE"
@@ -15313,7 +15313,7 @@
 "indicador_id": "3107-I10",
 "ano": 2026,
 "valor": 0.01,
-"texto": null,
+"texto": "1%",
 "origem": "planilha",
 "celula": "H102",
 "aba": "PA- MACRO SUDESTE"
@@ -15421,7 +15421,7 @@
 "indicador_id": "3113-I6",
 "ano": 2026,
 "valor": 0.346,
-"texto": null,
+"texto": "34,6%",
 "origem": "planilha",
 "celula": "H123",
 "aba": "PA- TRIÂNGULO DO NORTE"
@@ -15439,7 +15439,7 @@
 "indicador_id": "3112-I1",
 "ano": 2026,
 "valor": 0.0445,
-"texto": null,
+"texto": "4,45%",
 "origem": "planilha",
 "celula": "H25",
 "aba": "PA- TRIÂNGULO DO SUL"
@@ -15484,7 +15484,7 @@
 "indicador_id": "3112-I6",
 "ano": 2026,
 "valor": 0.5,
-"texto": null,
+"texto": "50%",
 "origem": "planilha",
 "celula": "H68",
 "aba": "PA- TRIÂNGULO DO SUL"
@@ -15502,7 +15502,7 @@
 "indicador_id": "3112-I8",
 "ano": 2026,
 "valor": 0.8,
-"texto": null,
+"texto": "80%",
 "origem": "planilha",
 "celula": "H85",
 "aba": "PA- TRIÂNGULO DO SUL"
@@ -15511,7 +15511,7 @@
 "indicador_id": "3114-I1",
 "ano": 2026,
 "valor": 0.08,
-"texto": null,
+"texto": "8%",
 "origem": "planilha",
 "celula": "H25",
 "aba": "PA- VALE DO AÇO"
@@ -15520,7 +15520,7 @@
 "indicador_id": "3114-I2",
 "ano": 2026,
 "valor": 2.0,
-"texto": null,
+"texto": "200%",
 "origem": "planilha",
 "celula": "H33",
 "aba": "PA- VALE DO AÇO"
@@ -15574,7 +15574,7 @@
 "indicador_id": "3114-I8",
 "ano": 2026,
 "valor": 2.66,
-"texto": null,
+"texto": "266%",
 "origem": "planilha",
 "celula": "H85",
 "aba": "PA- VALE DO AÇO"

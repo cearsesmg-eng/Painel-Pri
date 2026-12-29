@@ -62,3 +62,5 @@ Observações exibidas nas telas e no PDF. Não mudam situação nem contagem.
 3. **Sudeste (3107)**: linhas 60, 86 e 104 com observação de que o relato informa que a ação não foi realizada; linhas 35 e 42 com observação de pedido de exclusão. Situação Executada mantida. Linha 27 mantida sem relato e sem observação.
 4. **Leste do Sul (3110)**, linhas 29, 62 e 64, e **Leste (3106)**, linha 145: observação "Checklist marcado, sem relato".
 5. **Meta igual a 0 com "Meta alcançada"** (Leste 8, Sudeste 8, Noroeste 3 e 4, Vale do Aço 5): mantidos por enquanto.
+6. **Metas de 2026** (45 casos em que a planilha usa percentual e o painel mostrava outro número): exibidas com o valor da planilha. O valor numérico, a situação e as contagens não mudam. Lista em `dados/decisoes_cear.json`, item `metas`.
+7. **Ciclo 2025**: os 8 indicadores com "Meta alcançada" sem quadrimestre informado serão tratados depois.
