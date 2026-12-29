@@ -1,4 +1,4 @@
--- Carga gerada por gerar_carga_sql.py em 2026-12-29T13:17:53
+-- Carga gerada por gerar_carga_sql.py em 2026-12-29T13:30:12
 begin;
 select set_config('pri.importando', 'sim', true);
 select set_config('pri.justificativa', 'Carga inicial: planilhas de apuração 2025 e 2026, Regionalização 2026, Prioridades Sanitárias', true);
@@ -2001,7 +2001,8 @@ on conflict (indicador_id, ano, periodo, recorte) do nothing;
 
 insert into indicador_ciclo (indicador_id, ano, situacao, nota) values
 ('3108-I11', 2026, 'sem_regra', 'Este indicador não se aplica mais, pela desmobilização da Central de Regulação na Macro Norte. Não foi excluído do plano.'),
-('3104-I3', 2026, 'excluida', 'Há pedido de exclusão deste indicador. O relato informa que não há política estadual que contemple a implantação.')
+('3104-I3', 2026, 'excluida', 'Há pedido de exclusão deste indicador. O relato informa que não há política estadual que contemple a implantação.'),
+('3102-I3', 2026, 'excluida', 'Indicador excluído do plano. A planilha de 2026 registra a exclusão de todo o indicador.')
 on conflict do nothing;
 
 insert into acao (id, indicador_id, ordem, descricao, responsavel) values
@@ -2801,8 +2802,8 @@ insert into acao_ciclo (acao_id, ano, situacao, situacao_origem, relato, publica
 ('3102-I1-A1', 2026, 'em_apuracao', 'sem_resposta', null, true, null),
 ('3102-I5-A1', 2026, 'em_apuracao', 'sem_resposta', null, true, null),
 ('3102-I2-A3', 2026, 'em_apuracao', 'sem_resposta', null, true, null),
-('3102-I3-A1', 2026, 'em_apuracao', 'sem_resposta', null, true, null),
-('3102-I3-A2', 2026, 'em_apuracao', 'sem_resposta', null, true, null),
+('3102-I3-A1', 2026, 'excluida', 'decisao_cear', null, true, null),
+('3102-I3-A2', 2026, 'excluida', 'decisao_cear', null, true, null),
 ('3102-I4-A1', 2026, 'em_apuracao', 'sem_resposta', null, true, null),
 ('3103-I1-A1', 2026, 'em_apuracao', 'sem_resposta', null, true, null),
 ('3103-I1-A2', 2026, 'em_apuracao', 'sem_resposta', null, true, null),

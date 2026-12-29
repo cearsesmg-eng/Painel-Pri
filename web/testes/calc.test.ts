@@ -18,7 +18,7 @@ test('contagem por macrorregião no ciclo 2026', () => {
   }
   const linha = (s: SituacaoAcao[]) => { const c = contar(s); return [c.total, c.realizada, c.em_andamento, c.nao_realizada, c.em_apuracao, c.excluida, formatarPct(c.pct)] }
   for (const [cod, e] of Object.entries(esperado)) assert.deepEqual(linha(situacoesMacro(ix, +cod, 2026)), e, cod)
-  assert.deepEqual(linha(base.macros.flatMap(m => situacoesMacro(ix, m.codigo, 2026))), [385, 102, 0, 51, 197, 35, '67%'])
+  assert.deepEqual(linha(base.macros.flatMap(m => situacoesMacro(ix, m.codigo, 2026))), [385, 102, 0, 51, 195, 37, '67%'])
 })
 
 test('meta alcançada: 9 indicadores em Minas e só o Indicador 3 na Norte', () => {

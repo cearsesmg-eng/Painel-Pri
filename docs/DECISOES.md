@@ -64,3 +64,4 @@ Observações exibidas nas telas e no PDF. Não mudam situação nem contagem.
 5. **Meta igual a 0 com "Meta alcançada"** (Leste 8, Sudeste 8, Noroeste 3 e 4, Vale do Aço 5): mantidos por enquanto.
 6. **Metas de 2026** (45 casos em que a planilha usa percentual e o painel mostrava outro número): exibidas com o valor da planilha. O valor numérico, a situação e as contagens não mudam. Lista em `dados/decisoes_cear.json`, item `metas`.
 7. **Ciclo 2025**: os 8 indicadores com "Meta alcançada" sem quadrimestre informado serão tratados depois.
+8. **Centro Sul (3102)**, Indicador 3 (sangue oculto nas fezes) e 2 ações: Excluída a pedido da área, só no ciclo 2026. Base: pedido da CEAR de 29/12/2026 e planilha de 2026, linhas 40 a 46 ("Exclusão de todo o indicador"). Minas passa a 195 ações em apuração e 37 excluídas; total de 385 e 67% não mudam. O ciclo 2025 não muda.
