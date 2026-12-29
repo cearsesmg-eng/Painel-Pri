@@ -54,3 +54,11 @@ test('em andamento entra no denominador', () => {
   assert.equal(formatarPct(c.pct), '33%')
   assert.equal(resumoContagem(c), '1 executada · 1 em andamento · 1 não iniciada · 1 em apuração · 1 excluída')
 })
+
+test('observações da CEAR não mudam situação nem contagem', () => {
+  const obs = base.acao_ciclo.filter(a => a.observacao)
+  assert.equal(obs.length, 9)
+  assert.ok(obs.every(a => a.ano === 2026 && a.situacao === 'realizada'))
+  assert.match(ix.indicadorCiclo('3108-I11', 2026)!.nota!, /não se aplica mais/)
+  assert.match(ix.indicadorCiclo('3104-I3', 2026)!.nota!, /pedido de exclusão/)
+})

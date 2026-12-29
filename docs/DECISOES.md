@@ -1,6 +1,6 @@
 # Registro de decisões e pendências — Painel do PRI
 
-Atualizado em 28/12/2026.
+Atualizado em 29/12/2026.
 
 ## Decididas pela CEAR (17/12/2026)
 
@@ -52,3 +52,13 @@ Valem do ciclo 2026 em diante. Os dados de 2025 não mudam. Decisões por regist
 - Conferência: tabelas do banco de produção iguais às do banco de teste; dados de 2025 sem alteração; 100 telas do site publicado iguais às da versão conferida.
 - Cópia anterior: esquema `copia_2026_feedback` no Supabase e ramo `backup` no GitHub.
 - Para desfazer: `supabase/correcao-2026-12/4_restaurar_se_necessario.sql` e publicação anterior na Vercel.
+
+## Decisões da CEAR sobre as pendências (29/12/2026)
+
+Observações exibidas nas telas e no PDF. Não mudam situação nem contagem.
+
+1. **Norte (3108)**: Indicador 11 não é excluído; observação de que não se aplica mais. Metas dos Indicadores 1, 5 e 7 e 3º quadrimestre mantidos como na planilha.
+2. **Jequitinhonha (3104)**: Indicador 3 com observação de pedido de exclusão. Situação e 4 ações mantidas como Excluída a pedido da área.
+3. **Sudeste (3107)**: linhas 60, 86 e 104 com observação de que o relato informa que a ação não foi realizada; linhas 35 e 42 com observação de pedido de exclusão. Situação Executada mantida. Linha 27 mantida sem relato e sem observação.
+4. **Leste do Sul (3110)**, linhas 29, 62 e 64, e **Leste (3106)**, linha 145: observação "Checklist marcado, sem relato".
+5. **Meta igual a 0 com "Meta alcançada"** (Leste 8, Sudeste 8, Noroeste 3 e 4, Vale do Aço 5): mantidos por enquanto.

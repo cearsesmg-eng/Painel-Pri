@@ -102,6 +102,7 @@ def main(p_terr, p_ciclos, p_out, p_csv, brutos, decisoes=None):
         p_dec = os.path.join(os.path.dirname(p_out), "decisoes_cear.json")
         decisoes = json.load(open(p_dec)) if os.path.exists(p_dec) else {}
     dec_acao = {(d["codigo_macro"], d["ano"], d["celula"]): d for d in decisoes.get("acoes", [])}
+    obs_acao = {(d["codigo_macro"], d["ano"], d["celula"]): d["observacao"] for d in decisoes.get("observacoes", [])}
     terr = json.load(open(p_terr))
     ciclos = {c["ano"]: c for c in json.load(open(p_ciclos))}
     incons = []
@@ -283,7 +284,8 @@ def main(p_terr, p_ciclos, p_out, p_csv, brutos, decisoes=None):
                             inc(ano, mc, "relato_cita_ano_seguinte", a["celula"], f"Indicador {num}: relato do ciclo 2025 cita 2026.", "validar", p["aba"])
                     acao_ciclo.append({"acao_id": A["id"], "ano": ano, "situacao": sit, "situacao_origem": origem,
                                        "realizada_planilha": a["realizada_planilha"], "relato": a["relato"],
-                                       "celula": a["celula"], "aba": p["aba"], "publicar_relato": not pessoal})
+                                       "celula": a["celula"], "aba": p["aba"], "publicar_relato": not pessoal,
+                                       "observacao": obs_acao.pop((mc, ano, a["celula"]), None)})
     # objetivos citados pelos indicadores e ausentes no topo da aba (sem descrição: não inventar)
     for I in indicadores:
         if not any(o["id"] == I["objetivo_id"] for o in objetivos):
@@ -300,8 +302,8 @@ def main(p_terr, p_ciclos, p_out, p_csv, brutos, decisoes=None):
                 inc(a1, A["indicador_id"] and I["codigo_macro"], "acao_ausente_no_ciclo", None,
                     f"Ação '{A['descricao'][:70]}' (indicador {I['numero']}) existe em {a0} e não aparece em {a1}. Regra: 'Excluída a pedido da área' — confirmar.", "validar")
     # decisões da CEAR sobre indicadores
-    if dec_acao:
-        raise SystemExit(f"Decisão da CEAR sem ação correspondente na planilha: {sorted(dec_acao)}")
+    if dec_acao or obs_acao:
+        raise SystemExit(f"Decisão da CEAR sem ação correspondente na planilha: {sorted([*dec_acao, *obs_acao])}")
     por_id = {I["id"]: I for I in indicadores}
     for d in decisoes.get("unidades", []):
         por_id[d["indicador_id"]].update(unidade=d["unidade"], unidade_origem="cear")
