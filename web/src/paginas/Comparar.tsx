@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useApp } from '../componentes'
-import { contar, formatarPct, formatarValor, NOME_PERIODO, NOME_PERIODO_LONGO, nomeIndicador, ROTULO_IND, resultadoRecente, resumoContagem, situacaoIndicador, situacoesMacro } from '../calc'
+import { contar, formatarPct, formatarMeta, formatarValor, NOME_PERIODO, NOME_PERIODO_LONGO, nomeIndicador, ROTULO_IND, resultadoRecente, resumoContagem, situacaoIndicador, situacoesMacro } from '../calc'
 
 // Comparação entre ciclos. Só calcula variação quando os períodos são equivalentes.
 export default function Comparar({ params }: { params: URLSearchParams }) {
@@ -39,7 +39,7 @@ export default function Comparar({ params }: { params: URLSearchParams }) {
             let v = '—'
             if (equivalente) v = i.unidade === 'percentual' ? pp(ra!.valor! * (ra!.valor! <= 1.5 ? 100 : 1), rb!.valor! * (rb!.valor! <= 1.5 ? 100 : 1)) : ra!.valor ? `${((rb!.valor! - ra!.valor!) / Math.abs(ra!.valor!) * 100).toFixed(1).replace('.', ',')}%` : '—'
             const cel = (r: typeof ra, ano: number) => r ? <>{formatarValor(r.valor, i, r.texto)}<br /><span className="peq suave">{NOME_PERIODO[r.periodo]} {ano}</span></> : <span className="suave peq">{ROTULO_IND[situacaoIndicador(ix, i, ano, per || undefined).situacao].toLowerCase()}</span>
-            return <tr key={i.id}><td><b>{i.numero}.</b> {nomeIndicador(i)}</td><td className="n">{cel(ra, a)}</td><td className="n">{ma ? formatarValor(ma.valor, i, ma.texto) : '—'}</td><td className="n">{cel(rb, b)}</td><td className="n">{mb ? formatarValor(mb.valor, i, mb.texto) : '—'}</td>
+            return <tr key={i.id}><td><b>{i.numero}.</b> {nomeIndicador(i)}</td><td className="n">{cel(ra, a)}</td><td className="n">{formatarMeta(ma, i)}</td><td className="n">{cel(rb, b)}</td><td className="n">{formatarMeta(mb, i)}</td>
               <td className="n">{v}{!equivalente && ra && rb && <><br /><span className="peq suave">períodos diferentes</span></>}</td></tr>
           })}</tbody></table>
         <p className="peq suave">Fonte: Planos de Ação - PRI apuração {a} e {b} (abas PA-), com alterações aprovadas pela CEAR.</p>

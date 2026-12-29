@@ -307,6 +307,10 @@ def main(p_terr, p_ciclos, p_out, p_csv, brutos, decisoes=None):
     por_id = {I["id"]: I for I in indicadores}
     for d in decisoes.get("unidades", []):
         por_id[d["indicador_id"]].update(unidade=d["unidade"], unidade_origem="cear")
+    # meta exibida como na planilha: o valor numérico continua igual e segue valendo para a comparação
+    por_meta = {(m["indicador_id"], m["ano"]): m for m in metas}
+    for d in decisoes.get("metas", []):
+        por_meta[(d["indicador_id"], d["ano"])]["texto"] = d["exibicao"]
     indicador_ciclo = [{k: d[k] for k in ("indicador_id", "ano", "situacao", "nota")} for d in decisoes.get("indicadores", []) if por_id[d["indicador_id"]]]
     # indicadores sem fonte/fórmula/unidade
     for I in indicadores:

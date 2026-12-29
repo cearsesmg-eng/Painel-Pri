@@ -2,7 +2,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { contar, formatarPct, formatarValor, Indice, resumoContagem, situacaoIndicador, situacoesMacro } from '../src/calc.ts'
+import { contar, formatarMeta, formatarPct, formatarValor, Indice, resumoContagem, situacaoIndicador, situacoesMacro } from '../src/calc.ts'
 import type { Base, SituacaoAcao } from '../src/tipos.ts'
 
 const base = JSON.parse(readFileSync(new URL('../src/dados/base.json', import.meta.url), 'utf8')) as Base
@@ -61,4 +61,12 @@ test('observações da CEAR não mudam situação nem contagem', () => {
   assert.ok(obs.every(a => a.ano === 2026 && a.situacao === 'realizada'))
   assert.match(ix.indicadorCiclo('3108-I11', 2026)!.nota!, /não se aplica mais/)
   assert.match(ix.indicadorCiclo('3104-I3', 2026)!.nota!, /pedido de exclusão/)
+})
+
+test('45 metas de 2026 exibidas como na planilha, sem mudar o valor comparado', () => {
+  const m = base.metas.filter(x => x.texto && x.valor !== null)
+  assert.equal(m.length, 45)
+  assert.ok(m.every(x => x.ano === 2026))
+  const v = (id: string) => formatarMeta(ix.meta(id, 2026), ind(id))
+  assert.deepEqual(['3102-I1', '3108-I1', '3108-I7', '3112-I1', '3114-I2', '3108-I3'].map(v), ['100%', '1%', '2%', '4,45%', '200%', '70%'])
 })

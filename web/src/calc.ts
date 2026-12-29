@@ -42,6 +42,8 @@ export function formatarValor(v: number | null | undefined, ind: Pick<Indicador,
   if (ind.unidade === 'absoluto') return nf(0).format(v)
   return nf(2).format(v)
 }
+/** Meta: o texto, quando informado, prevalece na exibição. A comparação usa o valor numérico. */
+export const formatarMeta = (m: { valor: number | null; texto?: string | null } | null | undefined, ind: Pick<Indicador, 'unidade'>) => (m ? m.texto || formatarValor(m.valor, ind) : '—')
 export const formatarNumero = (n: number) => nf(0).format(n)
 export const formatarPct = (n: number | null) => (n === null ? '—' : nf(0).format(n) + '%')
 export function formatarData(iso: string | null | undefined) {

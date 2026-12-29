@@ -1,7 +1,7 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
 import type { Base, Indicador, Mapa, SituacaoAcao, SituacaoIndicador, Usuario } from './tipos'
 import type { Repositorio } from './dados/repo'
-import { Indice, ROTULO_ACAO, ROTULO_IND, corLinha, formatarValor, NOME_PERIODO, serie, formatarData } from './calc'
+import { Indice, ROTULO_ACAO, ROTULO_IND, corLinha, formatarMeta, formatarValor, NOME_PERIODO, serie, formatarData } from './calc'
 
 // ------------------------------------------------------------ contexto do app
 export interface Ctx { repo: Repositorio; base: Base; ix: Indice; mapa: Mapa; usuario: Usuario | null; recarregar: () => Promise<void>; avisar: (m: string, tipo?: 'ok' | 'erro') => void }
@@ -176,7 +176,7 @@ export function GraficoSerie({ ind, largura = 640, altura = 240, pb = false }: {
   for (const a of ix.anos) for (const p of ['Q1', 'Q2', 'Q3']) eixo.push({ ano: a, p, ordem: a * 100 + ({ Q1: 4, Q2: 8, Q3: 12 } as Record<string, number>)[p] })
   for (const p of pts) if (!eixo.some(e => e.ordem === p.ordem)) eixo.push({ ano: p.ano, p: p.periodo, ordem: p.ordem })
   eixo.sort((a, b) => a.ordem - b.ordem)
-  const metas = ix.anos.map(a => ({ ano: a, m: ix.meta(ind.id, a)?.valor ?? null })).filter(m => m.m !== null) as { ano: number; m: number }[]
+  const metas = ix.anos.map(a => ({ ano: a, m: ix.meta(ind.id, a)?.valor ?? null, t: formatarMeta(ix.meta(ind.id, a), ind) })).filter(m => m.m !== null) as { ano: number; m: number; t: string }[]
   const pct = ind.unidade === 'percentual'
   const norm = (v: number) => (pct && v > 1.5 ? v / 100 : v)
   const vals = [...pts.map(p => norm(p.valor!)), ...metas.map(m => norm(m.m))]
@@ -197,7 +197,7 @@ export function GraficoSerie({ ind, largura = 640, altura = 240, pb = false }: {
         const xs = eixo.filter(e => e.ano === m.ano).map(e => xi(e.ordem))
         const x1 = Math.min(...xs) - 14, x2 = Math.max(...xs) + 14
         return <g key={m.ano}><line x1={x1} x2={x2} y1={yv(m.m)} y2={yv(m.m)} stroke={pb ? '#555' : '#B7791F'} strokeWidth="1.6" strokeDasharray="6 4" />
-          <text x={x2} y={yv(m.m) - 5} textAnchor="end" style={{ fontWeight: 700, fill: pb ? '#333' : '#7a5300' }}>Meta {m.ano}: {formatarValor(m.m, ind)}</text></g>
+          <text x={x2} y={yv(m.m) - 5} textAnchor="end" style={{ fontWeight: 700, fill: pb ? '#333' : '#7a5300' }}>Meta {m.ano}: {m.t}</text></g>
       })}
       <path d={linha} fill="none" stroke={cor} strokeWidth="2.4" />
       {pts.map(p => <g key={p.ordem}><circle cx={xi(p.ordem)} cy={yv(p.valor!)} r="5" fill="#fff" stroke={cor} strokeWidth="2.4" />
@@ -222,7 +222,7 @@ export function TabelaPeriodos({ ind }: { ind: Indicador }) {
         const excluido = ix.indicadorCiclo(ind.id, l.a)?.situacao === 'excluida'
         const coberto = l.ciclo.situacao === 'fechado' || l.ciclo.periodos_cobertos.includes(p)
         return <td key={p} className="n">{v ?? <span className="suave">{excluido ? '—' : coberto ? (l.ciclo.situacao === 'fechado' ? 'não apurado' : 'em apuração') : 'a apurar'}</span>}</td>
-      })}<td className="n">{(() => { const m = ix.meta(ind.id, l.a); return m ? (m.valor !== null ? formatarValor(m.valor, ind) : m.texto) : '—' })()}</td></tr>)}</tbody>
+      })}<td className="n">{formatarMeta(ix.meta(ind.id, l.a), ind)}</td></tr>)}</tbody>
     </table>
   )
 }

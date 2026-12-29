@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { useApp, MapaMacro, GraficoSerie, TabelaPeriodos, SitInd } from '../componentes'
-import { avisoAcao, contar, formatarData, formatarNumero, formatarPct, formatarValor, NOME_PERIODO, NOME_PERIODO_LONGO, nomeIndicador, ROTULO_ACAO, situacaoIndicador, situacoesMacro } from '../calc'
+import { avisoAcao, contar, formatarMeta, formatarData, formatarNumero, formatarPct, formatarValor, NOME_PERIODO, NOME_PERIODO_LONGO, nomeIndicador, ROTULO_ACAO, situacaoIndicador, situacoesMacro } from '../calc'
 import { useCiclo, SeletorCiclo } from './Macro'
 import { ir } from '../componentes'
 
@@ -54,7 +54,7 @@ export default function Relatorio({ codigo, params }: { codigo: number; params: 
               <div className="peq" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(74px, 1fr))', gap: 6 }}><span>Executadas<br /><b>{c.realizada}</b></span><span>Em andamento<br /><b>{c.em_andamento}</b></span><span>Não iniciadas<br /><b>{c.nao_realizada}</b></span>{c.em_apuracao > 0 && <span>Em apuração<br /><b>{c.em_apuracao}</b></span>}{c.nao_apurado > 0 && <span>Não apuradas<br /><b>{c.nao_apurado}</b></span>}{c.excluida > 0 && <span>Excluídas a pedido da área<br /><b>{c.excluida}</b></span>}</div>
             </div>
             <table className="tab"><thead><tr><th>Indicador</th><th className="n">Resultado</th><th className="n">Meta {ano}</th><th>Situação</th></tr></thead>
-              <tbody>{inds.map(i => { const av = situacaoIndicador(ix, i, ano); return <tr key={i.id} className="bloco-nao-quebrar"><td><b>{i.numero}.</b> {nomeIndicador(i)}<br /><span className="peq suave">Objetivo {ix.b.objetivos.find(o => o.id === i.objetivo_id)?.numero}</span></td><td className="n">{av.valor !== null ? formatarValor(av.valor, i) : av.texto || '—'}</td><td className="n">{av.meta !== null ? formatarValor(av.meta, i) : av.metaTexto || '—'}</td><td><SitInd s={av.situacao} /></td></tr> })}</tbody></table>
+              <tbody>{inds.map(i => { const av = situacaoIndicador(ix, i, ano); return <tr key={i.id} className="bloco-nao-quebrar"><td><b>{i.numero}.</b> {nomeIndicador(i)}<br /><span className="peq suave">Objetivo {ix.b.objetivos.find(o => o.id === i.objetivo_id)?.numero}</span></td><td className="n">{av.valor !== null ? formatarValor(av.valor, i) : av.texto || '—'}</td><td className="n">{formatarMeta(ix.meta(i.id, ano), i)}</td><td><SitInd s={av.situacao} /></td></tr> })}</tbody></table>
           </div>
           <p className="peq suave">Como ler: percentual de execução = executadas ÷ (executadas + em andamento + não iniciadas). Ações em apuração ou excluídas a pedido da área aparecem no relatório, mas não entram na conta. "Resultado" é o valor mais recente apurado no ciclo.</p>
         </section>
@@ -89,7 +89,7 @@ function QuadroIndicador({ indId, ano }: { indId: string; ano: number }) {
           {f('Meta, na íntegra', i.meta_texto)}
           <div className="dois">{f('Polaridade', i.polaridade && POL[i.polaridade])}{f('Unidade', i.unidade)}</div>
           <div className="dois">{f('Periodicidade', i.periodicidade)}{f('Valor de referência', i.valor_referencia_texto)}</div>
-          <div className="dois">{f(`Meta ${ano}`, av.meta !== null ? formatarValor(av.meta, i) : av.metaTexto)}{f('Resultado mais recente', av.valor !== null ? `${formatarValor(av.valor, i)} (${NOME_PERIODO[av.periodo!]} ${ano})` : av.texto || (av.situacao === 'em_apuracao' ? 'Ainda sem valores neste ciclo' : null))}</div>
+          <div className="dois">{f(`Meta ${ano}`, ix.meta(i.id, ano) && formatarMeta(ix.meta(i.id, ano), i))}{f('Resultado mais recente', av.valor !== null ? `${formatarValor(av.valor, i)} (${NOME_PERIODO[av.periodo!]} ${ano})` : av.texto || (av.situacao === 'em_apuracao' ? 'Ainda sem valores neste ciclo' : null))}</div>
           <div className="dois">{f('Fonte', i.fonte)}{f('Fórmula de cálculo', i.formula)}</div>
         </div>
         <div><span className="rotulo">Série histórica</span><GraficoSerie ind={i} largura={420} altura={190} pb /><TabelaPeriodos ind={i} /></div>

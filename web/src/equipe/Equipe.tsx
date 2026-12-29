@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useApp, Confirmar, Modal, SitAcao, ir } from '../componentes'
-import { formatarDataHora, formatarValor, NOME_PERIODO, nomeIndicador, ROTULO_ACAO } from '../calc'
+import { formatarDataHora, formatarMeta, formatarValor, NOME_PERIODO, nomeIndicador, ROTULO_ACAO } from '../calc'
 import type { Inconsistencia } from '../dados/repo'
 import type { Alteracao, Indicador, RegistroHistorico, SituacaoAcao, Usuario } from '../tipos'
 import Estrutura from './Estrutura'
@@ -166,7 +166,7 @@ function EditarIndicador({ ind, ano, alts, registrar }: { ind: Indicador; ano: n
   return (
     <div style={{ borderTop: '1px solid var(--linha)', marginTop: 14, paddingTop: 12 }}>
       <b>Indicador {ind.numero}.</b> {ind.nome}
-      <div className="peq suave">Meta {ano}: {meta ? formatarValor(meta.valor, ind, meta.texto) : '—'} · Unidade: {ind.unidade || 'a definir'}{ind.unidade === 'percentual' ? ' (digite o número em %, ex.: 94,8)' : ''} · Periodicidade: {ind.periodicidade || 'a definir'}</div>
+      <div className="peq suave">Meta {ano}: {formatarMeta(meta, ind)} · Unidade: {ind.unidade || 'a definir'}{ind.unidade === 'percentual' ? ' (digite o número em %, ex.: 94,8)' : ''} · Periodicidade: {ind.periodicidade || 'a definir'}</div>
       <div className="linha-form" style={{ marginTop: 8 }}>{periodos.map(p => {
         const m = ms.find(x => x.periodo === p)
         const chave = { indicador_id: ind.id, ano, periodo: p, recorte: '' }

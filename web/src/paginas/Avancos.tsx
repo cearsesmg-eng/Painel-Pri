@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useApp, ChipLinha } from '../componentes'
-import { contar, formatarPct, formatarValor, nomeIndicador, NOME_PERIODO, ORDEM_ACAO, resumoContagem, ROTULO_ACAO, ROTULO_IND, serie, situacaoConsolidada, situacaoIndicador } from '../calc'
+import { contar, formatarPct, formatarMeta, formatarValor, nomeIndicador, NOME_PERIODO, ORDEM_ACAO, resumoContagem, ROTULO_ACAO, ROTULO_IND, serie, situacaoConsolidada, situacaoIndicador } from '../calc'
 import type { Indicador, SituacaoAcao } from '../tipos'
 
 // Avanços do plano de ação. Abre no ciclo mais recente, com a mesma situação e contagem das demais telas.
@@ -89,7 +89,7 @@ function TrilhoMeta({ ind, ano }: { ind: Indicador; ano: number }) {
     <div style={{ padding: '8px 0', borderTop: '1px solid var(--linha)' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', gap: 10 }}>
         <span className="peq"><span className="bola" style={{ width: 22, height: 22, fontSize: 11, marginRight: 6 }}>{ind.numero > 900 ? '?' : ind.numero}</span>{nomeIndicador(ind)}</span>
-        <span style={{ textAlign: 'right', whiteSpace: 'nowrap' }}>{ult ? <><b className="num">{formatarValor(ult.valor, ind)}</b><br /><span className="peq suave">{NOME_PERIODO[ult.periodo]} {ult.ano}{meta !== null ? ` · meta ${formatarValor(meta, ind)}` : ''}</span></> : <span className="peq suave">{av.texto || ROTULO_IND[av.situacao]}{meta !== null ? ` · meta ${formatarValor(meta, ind)}` : ''}</span>}</span>
+        <span style={{ textAlign: 'right', whiteSpace: 'nowrap' }}>{ult ? <><b className="num">{formatarValor(ult.valor, ind)}</b><br /><span className="peq suave">{NOME_PERIODO[ult.periodo]} {ult.ano}{meta !== null ? ` · meta ${formatarMeta(ix.meta(ind.id, ano), ind)}` : ''}</span></> : <span className="peq suave">{av.texto || ROTULO_IND[av.situacao]}{meta !== null ? ` · meta ${formatarMeta(ix.meta(ind.id, ano), ind)}` : ''}</span>}</span>
       </div>
       {ult && <div className="trilho" title={reducao ? 'Menor melhor' : 'Maior melhor'}>
         <i style={{ width: x(ult.valor!) + '%', background: reducao ? '#0B5FA5' : undefined }} />
