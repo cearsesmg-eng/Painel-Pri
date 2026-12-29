@@ -60,7 +60,7 @@ export default function Minas() {
         <table className="tab"><thead><tr><th>Macrorregião</th><th>Linha de cuidado</th><th className="n">Obj.</th><th className="n">Ind.</th><th className="n">Ações</th><th className="n">Executadas</th><th className="n">Em andamento</th><th className="n">Não iniciadas</th><th className="n">Em apuração</th><th className="n">Excluídas</th><th style={{ width: 170 }}>Execução</th></tr></thead>
           <tbody>{dados.map(({ m, c, obj, ind }) => <tr key={m.codigo}>
             <td><a href={`#/macro/${m.codigo}?ciclo=${ano}`}><b>{m.nome}</b></a></td>
-            <td><span style={{ display: 'inline-block', width: 10, height: 10, borderRadius: 2, background: corLinha(m.linha_cuidado)[0], marginRight: 6 }} />{m.linha_cuidado}</td>
+            <td><span className="cor-linha" style={{ display: 'inline-block', width: 10, height: 10, borderRadius: 2, background: corLinha(m.linha_cuidado)[0], marginRight: 6 }} />{m.linha_cuidado}</td>
             <td className="n">{obj}</td><td className="n">{ind}</td><td className="n">{c.total}</td><td className="n">{c.realizada}</td><td className="n">{c.em_andamento}</td><td className="n">{c.nao_realizada}</td><td className="n">{c.em_apuracao + c.nao_apurado}</td><td className="n">{c.excluida}</td>
             <td>{c.pct === null ? <span className="suave peq">{ciclo.situacao === 'aberto' ? 'em apuração' : 'não apurado'}</span> : <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}><div className="barra clara" style={{ flex: 1 }}><i style={{ width: c.pct + '%' }} /></div><b className="num" style={{ fontSize: 14 }}>{formatarPct(c.pct)}</b></div>}</td>
           </tr>)}</tbody></table>

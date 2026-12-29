@@ -140,7 +140,7 @@ function EditarApuracao({ codigo, params, aoMudar, alts }: { codigo: number; par
       <section className="secao">
         <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap', alignItems: 'center' }}>
           <h2>Editar apuração · {m.nome}</h2>
-          <label style={{ display: 'flex', gap: 8, alignItems: 'center' }}>Ciclo <select value={ano} onChange={e => setAno(+e.target.value)} style={{ border: '1.5px solid #c9d2db', borderRadius: 8, padding: '6px 10px' }}>{ix.anos.map(a => <option key={a}>{a}</option>)}</select></label>
+          <label style={{ display: 'flex', gap: 8, alignItems: 'center' }}>Ciclo <select value={ano} onChange={e => setAno(+e.target.value)} style={{ border: '1.5px solid var(--borda)', borderRadius: 8, padding: '6px 10px' }}>{ix.anos.map(a => <option key={a}>{a}</option>)}</select></label>
         </div>
         {cear ? <p className="aviso info">Como administrador CEAR, suas alterações são gravadas diretamente, com justificativa e registro no histórico.</p>
           : <p className="aviso info">Suas alterações ficam em <b>rascunho</b>. Quando terminar, clique em <b>Enviar para aprovação</b>. Nada aparece no painel público antes da aprovação da CEAR.</p>}
@@ -192,7 +192,7 @@ function CampoPeriodo({ rotulo, ind, valor, obs, texto, pendente, aoSalvar }: { 
       <div className="rotulo">{rotulo}</div>
       <label className="campo" style={{ margin: '4px 0' }}><span className="peq">Valor{ind.unidade === 'percentual' ? ' (%)' : ''}</span><input inputMode="decimal" value={v} onChange={e => { setV(e.target.value); setErro('') }} placeholder={texto || 'sem valor'} /></label>
       <label className="campo" style={{ margin: '4px 0' }}><span className="peq">Observação</span><input value={o} onChange={e => setO(e.target.value)} placeholder="ex.: parcial" /></label>
-      {erro && <div className="peq" style={{ color: '#9b3b2e' }}>{erro}</div>}
+      {erro && <div className="peq" style={{ color: 'var(--perigo)' }}>{erro}</div>}
       {pendente && <div className="peq"><span className="pilula ambar">{pendente.status === 'enviada' ? 'aguardando CEAR' : pendente.status}</span> proposto: {formatarValor(pendente.valor_proposto as number, ind)}</div>}
       <button className="btn peq" style={{ marginTop: 6 }} onClick={async () => { const n = daTela(v, ind); if (n === 'erro') return setErro('Digite só números (ex.: 94,8). Deixe vazio se não houver valor.'); await aoSalvar(n, o) }}>Salvar</button>
       <div className="peq suave" style={{ marginTop: 4 }}>Campo vazio = sem valor (não é zero).</div>

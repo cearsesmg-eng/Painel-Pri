@@ -13,7 +13,7 @@ export function SeletorCiclo({ ano, aoMudar }: { ano: number; aoMudar: (a: numbe
   return (
     <label style={{ display: 'flex', gap: 8, alignItems: 'center', fontSize: 14 }}>
       <span className="suave">Ciclo de monitoramento</span>
-      <select value={ano} onChange={e => aoMudar(+e.target.value)} style={{ border: '1.5px solid #c9d2db', borderRadius: 8, padding: '7px 10px', fontWeight: 700 }}>
+      <select value={ano} onChange={e => aoMudar(+e.target.value)} style={{ border: '1.5px solid var(--borda)', borderRadius: 8, padding: '7px 10px', fontWeight: 700 }}>
         {[...base.ciclos].sort((a, b) => b.ano - a.ano).map(c => <option key={c.ano} value={c.ano}>{c.ano} · {c.periodos_cobertos.map(p => NOME_PERIODO[p]).join(' e ') || 'sem períodos'} ({c.situacao === 'aberto' ? 'em coleta' : 'encerrado'})</option>)}
       </select>
     </label>
@@ -180,7 +180,7 @@ function DetalheIndicador({ ind, ano, aoFicha, aoVoltar }: { ind: Indicador; ano
       </div>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 6 }}>
         <span className="caixa-titulo">Série histórica</span>
-        {ind.polaridade && <span className="pilula" style={{ background: 'var(--tinta)', color: '#fff' }}>{POL[ind.polaridade].toUpperCase()}</span>}
+        {ind.polaridade && <span className="pilula" style={{ background: 'var(--tinta-f)', color: '#fff' }}>{POL[ind.polaridade].toUpperCase()}</span>}
       </div>
       <GraficoSerie ind={ind} />
       <div className="rolar-x" style={{ margin: '8px 0 18px' }}><TabelaPeriodos ind={ind} /></div>
@@ -255,7 +255,7 @@ function AbaPlano({ codigo, ano }: { codigo: number; ano: number }) {
       <div className="filtros"><span className="rotulo">Situação</span>
         <button className={'tag' + (!selSit ? ' ativo' : '')} onClick={() => setSelSit('')}>Todas</button>
         {sits.map(s => <button key={s} className={'tag' + (selSit === s ? ' ativo' : '')} onClick={() => setSelSit(s)}>{ROTULO_ACAO[s]} ({lista.filter(x => x.ac?.situacao === s).length})</button>)}
-        <select value={selInd} onChange={e => setSelInd(e.target.value)} style={{ border: '1.5px solid #c9d2db', borderRadius: 999, padding: '5px 12px', marginLeft: 'auto' }}>
+        <select value={selInd} onChange={e => setSelInd(e.target.value)} style={{ border: '1.5px solid var(--borda)', borderRadius: 999, padding: '5px 12px', marginLeft: 'auto' }}>
           <option value="">Todos os indicadores</option>{ix.indicadores(codigo, ano).map(i => <option key={i.id} value={i.id}>Indicador {i.numero} · {nomeIndicador(i).slice(0, 60)}</option>)}
         </select>
       </div>
