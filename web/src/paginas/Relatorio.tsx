@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { useApp, MapaMacro, GraficoSerie, TabelaPeriodos, SitInd } from '../componentes'
+import { useApp, BotaoTema, MapaMacro, GraficoSerie, TabelaPeriodos, SitInd } from '../componentes'
 import { avisoAcao, contar, formatarMeta, formatarData, formatarNumero, formatarPct, formatarValor, NOME_PERIODO, NOME_PERIODO_LONGO, nomeIndicador, ROTULO_ACAO, situacaoIndicador, situacoesMacro } from '../calc'
 import { useCiclo, SeletorCiclo } from './Macro'
 import { ir } from '../componentes'
@@ -28,6 +28,7 @@ export default function Relatorio({ codigo, params }: { codigo: number; params: 
         <SeletorCiclo ano={ano} aoMudar={a => ir(`/macro/${codigo}/relatorio?ciclo=${a}`)} />
         <button className="btn prim" onClick={() => print()}>⤓ Salvar em PDF / imprimir</button>
         <span className="peq suave">No diálogo, escolha "Salvar como PDF", papel A4, retrato.{window.self !== window.top ? ' Se o diálogo não abrir, abra o painel em uma aba própria.' : ''}</span>
+        <BotaoTema />
       </div>
       <article className="folha">
         <header className="capa">

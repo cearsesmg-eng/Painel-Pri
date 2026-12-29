@@ -31,6 +31,12 @@ export const CORES_LINHA: Record<string, [string, string]> = {
   'Traumato-ortopedia': ['#E8740C', '#B85808'],
   'Saúde mental (RAPS)': ['#00969A', '#006E71'],
 }
+/** Cor do texto da linha de cuidado no modo escuro (as cores do mapa e das legendas são as mesmas nos dois modos). */
+const TEXTO_LINHA_ESCURO: Record<string, string> = {
+  'Hipertensão e diabetes': '#5FD39A', 'Cardiovascular': '#8CCBA8', 'Materno-infantil': '#F58FB3', 'Oncologia': '#C4A3EE',
+  'Neurologia (AVE)': '#84BDF2', 'Traumato-ortopedia': '#F79A4B', 'Saúde mental (RAPS)': '#3CC3C7',
+}
+export const textoLinhaEscuro = (l: string | null | undefined) => (l && TEXTO_LINHA_ESCURO[l]) || '#B0BDC9'
 export const corLinha = (l: string | null | undefined) => (l && CORES_LINHA[l]) || ['#7A8794', '#46525E']
 
 // ------------------------------------------------------------ formatação

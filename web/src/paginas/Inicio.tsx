@@ -59,11 +59,11 @@ export default function Inicio() {
         <div className="rotulo" style={{ textAlign: 'center', color: 'var(--noite)', margin: '4px 0 8px' }}>Prioridade sanitária · clique para destacar</div>
         <div className="filtros-linha">
           <button className={!destaque ? 'ativo' : ''} onClick={() => setDestaque(null)}>Todas</button>
-          {linhas.map(l => <button key={l} className={destaque === l ? 'ativo' : ''} onClick={() => setDestaque(d => (d === l ? null : l))}><i style={{ background: corLinha(l)[0] }} />{l}</button>)}
+          {linhas.map(l => <button key={l} className={destaque === l ? 'ativo' : ''} onClick={() => setDestaque(d => (d === l ? null : l))}><i className="cor-linha" style={{ background: corLinha(l)[0] }} />{l}</button>)}
         </div>
         <nav className="lista-macros-cel" aria-label="Lista de macrorregiões">
           {[...base.macros].sort((a, b) => a.nome.localeCompare(b.nome)).filter(m => !destaque || m.linha_cuidado === destaque).map(m =>
-            <a key={m.codigo} href={`#/macro/${m.codigo}`}><i style={{ background: corLinha(m.linha_cuidado)[0] }} />{m.nome}<span className="suave peq" style={{ marginLeft: 'auto' }}>{m.linha_cuidado}</span></a>)}
+            <a key={m.codigo} href={`#/macro/${m.codigo}`}><i className="cor-linha" style={{ background: corLinha(m.linha_cuidado)[0] }} />{m.nome}<span className="suave peq" style={{ marginLeft: 'auto' }}>{m.linha_cuidado}</span></a>)}
         </nav>
       </section>
     </main>

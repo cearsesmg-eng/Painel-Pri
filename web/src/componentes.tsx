@@ -1,7 +1,7 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
+import { createContext, useContext, useEffect, useState, type CSSProperties, type ReactNode } from 'react'
 import type { Base, Indicador, Mapa, SituacaoAcao, SituacaoIndicador, Usuario } from './tipos'
 import type { Repositorio } from './dados/repo'
-import { Indice, ROTULO_ACAO, ROTULO_IND, corLinha, formatarMeta, formatarValor, NOME_PERIODO, serie, formatarData } from './calc'
+import { Indice, ROTULO_ACAO, ROTULO_IND, corLinha, textoLinhaEscuro, formatarMeta, formatarValor, NOME_PERIODO, serie, formatarData } from './calc'
 
 // ------------------------------------------------------------ contexto do app
 export interface Ctx { repo: Repositorio; base: Base; ix: Indice; mapa: Mapa; usuario: Usuario | null; recarregar: () => Promise<void>; avisar: (m: string, tipo?: 'ok' | 'erro') => void }
@@ -25,16 +25,16 @@ export function ir(caminho: string) { location.hash = caminho }
 export function SimboloInd({ s, tam = 14 }: { s: SituacaoIndicador; tam?: number }) {
   const r = tam / 2 - 1.5, c = tam / 2
   switch (s) {
-    case 'alcancada': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r} fill="#12A15A" /></svg>
-    case 'em_progresso': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r} fill="#fff" stroke="#0B5FA5" strokeWidth="1.6" /><path d={`M${c},${c - r} A${r},${r} 0 0 0 ${c},${c + r} Z`} fill="#0B5FA5" /></svg>
-    case 'abaixo': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r - .5} fill="none" stroke="#B7791F" strokeWidth="2.4" /></svg>
-    case 'em_apuracao': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r} fill="none" stroke="#7A8794" strokeWidth="1.8" strokeDasharray="3 2.4" /></svg>
-    case 'nao_apurado': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r} fill="#9AA5B1" /></svg>
-    case 'excluida': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r} fill="#c8d0d8" /><rect x={c - 3} y={c - 1} width="6" height="2" fill="#46525E" /></svg>
-    default: return <svg width={tam} height={tam} aria-hidden><rect x="2" y={c - 1.5} width={tam - 4} height="3" fill="#46525E" /></svg>
+    case 'alcancada': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r} fill="var(--verde)" /></svg>
+    case 'em_progresso': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r} fill="var(--papel)" stroke="var(--azul)" strokeWidth="1.6" /><path d={`M${c},${c - r} A${r},${r} 0 0 0 ${c},${c + r} Z`} fill="var(--azul)" /></svg>
+    case 'abaixo': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r - .5} fill="none" stroke="var(--ambar)" strokeWidth="2.4" /></svg>
+    case 'em_apuracao': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r} fill="none" stroke="var(--cinza1)" strokeWidth="1.8" strokeDasharray="3 2.4" /></svg>
+    case 'nao_apurado': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r} fill="var(--cinza2)" /></svg>
+    case 'excluida': return <svg width={tam} height={tam} aria-hidden><circle cx={c} cy={c} r={r} fill="var(--cinza3)" /><rect x={c - 3} y={c - 1} width="6" height="2" fill="var(--traco-exc)" /></svg>
+    default: return <svg width={tam} height={tam} aria-hidden><rect x="2" y={c - 1.5} width={tam - 4} height="3" fill="var(--tinta2)" /></svg>
   }
 }
-const COR_IND: Record<SituacaoIndicador, string> = { alcancada: '#0B7D45', em_progresso: '#0B5FA5', abaixo: '#8a5a12', em_apuracao: '#46525E', nao_apurado: '#46525E', sem_regra: '#46525E', excluida: '#46525E' }
+const COR_IND: Record<SituacaoIndicador, string> = { alcancada: 'var(--verde-esc)', em_progresso: 'var(--azul)', abaixo: 'var(--ambar-t)', em_apuracao: 'var(--tinta2)', nao_apurado: 'var(--tinta2)', sem_regra: 'var(--tinta2)', excluida: 'var(--tinta2)' }
 export function SitInd({ s, nota }: { s: SituacaoIndicador; nota?: string }) {
   return <span className="sit" style={{ color: COR_IND[s] }} title={nota}><SimboloInd s={s} />{ROTULO_IND[s]}</span>
 }
@@ -46,7 +46,7 @@ export function SitAcao({ s }: { s: SituacaoAcao }) {
 
 export function ChipLinha({ linha }: { linha: string | null }) {
   const [c, e] = corLinha(linha)
-  return <span className="chip-linha" style={{ color: e }}><i style={{ background: c }} />{linha || 'Linha de cuidado a definir'}</span>
+  return <span className="chip-linha" style={{ '--cl': e, '--cl-escuro': textoLinhaEscuro(linha) } as CSSProperties}><i style={{ background: c }} />{linha || 'Linha de cuidado a definir'}</span>
 }
 
 // ------------------------------------------------------------ modal
@@ -80,6 +80,28 @@ export function Confirmar({ titulo, texto, rotulo = 'Confirmar', perigo, pedirJu
   )
 }
 
+// ------------------------------------------------------------ modo claro e escuro
+// A escolha fica só neste navegador. O script do index.html aplica o modo antes da primeira pintura.
+const CHAVE_TEMA = 'painel-pri-tema'
+export function BotaoTema() {
+  const [escuro, setEscuro] = useState(() => document.documentElement.dataset.tema === 'escuro')
+  const mudar = () => {
+    const novo = !escuro
+    if (novo) document.documentElement.dataset.tema = 'escuro'; else delete document.documentElement.dataset.tema
+    try { localStorage.setItem(CHAVE_TEMA, novo ? 'escuro' : 'claro') } catch { /* sem armazenamento: vale até fechar a página */ }
+    setEscuro(novo)
+  }
+  const rotulo = escuro ? 'Modo claro' : 'Modo escuro'
+  return (
+    <button type="button" className="botao-tema" onClick={mudar} aria-label={`Mudar para o ${rotulo.toLowerCase()}`} title={`Mudar para o ${rotulo.toLowerCase()}`}>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+        {escuro ? <><circle cx="12" cy="12" r="4.5" /><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" /></> : <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z" />}
+      </svg>
+      <span className="nome">{rotulo}</span>
+    </button>
+  )
+}
+
 // ------------------------------------------------------------ menu e rodapé
 export function Simbolo({ tam = 34 }: { tam?: number }) {
   const { mapa, base } = useApp()
@@ -103,6 +125,7 @@ export function Menu({ ativo }: { ativo: string }) {
           <a href="#/" className={ativo === 'inicio' ? 'ativo' : ''}>Início</a>
           <a href="#/o-que-e" className={ativo === 'sobre' ? 'ativo' : ''}>O que é o PRI</a>
           <a href={usuario ? '#/equipe' : '#/entrar'} className={'entrar' + (ativo === 'equipe' ? ' ativo' : '')}>{usuario ? 'Área da equipe' : 'Entrar'}</a>
+          <BotaoTema />
         </nav>
       </header>
     </>
@@ -126,7 +149,7 @@ export function MapaMinas({ destaque, selecionada, aoPassar, aoClicar }: {
   return (
     <svg className="mapa-svg" viewBox={`-10 -10 ${mapa.largura + 20} ${mapa.altura + 20}`} role="img" aria-label="Mapa das 16 macrorregiões de saúde de Minas Gerais">
       <defs><filter id="sombra" x="-5%" y="-5%" width="110%" height="110%"><feDropShadow dx="0" dy="6" stdDeviation="8" floodColor="#083B6B" floodOpacity=".18" /></filter></defs>
-      <path d={mapa.contorno_mg} fill="#fff" filter="url(#sombra)" />
+      <path d={mapa.contorno_mg} fill="var(--mapa-base)" filter="url(#sombra)" />
       {mapa.macros.map(m => {
         const mac = base.macros.find(x => x.codigo === m.codigo)!
         const [cor, forte] = corLinha(mac.linha_cuidado)
@@ -136,7 +159,7 @@ export function MapaMinas({ destaque, selecionada, aoPassar, aoClicar }: {
           onMouseEnter={e => aoPassar?.(m.codigo, e)} onMouseMove={e => aoPassar?.(m.codigo, e)} onFocus={() => aoPassar?.(m.codigo)}
           onClick={() => aoClicar(m.codigo)} onKeyDown={e => e.key === 'Enter' && aoClicar(m.codigo)} />
       })}
-      {selecionada && (() => { const m = mapa.macros.find(x => x.codigo === selecionada)!; const mac = base.macros.find(x => x.codigo === selecionada)!; return <path d={m.path} fill="none" stroke={corLinha(mac.linha_cuidado)[1]} strokeWidth="5" pointerEvents="none" /> })()}
+      {selecionada && (() => { const m = mapa.macros.find(x => x.codigo === selecionada)!; const mac = base.macros.find(x => x.codigo === selecionada)!; return <path d={m.path} fill="none" className="selecionada" stroke={corLinha(mac.linha_cuidado)[1]} strokeWidth="5" pointerEvents="none" /> })()}
       {mapa.macros.map(m => {
         const mac = base.macros.find(x => x.codigo === m.codigo)!
         const tam = Math.max(13, Math.min(21, Math.sqrt(m.bbox[2] * m.bbox[3]) / 9))
@@ -186,21 +209,21 @@ export function GraficoSerie({ ind, largura = 640, altura = 240, pb = false }: {
   const L = 52, R = 16, T = 18, B = 34, W = largura - L - R, H = altura - T - B
   const xi = (o: number) => L + (eixo.length === 1 ? W / 2 : (eixo.findIndex(e => e.ordem === o) / (eixo.length - 1)) * W)
   const yv = (v: number) => T + H - ((norm(v) - min) / (max - min || 1)) * H
-  const cor = pb ? '#111' : '#083B6B'
+  const cor = pb ? '#111' : 'var(--noite)'
   const ticks = [min, (min + max) / 2, max]
   const linha = pts.map((p, i) => `${i ? 'L' : 'M'}${xi(p.ordem).toFixed(1)},${yv(p.valor!).toFixed(1)}`).join('')
   return (
     <svg className="grafico" width="100%" viewBox={`0 0 ${largura} ${altura}`} role="img" aria-label={`Série histórica de ${ind.nome}`}>
-      {ticks.map((t, i) => <g key={i}><line x1={L} x2={L + W} y1={yv(pct ? t : t)} y2={yv(t)} stroke="#E3E7EB" /><text x={L - 8} y={yv(t) + 4} textAnchor="end">{formatarValor(t, ind)}</text></g>)}
+      {ticks.map((t, i) => <g key={i}><line x1={L} x2={L + W} y1={yv(pct ? t : t)} y2={yv(t)} stroke="var(--linha)" /><text x={L - 8} y={yv(t) + 4} textAnchor="end">{formatarValor(t, ind)}</text></g>)}
       {eixo.map(e => <text key={e.ordem} x={xi(e.ordem)} y={altura - 10} textAnchor="middle" style={{ fontWeight: pts.some(p => p.ordem === e.ordem) ? 700 : 400, opacity: pts.some(p => p.ordem === e.ordem) ? 1 : .55 }}>{NOME_PERIODO[e.p]} {e.ano}</text>)}
       {metas.map(m => {
         const xs = eixo.filter(e => e.ano === m.ano).map(e => xi(e.ordem))
         const x1 = Math.min(...xs) - 14, x2 = Math.max(...xs) + 14
-        return <g key={m.ano}><line x1={x1} x2={x2} y1={yv(m.m)} y2={yv(m.m)} stroke={pb ? '#555' : '#B7791F'} strokeWidth="1.6" strokeDasharray="6 4" />
-          <text x={x2} y={yv(m.m) - 5} textAnchor="end" style={{ fontWeight: 700, fill: pb ? '#333' : '#7a5300' }}>Meta {m.ano}: {m.t}</text></g>
+        return <g key={m.ano}><line x1={x1} x2={x2} y1={yv(m.m)} y2={yv(m.m)} stroke={pb ? '#555' : 'var(--ambar)'} strokeWidth="1.6" strokeDasharray="6 4" />
+          <text x={x2} y={yv(m.m) - 5} textAnchor="end" style={{ fontWeight: 700, fill: pb ? '#333' : 'var(--pil-ambar-t)' }}>Meta {m.ano}: {m.t}</text></g>
       })}
       <path d={linha} fill="none" stroke={cor} strokeWidth="2.4" />
-      {pts.map(p => <g key={p.ordem}><circle cx={xi(p.ordem)} cy={yv(p.valor!)} r="5" fill="#fff" stroke={cor} strokeWidth="2.4" />
+      {pts.map(p => <g key={p.ordem}><circle cx={xi(p.ordem)} cy={yv(p.valor!)} r="5" fill="var(--papel)" stroke={cor} strokeWidth="2.4" />
         <text className="rot-val" x={xi(p.ordem)} y={yv(p.valor!) + 19} textAnchor="middle">{formatarValor(p.valor, ind)}</text></g>)}
     </svg>
   )

@@ -95,7 +95,7 @@ function BlocoIndicador({ ind, aoEditar, aoExcluir, aoAcao, aoExcluirAcao, grava
 
 function JustificarSalvar({ aoSalvar }: { aoSalvar: (j: string) => void }) {
   const [j, setJ] = useState('')
-  return <div style={{ display: 'flex', gap: 8, width: '100%', alignItems: 'center' }}><input style={{ flex: 1, border: '1.5px solid #c9d2db', borderRadius: 8, padding: '8px 10px' }} placeholder="Justificativa (obrigatória, fica no histórico)" value={j} onChange={e => setJ(e.target.value)} /><button className="btn prim" disabled={!j.trim()} onClick={() => aoSalvar(j)}>Salvar alterações</button></div>
+  return <div style={{ display: 'flex', gap: 8, width: '100%', alignItems: 'center' }}><input style={{ flex: 1, border: '1.5px solid var(--borda)', borderRadius: 8, padding: '8px 10px' }} placeholder="Justificativa (obrigatória, fica no histórico)" value={j} onChange={e => setJ(e.target.value)} /><button className="btn prim" disabled={!j.trim()} onClick={() => aoSalvar(j)}>Salvar alterações</button></div>
 }
 
 function Editor({ ed, aoFechar, aoSalvar }: { ed: { tipo: string; dados: Record<string, unknown>; novo: boolean }; aoFechar: () => void; aoSalvar: (d: Record<string, unknown>, j: string) => void }) {
