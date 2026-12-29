@@ -32,13 +32,13 @@ export default function Comparar({ params }: { params: URLSearchParams }) {
       {macro > 0 && <div className="secao rolar-x">
         <h2>Indicadores · {ix.macro(macro).nome}</h2>
         <table className="tab"><thead><tr><th>Indicador</th><th className="n">Resultado {a}</th><th className="n">Meta {a}</th><th className="n">Resultado {b}</th><th className="n">Meta {b}</th><th className="n">Variação</th></tr></thead>
-          <tbody>{ix.indicadores(macro).map(i => {
+          <tbody>{ix.indicadores(macro).filter(i => !ix.retirado(i.id, a) || !ix.retirado(i.id, b)).map(i => {
             const ra = resultadoRecente(ix, i, a, per || undefined), rb = resultadoRecente(ix, i, b, per || undefined)
             const ma = ix.meta(i.id, a), mb = ix.meta(i.id, b)
             const equivalente = ra && rb && ra.periodo === rb.periodo && ra.valor !== null && rb.valor !== null
             let v = '—'
             if (equivalente) v = i.unidade === 'percentual' ? pp(ra!.valor! * (ra!.valor! <= 1.5 ? 100 : 1), rb!.valor! * (rb!.valor! <= 1.5 ? 100 : 1)) : ra!.valor ? `${((rb!.valor! - ra!.valor!) / Math.abs(ra!.valor!) * 100).toFixed(1).replace('.', ',')}%` : '—'
-            const cel = (r: typeof ra, ano: number) => r ? <>{formatarValor(r.valor, i, r.texto)}<br /><span className="peq suave">{NOME_PERIODO[r.periodo]} {ano}</span></> : <span className="suave peq">{ROTULO_IND[situacaoIndicador(ix, i, ano, per || undefined).situacao].toLowerCase()}</span>
+            const cel = (r: typeof ra, ano: number) => r ? <>{formatarValor(r.valor, i, r.texto)}<br /><span className="peq suave">{NOME_PERIODO[r.periodo]} {ano}</span></> : ix.retirado(i.id, ano) ? '—' : <span className="suave peq">{ROTULO_IND[situacaoIndicador(ix, i, ano, per || undefined).situacao].toLowerCase()}</span>
             return <tr key={i.id}><td><b>{i.numero}.</b> {nomeIndicador(i)}</td><td className="n">{cel(ra, a)}</td><td className="n">{formatarMeta(ma, i)}</td><td className="n">{cel(rb, b)}</td><td className="n">{formatarMeta(mb, i)}</td>
               <td className="n">{v}{!equivalente && ra && rb && <><br /><span className="peq suave">períodos diferentes</span></>}</td></tr>
           })}</tbody></table>

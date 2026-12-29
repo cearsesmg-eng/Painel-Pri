@@ -1,9 +1,7 @@
 {
   "origem": "Feedback da CEAR sobre o painel, pedidos de 28/12/2026 e 29/12/2026. Prevalece sobre a leitura automática da planilha.",
   "acoes": [
-    {"codigo_macro": 3108, "ano": 2026, "celula": "B86", "situacao": "realizada", "motivo": "CEAR validou como executada. O relato começa com 'Ainda não realizado', mas o Checklist está marcado."},
-    {"codigo_macro": 3102, "ano": 2026, "celula": "B45", "situacao": "excluida", "motivo": "CEAR pediu a exclusão do Indicador 3 (29/12/2026). A planilha de 2026 traz o bloco em vermelho, com o texto 'Exclusão de todo o indicador'."},
-    {"codigo_macro": 3102, "ano": 2026, "celula": "B46", "situacao": "excluida", "motivo": "CEAR pediu a exclusão do Indicador 3 (29/12/2026). A planilha de 2026 traz o bloco em vermelho, com o texto 'Exclusão de todo o indicador'."}
+    {"codigo_macro": 3108, "ano": 2026, "celula": "B86", "situacao": "realizada", "motivo": "CEAR validou como executada. O relato começa com 'Ainda não realizado', mas o Checklist está marcado."}
   ],
   "observacoes": [
     {"codigo_macro": 3107, "ano": 2026, "celula": "B35", "observacao": "O relato informa pedido de exclusão deste indicador."},
@@ -19,7 +17,7 @@
   "indicadores": [
     {"indicador_id": "3108-I11", "ano": 2026, "situacao": "sem_regra", "nota": "Este indicador não se aplica mais, pela desmobilização da Central de Regulação na Macro Norte. Não foi excluído do plano."},
     {"indicador_id": "3104-I3", "ano": 2026, "situacao": "excluida", "nota": "Há pedido de exclusão deste indicador. O relato informa que não há política estadual que contemple a implantação."},
-    {"indicador_id": "3102-I3", "ano": 2026, "situacao": "excluida", "nota": "Indicador excluído do plano. A planilha de 2026 registra a exclusão de todo o indicador."}
+    {"indicador_id": "3102-I3", "ano": 2026, "situacao": "retirado", "nota": "Indicador retirado do ciclo 2026. A planilha de 2026 registra a exclusão de todo o indicador."}
   ],
   "unidades": [
     {"indicador_id": "3108-I2", "unidade": "percentual"},

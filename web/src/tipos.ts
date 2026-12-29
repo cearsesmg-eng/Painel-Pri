@@ -28,7 +28,7 @@ export interface Medicao {
   observacao: string | null; estado: string
 }
 /** Situação do indicador definida pela CEAR para um ciclo. Prevalece sobre o cálculo. */
-export interface IndicadorCiclo { indicador_id: string; ano: number; situacao: SituacaoIndicador; nota: string | null }
+export interface IndicadorCiclo { indicador_id: string; ano: number; /** retirado: não aparece nas telas do ciclo */ situacao: SituacaoIndicador | 'retirado'; nota: string | null }
 export interface Acao { id: string; indicador_id: string; ordem: number; descricao: string; responsavel: string | null; ativo?: boolean }
 export interface AcaoCiclo { acao_id: string; ano: number; situacao: SituacaoAcao; situacao_origem?: string | null; relato: string | null; publicar_relato?: boolean; observacao?: string | null }
 

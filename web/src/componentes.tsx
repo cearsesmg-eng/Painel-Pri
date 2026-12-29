@@ -209,7 +209,7 @@ export function GraficoSerie({ ind, largura = 640, altura = 240, pb = false }: {
 /** Tabela de quadrimestres (relatório e ficha). */
 export function TabelaPeriodos({ ind }: { ind: Indicador }) {
   const { ix } = useApp()
-  const linhas = ix.anos.map(a => {
+  const linhas = ix.anos.filter(a => !ix.retirado(ind.id, a)).map(a => {
     const ms = ix.medicoes(ind.id, a)
     const cel = (p: string) => { const m = ms.find(x => x.periodo === p); return m ? (m.valor !== null ? formatarValor(m.valor, ind) : m.valor_texto || '—') + (m.observacao && m.periodo !== 'ANO' ? ` (${m.observacao})` : '') : null }
     return { a, cels: ['Q1', 'Q2', 'Q3', 'S1', 'S2'].map(p => [p, cel(p)] as const), ciclo: ix.ciclo.get(a)! }

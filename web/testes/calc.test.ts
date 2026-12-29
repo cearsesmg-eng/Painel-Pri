@@ -18,7 +18,7 @@ test('contagem por macrorregião no ciclo 2026', () => {
   }
   const linha = (s: SituacaoAcao[]) => { const c = contar(s); return [c.total, c.realizada, c.em_andamento, c.nao_realizada, c.em_apuracao, c.excluida, formatarPct(c.pct)] }
   for (const [cod, e] of Object.entries(esperado)) assert.deepEqual(linha(situacoesMacro(ix, +cod, 2026)), e, cod)
-  assert.deepEqual(linha(base.macros.flatMap(m => situacoesMacro(ix, m.codigo, 2026))), [385, 102, 0, 51, 195, 37, '67%'])
+  assert.deepEqual(linha(base.macros.flatMap(m => situacoesMacro(ix, m.codigo, 2026))), [383, 102, 0, 51, 195, 35, '67%'])
 })
 
 test('meta alcançada: 9 indicadores em Minas e só o Indicador 3 na Norte', () => {
@@ -69,4 +69,13 @@ test('45 metas de 2026 exibidas como na planilha, sem mudar o valor comparado', 
   assert.ok(m.every(x => x.ano === 2026))
   const v = (id: string) => formatarMeta(ix.meta(id, 2026), ind(id))
   assert.deepEqual(['3102-I1', '3108-I1', '3108-I7', '3112-I1', '3114-I2', '3108-I3'].map(v), ['100%', '1%', '2%', '4,45%', '200%', '70%'])
+})
+
+test('indicador retirado não aparece nem conta no ciclo, e continua no anterior', () => {
+  const ids = (ano?: number) => ix.indicadores(3102, ano).map(i => i.id)
+  assert.equal(ids(2026).includes('3102-I3'), false)
+  assert.equal(ids(2025).includes('3102-I3'), true)
+  assert.equal(situacoesMacro(ix, 3102, 2026).length, 4)
+  assert.equal(situacoesMacro(ix, 3102, 2025).length, 7)
+  assert.equal(ix.meta('3102-I3', 2026), null)
 })

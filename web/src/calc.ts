@@ -63,24 +63,30 @@ export class Indice {
   acoesPorInd = new Map<string, Base['acoes']>()
   acPorAcao = new Map<string, AcaoCiclo[]>()
   ciclo = new Map<number, Ciclo>()
+  retirados = new Set<string>()
   b: Base
   constructor(b: Base) {
     this.b = b
+    for (const r of b.indicador_ciclo || []) if (r.situacao === 'retirado') this.retirados.add(`${r.indicador_id}|${r.ano}`)
+    const indDaAcao = new Map(b.acoes.map(a => [a.id, a.indicador_id]))
     for (const i of b.indicadores.filter(i => i.ativo !== false)) push(this.indPorMacro, i.codigo_macro, i)
     for (const l of this.indPorMacro.values()) l.sort((a, c) => a.numero - c.numero)
     for (const m of b.medicoes) push(this.medPorInd, m.indicador_id, m)
     for (const a of b.acoes.filter(a => a.ativo !== false)) push(this.acoesPorInd, a.indicador_id, a)
     for (const l of this.acoesPorInd.values()) l.sort((a, c) => a.ordem - c.ordem)
-    for (const ac of b.acao_ciclo) push(this.acPorAcao, ac.acao_id, ac)
+    for (const ac of b.acao_ciclo) if (!this.retirado(indDaAcao.get(ac.acao_id) || '', ac.ano)) push(this.acPorAcao, ac.acao_id, ac)
     for (const c of b.ciclos) this.ciclo.set(c.ano, c)
   }
   get anos() { return this.b.ciclos.map(c => c.ano).sort() }
   get anoRecente() { return Math.max(...this.anos) }
   macro(c: number) { return this.b.macros.find(m => m.codigo === c)! }
   objetivos(c: number) { return this.b.objetivos.filter(o => o.codigo_macro === c && o.ativo !== false).sort((a, b) => a.numero - b.numero) }
-  indicadores(c: number) { return this.indPorMacro.get(c) || [] }
+  /** Indicador retirado do ciclo pela CEAR: não aparece nem conta naquele ano. */
+  retirado(indId: string, ano: number) { return this.retirados.has(`${indId}|${ano}`) }
+  /** Com o ano, omite os indicadores retirados daquele ciclo. */
+  indicadores(c: number, ano?: number) { const l = this.indPorMacro.get(c) || []; return ano ? l.filter(i => !this.retirado(i.id, ano)) : l }
   acoes(indId: string) { return this.acoesPorInd.get(indId) || [] }
-  meta(indId: string, ano: number) { return this.b.metas.find(m => m.indicador_id === indId && m.ano === ano) || null }
+  meta(indId: string, ano: number) { return this.retirado(indId, ano) ? null : this.b.metas.find(m => m.indicador_id === indId && m.ano === ano) || null }
   plano(c: number, ano: number) { return this.b.planos.find(p => p.codigo_macro === c && p.ano === ano) || null }
   diretriz(c: number) {
     const m = this.macro(c)
@@ -129,7 +135,7 @@ export function situacaoIndicador(ix: Indice, ind: Indicador, ano: number, ate?:
   const base = { valor: r?.valor ?? null, texto: r?.texto ?? null, periodo: r?.periodo ?? null, meta: m?.valor ?? null, metaTexto: m?.texto ?? null }
   // decisão da CEAR para o indicador no ciclo
   const dec = ix.indicadorCiclo(ind.id, ano)
-  if (dec) return { ...base, situacao: dec.situacao, nota: dec.nota || undefined }
+  if (dec && dec.situacao !== 'retirado') return { ...base, situacao: dec.situacao, nota: dec.nota || undefined }
   if (!r) return { ...base, situacao: aberto ? 'em_apuracao' : 'nao_apurado' }
   // escala qualitativa (ex.: Regular < Bom < Ótimo)
   if (r.valor === null && r.texto) {
@@ -170,7 +176,7 @@ export function resumoContagem(c: Contagem): string {
 }
 export function situacoesMacro(ix: Indice, cod: number, ano: number, filtro?: (indId: string) => boolean): SituacaoAcao[] {
   const out: SituacaoAcao[] = []
-  for (const i of ix.indicadores(cod)) {
+  for (const i of ix.indicadores(cod, ano)) {
     if (filtro && !filtro(i.id)) continue
     for (const a of ix.acoes(i.id)) { const ac = ix.acaoCiclo(a.id, ano); if (ac) out.push(ac.situacao) }
   }
