@@ -83,6 +83,7 @@ function QuadroIndicador({ indId, ano }: { indId: string; ano: number }) {
   return (
     <div className="quadro-ind">
       <div className="faixa-ind"><span className="bola cheia">{i.numero > 900 ? '?' : i.numero}</span><div><div className="rotulo">Indicador {i.numero}</div><b>{i.nome}</b></div><span style={{ marginLeft: 'auto' }}><SitInd s={av.situacao} /></span></div>
+      {ix.indicadorCiclo(i.id, ano)?.nota && <div className="obs-cear" style={{ margin: '8px 12px 0' }}><b>Observação:</b> {av.nota}</div>}
       <div className="corpo-ind">
         <div className="ficha">
           {f('Meta, na íntegra', i.meta_texto)}
@@ -96,7 +97,7 @@ function QuadroIndicador({ indId, ano }: { indId: string; ano: number }) {
       <div style={{ padding: '0 12px 10px' }}>
         <span className="rotulo">Ações desenvolvidas</span>
         <table className="tab"><thead><tr><th style={{ width: '38%' }}>Ação</th><th>Relato da macrorregião</th><th style={{ width: 120 }}>Situação</th></tr></thead>
-          <tbody>{acoes.map(a => { const ac = ix.acaoCiclo(a.id, ano); return <tr key={a.id}><td><b>{a.descricao}</b></td><td className="peq">{ac?.relato || '—'}</td><td className="peq">{ac ? ROTULO_ACAO[ac.situacao] : '—'}{avisoAcao(ac?.situacao_origem) && <><br /><i>{avisoAcao(ac?.situacao_origem)}</i></>}</td></tr> })}
+          <tbody>{acoes.map(a => { const ac = ix.acaoCiclo(a.id, ano); return <tr key={a.id}><td><b>{a.descricao}</b></td><td className="peq">{ac?.relato || '—'}{ac?.observacao && <div className="obs-cear"><b>Observação:</b> {ac.observacao}</div>}</td><td className="peq">{ac ? ROTULO_ACAO[ac.situacao] : '—'}{avisoAcao(ac?.situacao_origem) && <><br /><i>{avisoAcao(ac?.situacao_origem)}</i></>}</td></tr> })}
             {!acoes.length && <tr><td colSpan={3} className="suave">Nenhuma ação cadastrada.</td></tr>}</tbody></table>
       </div>
     </div>

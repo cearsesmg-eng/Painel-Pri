@@ -104,7 +104,9 @@ def main(p_antes, p_depois, ano, pasta):
     pos = s.index("commit;")
     s[pos:pos] = extra
     # restauração: devolve os dados do plano ao estado da cópia, mexendo só no que estiver diferente
-    igual = lambda t: f"not exists (select 1 from {copia}.{t} c where to_jsonb(c) = to_jsonb(x))"
+    # a coluna observacao foi criada depois da cópia (0006) e fica fora da comparação
+    jx = lambda t: "to_jsonb(x)" + (" - 'observacao'" if t == "acao_ciclo" else "")
+    igual = lambda t: f"not exists (select 1 from {copia}.{t} c where to_jsonb(c) = {jx(t)})"
     r = ["-- 4. Restauração. Usar SOMENTE para desfazer a correção.",
          f"-- Devolve indicadores, metas, resultados, ações e situações ao estado da cópia ({copia}).",
          "-- Atenção: edições feitas pela equipe nessas tabelas depois da cópia também são desfeitas.",
@@ -120,7 +122,7 @@ def main(p_antes, p_depois, ano, pasta):
     r += [f"insert into {t} select * from {copia}.{t} on conflict do nothing;" for t in ("meta", "medicao", "acao_ciclo")]
     r += [f"delete from acao x where not exists (select 1 from {copia}.acao c where c.id = x.id);",
           "do $conf$ begin"]
-    r += [f"  if exists (select to_jsonb(x) from {t} x except select to_jsonb(c) from {copia}.{t} c) or exists (select to_jsonb(c) from {copia}.{t} c except select to_jsonb(x) from {t} x) then raise exception 'Restauração incompleta em {t}, nada foi gravado.'; end if;"
+    r += [f"  if exists (select {jx(t)} from {t} x except select to_jsonb(c) from {copia}.{t} c) or exists (select to_jsonb(c) from {copia}.{t} c except select {jx(t)} from {t} x) then raise exception 'Restauração incompleta em {t}, nada foi gravado.'; end if;"
           for t in ("indicador", "meta", "medicao", "acao", "acao_ciclo")]
     r += ["end $conf$;", "insert into painel_atualizacao(descricao) values ('Restauração da cópia de segurança');", "commit;"]
     os.makedirs(pasta, exist_ok=True)

@@ -67,8 +67,8 @@ def main():
     ins(out, "indicador_ciclo", ["indicador_id", "ano", "situacao", "nota"],
         [[x["indicador_id"], x["ano"], x["situacao"], x["nota"]] for x in b.get("indicador_ciclo", [])])
     ins(out, "acao", ["id", "indicador_id", "ordem", "descricao", "responsavel"], [[a["id"], a["indicador_id"], a["ordem"], a["descricao"], a["responsavel"]] for a in b["acoes"]])
-    ins(out, "acao_ciclo", ["acao_id", "ano", "situacao", "situacao_origem", "relato", "publicar_relato"],
-        [[a["acao_id"], a["ano"], a["situacao"], a["situacao_origem"], a["relato"], a["publicar_relato"]] for a in b["acao_ciclo"]])
+    ins(out, "acao_ciclo", ["acao_id", "ano", "situacao", "situacao_origem", "relato", "publicar_relato", "observacao"],
+        [[a["acao_id"], a["ano"], a["situacao"], a["situacao_origem"], a["relato"], a["publicar_relato"], a.get("observacao")] for a in b["acao_ciclo"]])
     pi = os.path.join(os.path.dirname(sys.argv[1]), "inconsistencias.json")
     if os.path.exists(pi):
         inc = json.load(open(pi))

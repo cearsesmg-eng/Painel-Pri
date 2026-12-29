@@ -169,7 +169,7 @@ function DetalheIndicador({ ind, ano, aoFicha, aoVoltar }: { ind: Indicador; ano
       <div style={{ display: 'flex', justifyContent: 'space-between', gap: 16, alignItems: 'start' }}>
         <div><div className="rotulo">Objetivo {ix.b.objetivos.find(o => o.id === ind.objetivo_id)?.numero} · Indicador {ind.numero}</div>
           <h2 style={{ fontSize: 24, margin: '6px 0 8px' }}>{ind.nome}</h2><SitInd s={av.situacao} nota={av.nota} />
-          {av.nota && <div className="peq suave">{av.nota}</div>}</div>
+          {av.nota && (ix.indicadorCiclo(ind.id, ano) ? <div className="obs-cear"><b>Observação:</b> {av.nota}</div> : <div className="peq suave">{av.nota}</div>)}</div>
         <button className="btn" onClick={aoFicha} style={{ flex: 'none' }}>▤ Ficha do indicador</button>
       </div>
       <div className="quatro">
@@ -216,7 +216,7 @@ export function FichaIndicador({ ind, ano }: { ind: Indicador; ano: number }) {
   )
 }
 
-export function ListaAcoes({ acoes, mostrarIndicador }: { acoes: { a: { id: string; descricao: string; indicador_id: string }; ac: { situacao: SituacaoAcao; situacao_origem?: string | null; relato: string | null } | null }[]; mostrarIndicador?: boolean }) {
+export function ListaAcoes({ acoes, mostrarIndicador }: { acoes: { a: { id: string; descricao: string; indicador_id: string }; ac: { situacao: SituacaoAcao; situacao_origem?: string | null; relato: string | null; observacao?: string | null } | null }[]; mostrarIndicador?: boolean }) {
   const { ix } = useApp()
   const [aberto, setAberto] = useState<string | null>(null)
   if (!acoes.length) return <p className="suave">Nenhuma ação.</p>
@@ -226,7 +226,8 @@ export function ListaAcoes({ acoes, mostrarIndicador }: { acoes: { a: { id: stri
       return (
         <div key={a.id} className="item-acao">
           <button onClick={() => setAberto(x => (x === a.id ? null : a.id))} aria-expanded={aberto === a.id} title={ind ? `Indicador ${ind.numero}: ${ind.nome}` : ''}>
-            <span className="desc">{a.descricao}{mostrarIndicador && ind && <span className="suave peq" style={{ fontWeight: 400, display: 'block' }}>Indicador {ind.numero} · {nomeIndicador(ind)}</span>}</span>
+            <span className="desc">{a.descricao}{mostrarIndicador && ind && <span className="suave peq" style={{ fontWeight: 400, display: 'block' }}>Indicador {ind.numero} · {nomeIndicador(ind)}</span>}
+              {ac?.observacao && <span className="obs-cear"><b>Observação:</b> {ac.observacao}</span>}</span>
             <span style={{ display: 'flex', gap: 8, alignItems: 'center' }}>{avisoAcao(ac?.situacao_origem) && <span className="pilula ambar">{avisoAcao(ac?.situacao_origem)}</span>}{ac ? <SitAcao s={ac.situacao} /> : <span className="pilula">Sem registro no ciclo</span>}<span aria-hidden>{aberto === a.id ? '▴' : '▾'}</span></span>
           </button>
           {aberto === a.id && <div className="relato"><span className="rotulo">Relato da macrorregião</span>{ac?.relato ? <span>{ac.relato}</span> : <i className="suave">Sem relato neste ciclo.</i>}</div>}
